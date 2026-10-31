@@ -1,0 +1,14 @@
+node_modules/
+frontend/node_modules/
+backend/.venv/
+
+.env
+.env.*
+!.env.example
+
+__pycache__/
+.pytest_cache/
+.vite/
+dist/
+
+supabase/.temp/
