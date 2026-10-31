@@ -1,18 +1,9 @@
 {
   "name": "certpath",
   "version": "1.0.0",
-  "description": "A comprehensive template for getting started with Context Engineering - the discipline of engineering context for AI coding assistants so they have the information necessary to get the job done end to end.",
-  "main": "index.js",
-  "directories": {
-    "doc": "docs"
-  },
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
+  "private": true,
+  "description": "Project-root tools for CertPath: the Supabase CLI (npx supabase ...). The app lives in frontend/ and backend/.",
+  "license": "MIT",
   "devDependencies": {
     "supabase": "^2.122.0"
   }

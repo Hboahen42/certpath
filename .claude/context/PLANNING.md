@@ -51,7 +51,7 @@ Future versions might support academic advisors and university administrators, b
 
 ### Testing
 
-- Vitest
+- Jest
 - React Testing Library
 - Pytest
 - Playwright
@@ -146,7 +146,7 @@ Manual course entry should support:
 
 Course codes should be normalized for duplicate detection without unnecessarily altering the student's displayed input.
 
-The earlier CertPath prototype used a seven-course semester limit. Preserve this as a provisional requirement until confirmed for the new application.
+Semester load (REQ-4, decided 2026-12-04; replaces the earlier seven-course limit) follows SEMO's undergraduate credit-hour rules: fall and spring allow up to 18 credit hours normally and 19–20 with advisor approval; summer allows up to 9 normally and 10–13 with advisor approval (across all summer sessions). Loads needing approval are allowed with a note; adding a class with credits above the maximum is refused. Custom-named semesters with no season have no credit limit, and courses without credits count as 0. Enforced in the frontend only (`frontend/src/features/schedule/creditLoad.js`).
 
 ### 6.4 Weekly Calendar
 
@@ -340,7 +340,7 @@ Directories should be created as needed rather than generating unnecessary place
 The following decisions require further discussion:
 
 1. Whether scheduling conflicts should block saving.
-2. Whether the seven-course limit should remain.
+2. ~~Whether the seven-course limit should remain.~~ Decided 2026-12-04: replaced by SEMO credit-hour limits (section 6.3).
 3. Which academic terms should be available by default.
 4. Whether manually entered courses should support recurring meeting exceptions.
 5. Which verified university catalog source will be used.

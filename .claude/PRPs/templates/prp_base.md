@@ -163,7 +163,7 @@ backend\.venv\Scripts\python.exe -m py_compile backend\main.py
 ### Level 2: Unit Tests each new feature/file/function use existing test patterns
 ```python
 # Backend example (Pytest, in backend/tests/). For frontend logic, write the
-# same expected-use, edge-case and failure-case tests with Vitest next to the module.
+# same expected-use, edge-case and failure-case tests with Jest in frontend/tests/ (import describe/it/expect from @jest/globals).
 # CREATE test_new_feature.py with these test cases:
 def test_happy_path():
     """Basic functionality works"""
@@ -183,9 +183,9 @@ def test_external_api_timeout():
         assert "timeout" in result.message
 ```
 
-Test runners are not installed yet (Vitest, React Testing Library, Pytest and Playwright are pending in TASK.md). If the PRP adds tests, include installing and configuring the runner as a task, then use the matching command:
+Jest (frontend) and Pytest (backend) are installed; React Testing Library and Playwright are not (pending in TASK.md). If the PRP adds tests, include installing and configuring the runner as a task, then use the matching command:
 ```powershell
-# Frontend unit tests: requires Vitest and a "test" script in frontend/package.json
+# Frontend unit tests (Jest, via the "test" script in frontend/package.json)
 cd frontend; npm test; cd ..
 
 # Backend tests: requires pytest installed in backend/.venv
@@ -212,7 +212,7 @@ cd frontend; npm run dev
 - [ ] Frontend lint passes: `npm run lint` (in `frontend/`)
 - [ ] Frontend builds: `npm run build` (in `frontend/`)
 - [ ] Backend compiles: `backend\.venv\Scripts\python.exe -m py_compile <changed files>`
-- [ ] Tests pass with whichever runners this PRP installed (Vitest / Pytest)
+- [ ] Tests pass with whichever runners this PRP installed (Jest / Pytest)
 - [ ] Manual test successful: [specific curl/command]
 - [ ] Error cases handled gracefully
 - [ ] Logs are informative but not verbose

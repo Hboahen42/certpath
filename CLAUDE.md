@@ -46,7 +46,7 @@ Database and Authentication:
 - Supabase CLI for database migrations
 
 Testing:
-- Vitest for frontend unit tests
+- Jest for frontend unit tests
 - React Testing Library for React components
 - Pytest for backend tests
 - Playwright for end-to-end testing

@@ -41,7 +41,7 @@ Using .claude/PRPs/templates/prp_base.md as template:
 - list tasks to be completed to fullfill the PRP in the order they should be completed
 
 ### Validation Gates (Must be Executable)
-Only include commands for tools that are actually installed. Check `frontend/package.json` scripts and the packages in `backend/.venv` before writing gates. If a feature needs a tool that is not installed yet (e.g. Vitest, Pytest, Playwright), list setting it up as a task instead of writing a gate that cannot run.
+Only include commands for tools that are actually installed. Check `frontend/package.json` scripts and the packages in `backend/.venv` before writing gates. If a feature needs a tool that is not installed yet (e.g. React Testing Library, Playwright), list setting it up as a task instead of writing a gate that cannot run.
 
 Examples for CertPath (PowerShell, from the repository root):
 ```powershell
