@@ -26,7 +26,7 @@ The AI agent only gets the context you are appending to the PRP and training dat
 
 ## PRP Generation
 
-Using PRPs/templates/prp_base.md as template:
+Using .claude/PRPs/templates/prp_base.md as template:
 
 ### Critical Context to Include and pass to the AI agent as part of the PRP
 - **Documentation**: URLs with specific sections
@@ -40,14 +40,16 @@ Using PRPs/templates/prp_base.md as template:
 - Include error handling strategy
 - list tasks to be completed to fullfill the PRP in the order they should be completed
 
-### Validation Gates (Must be Executable) eg for python
-```bash
-# Syntax/Style
-ruff check --fix && mypy .
+### Validation Gates (Must be Executable)
+Only include commands for tools that are actually installed. Check `frontend/package.json` scripts and the packages in `backend/.venv` before writing gates. If a feature needs a tool that is not installed yet (e.g. Vitest, Pytest, Playwright), list setting it up as a task instead of writing a gate that cannot run.
 
-# Unit Tests
-uv run pytest tests/ -v
+Examples for CertPath (PowerShell, from the repository root):
+```powershell
+# Frontend lint and build
+cd frontend; npm run lint; npm run build
 
+# Backend syntax check
+backend\.venv\Scripts\python.exe -m py_compile backend\main.py
 ```
 
 *** CRITICAL AFTER YOU ARE DONE RESEARCHING AND EXPLORING THE CODEBASE BEFORE YOU START WRITING THE PRP ***
@@ -55,7 +57,7 @@ uv run pytest tests/ -v
 *** ULTRATHINK ABOUT THE PRP AND PLAN YOUR APPROACH THEN START WRITING THE PRP ***
 
 ## Output
-Save as: `PRPs/{feature-name}.md`
+Save as: `.claude/PRPs/generated/{feature-name}.md` (create the `generated/` folder if it does not exist)
 
 ## Quality Checklist
 - [ ] All necessary context included

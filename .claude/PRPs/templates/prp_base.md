@@ -42,8 +42,8 @@ Template optimized for AI agents to implement features with sufficient context a
   section: [Specific section about common pitfalls]
   critical: [Key insight that prevents common errors]
 
-- docfile: [PRPs/ai_docs/file.md]
-  why: [docs that the user has pasted in to the project]
+- docfile: [.claude/context/file.md]
+  why: [project context docs, e.g. PLANNING.md, requirements.md, architecture.md]
 
 ```
 
@@ -142,17 +142,28 @@ ROUTES:
 
 ## Validation Loop
 
+Only use commands for tools that are installed. Check `frontend/package.json` scripts and the packages in `backend/.venv` first. Commands below are PowerShell, run from the repository root.
+
 ### Level 1: Syntax & Style
-```bash
+```powershell
 # Run these FIRST - fix any errors before proceeding
-ruff check src/new_feature.py --fix  # Auto-fix what's possible
-mypy src/new_feature.py              # Type checking
+
+# Frontend (ESLint, configured in frontend/eslint.config.js)
+cd frontend; npm run lint; cd ..
+
+# Frontend build check (Vite)
+cd frontend; npm run build; cd ..
+
+# Backend syntax check (standard library; no Python linter is installed yet)
+backend\.venv\Scripts\python.exe -m py_compile backend\main.py
 
 # Expected: No errors. If errors, READ the error and fix.
 ```
 
 ### Level 2: Unit Tests each new feature/file/function use existing test patterns
 ```python
+# Backend example (Pytest, in backend/tests/). For frontend logic, write the
+# same expected-use, edge-case and failure-case tests with Vitest next to the module.
 # CREATE test_new_feature.py with these test cases:
 def test_happy_path():
     """Basic functionality works"""
@@ -172,30 +183,36 @@ def test_external_api_timeout():
         assert "timeout" in result.message
 ```
 
-```bash
-# Run and iterate until passing:
-uv run pytest test_new_feature.py -v
+Test runners are not installed yet (Vitest, React Testing Library, Pytest and Playwright are pending in TASK.md). If the PRP adds tests, include installing and configuring the runner as a task, then use the matching command:
+```powershell
+# Frontend unit tests: requires Vitest and a "test" script in frontend/package.json
+cd frontend; npm test; cd ..
+
+# Backend tests: requires pytest installed in backend/.venv
+backend\.venv\Scripts\python.exe -m pytest backend\tests -v
+
 # If failing: Read error, understand root cause, fix code, re-run (never mock to pass)
 ```
 
 ### Level 3: Integration Test
-```bash
-# Start the service
-uv run python -m src.main --dev
+```powershell
+# Start the backend (uvicorn is installed in backend/.venv)
+cd backend; .venv\Scripts\python.exe -m uvicorn main:app --reload
 
-# Test the endpoint
-curl -X POST http://localhost:8000/feature \
-  -H "Content-Type: application/json" \
-  -d '{"param": "test_value"}'
+# Test the endpoint (in a second terminal)
+Invoke-RestMethod http://127.0.0.1:8000/health
 
-# Expected: {"status": "success", "data": {...}}
-# If error: Check logs at logs/app.log for stack trace
+# Start the frontend (in a second terminal)
+cd frontend; npm run dev
+
+# Expected: the endpoint returns the documented response and the page loads without console errors.
 ```
 
 ## Final validation Checklist
-- [ ] All tests pass: `uv run pytest tests/ -v`
-- [ ] No linting errors: `uv run ruff check src/`
-- [ ] No type errors: `uv run mypy src/`
+- [ ] Frontend lint passes: `npm run lint` (in `frontend/`)
+- [ ] Frontend builds: `npm run build` (in `frontend/`)
+- [ ] Backend compiles: `backend\.venv\Scripts\python.exe -m py_compile <changed files>`
+- [ ] Tests pass with whichever runners this PRP installed (Vitest / Pytest)
 - [ ] Manual test successful: [specific curl/command]
 - [ ] Error cases handled gracefully
 - [ ] Logs are informative but not verbose
