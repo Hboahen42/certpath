@@ -1,6 +1,16 @@
-import { createClient } from "@supabase/supabase-js";
+import { createClient } from '@supabase/supabase-js'
+import { readSupabaseConfig } from './supabaseConfig'
 
-const supabaseUrl = import.meta.env.VITE_SUPABASE_URL;
-const supabaseKey = import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY;
+const { url, key } = readSupabaseConfig(import.meta.env)
 
-export const supabase = createClient(supabaseUrl, supabaseKey);
+// PKCE: OAuth and email links come back to /auth/callback (or /update-password) with a one-time `code`
+// that supabase-js exchanges for a session on page load. The code verifier lives in localStorage, so a
+// link opened in a different browser can't finish signing in (AuthCallbackPage explains that).
+export const supabase = createClient(url, key, {
+  auth: {
+    flowType: 'pkce',
+    detectSessionInUrl: true,
+    persistSession: true,
+    autoRefreshToken: true,
+  },
+})

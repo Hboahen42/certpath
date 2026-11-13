@@ -1,111 +1,392 @@
-:root {
-  --text: #6b6375;
-  --text-h: #08060d;
-  --bg: #fff;
-  --border: #e5e4e7;
-  --code-bg: #f4f3ec;
-  --accent: #aa3bff;
-  --accent-bg: rgba(170, 59, 255, 0.1);
-  --accent-border: rgba(170, 59, 255, 0.5);
-  --social-bg: rgba(244, 243, 236, 0.5);
-  --shadow:
-    rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
+@import "tailwindcss";
 
-  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
-  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
-  --mono: ui-monospace, Consolas, monospace;
-
-  font: 18px/145% var(--sans);
-  letter-spacing: 0.18px;
-  color-scheme: light dark;
-  color: var(--text);
-  background: var(--bg);
-  font-synthesis: none;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-
-  @media (max-width: 1024px) {
-    font-size: 16px;
+/*
+ * `compact:` = phones and short windows (narrower than md, or shorter than 720px). There the Schedule
+ * page scrolls as a whole and the calendar gets a near-full-screen height, instead of squeezing into
+ * whatever space the greeting and summary leave (which was ~1 hour of grid at 375x667).
+ */
+@custom-variant compact {
+  @media (max-width: 767px), (max-height: 719px) {
+    @slot;
   }
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --text: #9ca3af;
-    --text-h: #f3f4f6;
-    --bg: #16171d;
-    --border: #2e303a;
-    --code-bg: #1f2028;
-    --accent: #c084fc;
-    --accent-bg: rgba(192, 132, 252, 0.15);
-    --accent-border: rgba(192, 132, 252, 0.5);
-    --social-bg: rgba(47, 48, 58, 0.5);
-    --shadow:
-      rgba(0, 0, 0, 0.4) 0 10px 15px -3px, rgba(0, 0, 0, 0.25) 0 4px 6px -2px;
+/*
+ * CertPath design tokens (Tailwind v4).
+ *
+ * Every `--color-*`, `--shadow-*`, `--radius-*`, `--text-*` and `--animate-*`
+ * variable below becomes a utility (e.g. --color-surface -> bg-surface,
+ * --radius-card -> rounded-card, --text-headline -> text-headline).
+ * Utilities read these through var(), so dark mode only needs to redefine
+ * the --color-* variables on :root; components should never hardcode colors.
+ * The fixed course palette (features/schedule/courseColors.js) is the exception; it carries its own dark: variants.
+ */
+@theme {
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+  /* Backgrounds */
+  --color-canvas: #f3f3f5;           /* app background behind cards */
+  --color-surface: #ffffff;          /* cards, calendar, sidebar */
+  --color-surface-raised: #f7f7f9;   /* quiet secondary areas inside a surface */
+  --color-elevated: #ffffff;         /* menus, dialogs, sheets */
+  --color-grouped: #f2f2f7;          /* iOS grouped-list background */
+  --color-thumb: #ffffff;            /* selected segment in segmented controls */
+
+  /* Text. ink-* are the canonical names; label-* are iOS-style aliases. */
+  --color-ink: #1c1c1e;
+  --color-ink-soft: #3a3a3c;
+  --color-ink-muted: #6e6e73;
+  --color-ink-faint: #8e8e93;
+  --color-on-ink: #ffffff;           /* text/icons on an ink-filled button */
+  --color-on-tint: #ffffff;          /* text/icons on accent- or danger-filled buttons (white in both themes) */
+  --color-label: var(--color-ink);
+  --color-label-secondary: var(--color-ink-muted);
+  --color-label-tertiary: var(--color-ink-faint);
+
+  /* Lines and fills */
+  --color-line: rgb(0 0 0 / 0.07);
+  --color-separator: var(--color-line);
+  --color-line-strong: rgb(0 0 0 / 0.14);
+  --color-grid: rgb(0 0 0 / 0.05);   /* calendar hour and day lines */
+  --color-fill: rgb(0 0 0 / 0.045);
+  --color-fill-strong: rgb(0 0 0 / 0.08);
+
+  /*
+   * Tint and status. `accent` / `danger` are for text, icons and lines on surfaces; the `-fill`
+   * versions are for solid backgrounds behind white (on-tint) text. They match in light mode, but in
+   * dark mode no single colour is both readable on near-black AND dark enough under white text.
+   */
+  --color-accent: #5b5bd6;
+  --color-accent-soft: rgb(91 91 214 / 0.1);
+  --color-accent-fill: #5b5bd6;
+  --color-danger: #c4291c;
+  --color-danger-soft: rgb(196 41 28 / 0.08);
+  --color-danger-fill: #c4291c;
+  --color-success: #166534;
+  --color-success-soft: rgb(22 101 52 / 0.1);
+
+  /* Elevation (replaces the default shadow-sm/md/lg scale) */
+  --shadow-sm: 0 1px 2px rgb(0 0 0 / 0.04);
+  --shadow-md: 0 1px 2px rgb(0 0 0 / 0.04), 0 8px 24px rgb(0 0 0 / 0.06);
+  --shadow-lg: 0 2px 6px rgb(0 0 0 / 0.06), 0 24px 64px rgb(0 0 0 / 0.16);
+  --shadow-thumb: 0 1px 3px rgb(0 0 0 / 0.12), 0 1px 1px rgb(0 0 0 / 0.04);
+
+  /* Corner radius */
+  --radius-row: 12px;
+  --radius-card: 20px;
+  --radius-sheet: 28px;
+
+  /* Type scale (loosely follows Apple's HIG) */
+  --text-large-title: 2rem;
+  --text-large-title--line-height: 1.1;
+  --text-large-title--letter-spacing: -0.02em;
+  --text-large-title--font-weight: 700;
+  --text-title: 1.375rem;
+  --text-title--line-height: 1.2;
+  --text-title--letter-spacing: -0.01em;
+  --text-title--font-weight: 700;
+  --text-headline: 1.0625rem;
+  --text-headline--line-height: 1.3;
+  --text-headline--letter-spacing: -0.005em;
+  --text-headline--font-weight: 600;
+  --text-body: 0.9375rem;
+  --text-body--line-height: 1.45;
+  --text-footnote: 0.8125rem;
+  --text-footnote--line-height: 1.4;
+  --text-caption: 0.75rem;
+  --text-caption--line-height: 1.35;
+
+  /* Motion. The prefers-reduced-motion rule at the bottom disables all of these. */
+  --ease-spring: cubic-bezier(0.32, 0.72, 0, 1);
+  --animate-sheet-up: sheet-up 380ms var(--ease-spring) both;
+  --animate-sheet-down: sheet-down 260ms ease-in both;
+  --animate-fade-in: fade-in 200ms ease-out both;
+  --animate-fade-out: fade-out 200ms ease-in both;
+  --animate-pop-in: pop-in 220ms var(--ease-spring) both;
+  --animate-pop-in-fast: pop-in 140ms var(--ease-spring) both;
+  --animate-pop-out: pop-out 160ms ease-in both;
+  --animate-greeting-in: greeting-in 420ms var(--ease-spring) 120ms both;
+
+  @keyframes sheet-up {
+    from { transform: translateY(100%); }
+    to { transform: translateY(0); }
   }
 
-  #social .button-icon {
-    filter: invert(1) brightness(2);
+  @keyframes sheet-down {
+    from { transform: translateY(0); }
+    to { transform: translateY(100%); }
   }
+
+  @keyframes fade-in {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+
+  @keyframes fade-out {
+    from { opacity: 1; }
+    to { opacity: 0; }
+  }
+
+  @keyframes pop-in {
+    from { opacity: 0; transform: scale(0.96); }
+    to { opacity: 1; transform: scale(1); }
+  }
+
+  @keyframes pop-out {
+    from { opacity: 1; transform: scale(1); }
+    to { opacity: 0; transform: scale(0.96); }
+  }
+
+  @keyframes greeting-in {
+    from { opacity: 0; transform: translateY(6px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+}
+
+/*
+ * Dark theme: follows the OS setting. Only token values change; components never need `dark:`
+ * variants except for the fixed course/provider palettes. Contrast targets (WCAG AA 4.5:1) were
+ * checked with axe-core on every screen. Notes:
+ *   - surface-raised is DARKER than surface here, so "quieter" areas (empty weekend columns, hovers)
+ *     stay quieter, as in light mode; elevated (menus, sheets) is lighter, for depth.
+ *   - on-ink flips to dark: ink buttons become light buttons with dark text.
+ *   - Shadows barely show on black, so cards rely on their hairline borders; shadows are deepened.
+ */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-canvas: #000000;
+    --color-surface: #1c1c1e;
+    --color-surface-raised: #141416;
+    --color-elevated: #2c2c2e;
+    --color-grouped: #000000;
+    --color-thumb: #636366;
+
+    --color-ink: #f5f5f7;
+    --color-ink-soft: #d1d1d6;
+    --color-ink-muted: #a1a1a6;
+    --color-ink-faint: #8e8e93;
+    --color-on-ink: #1c1c1e;
+
+    --color-line: rgb(255 255 255 / 0.1);
+    --color-line-strong: rgb(255 255 255 / 0.18);
+    --color-grid: rgb(255 255 255 / 0.07);
+    --color-fill: rgb(255 255 255 / 0.08);
+    --color-fill-strong: rgb(255 255 255 / 0.14);
+
+    --color-accent: #9d9dff;
+    --color-accent-soft: rgb(125 125 255 / 0.2);
+    --color-accent-fill: #5e5ce6;
+    --color-danger: #ff8a80;
+    --color-danger-soft: rgb(255 69 58 / 0.16);
+    --color-danger-fill: #d70015;
+    --color-success: #30d158;
+    --color-success-soft: rgb(48 209 88 / 0.16);
+
+    --shadow-sm: 0 1px 2px rgb(0 0 0 / 0.5);
+    --shadow-md: 0 1px 2px rgb(0 0 0 / 0.5), 0 8px 24px rgb(0 0 0 / 0.45);
+    --shadow-lg: 0 2px 6px rgb(0 0 0 / 0.5), 0 24px 64px rgb(0 0 0 / 0.65);
+    --shadow-thumb: 0 1px 3px rgb(0 0 0 / 0.5), 0 1px 1px rgb(0 0 0 / 0.3);
+  }
+}
+
+:root {
+  /* Lets native controls (date/time pickers, scrollbars) follow the theme. */
+  color-scheme: light dark;
+  font-family: var(--font-sans);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  height: 100%;
 }
 
 body {
   margin: 0;
+  background: var(--color-canvas);
+  color: var(--color-ink);
 }
 
-#root {
-  width: 1126px;
-  max-width: 100%;
-  margin: 0 auto;
-  text-align: center;
-  border-inline: 1px solid var(--border);
-  min-height: 100svh;
-  display: flex;
-  flex-direction: column;
-  box-sizing: border-box;
-}
+/* Press feedback: a quick shrink on tap/click, like iOS buttons. */
+@utility pressable {
+  transition-property: color, background-color, border-color, box-shadow, scale;
+  transition-duration: 150ms;
+  transition-timing-function: ease-out;
 
-h1,
-h2 {
-  font-family: var(--heading);
-  font-weight: 500;
-  color: var(--text-h);
-}
-
-h1 {
-  font-size: 56px;
-  letter-spacing: -1.68px;
-  margin: 32px 0;
-  @media (max-width: 1024px) {
-    font-size: 36px;
-    margin: 20px 0;
+  &:active:not(:disabled) {
+    scale: 0.97;
   }
 }
-h2 {
-  font-size: 24px;
-  line-height: 118%;
-  letter-spacing: -0.24px;
-  margin: 0 0 8px;
-  @media (max-width: 1024px) {
-    font-size: 20px;
+
+/* Scrolls normally (wheel, touch, keyboard) but draws no scroll bar. */
+@utility scrollbar-none {
+  scrollbar-width: none;
+
+  &::-webkit-scrollbar {
+    display: none;
   }
 }
-p {
-  margin: 0;
+
+.calendar-scroll-area {
+  scrollbar-color: transparent transparent;
+  scrollbar-width: thin;
+  -webkit-overflow-scrolling: touch;
 }
 
-code,
-.counter {
-  font-family: var(--mono);
-  display: inline-flex;
-  border-radius: 4px;
-  color: var(--text-h);
+/* Mouse users can grab and drag the calendar (hooks/useDragToScroll.js). */
+@media (pointer: fine) {
+  .calendar-scroll-area {
+    cursor: grab;
+  }
+
+  .calendar-scroll-area[data-dragging],
+  .calendar-scroll-area[data-dragging] * {
+    cursor: grabbing;
+    user-select: none;
+  }
 }
 
-code {
-  font-size: 15px;
-  line-height: 135%;
-  padding: 4px 8px;
-  background: var(--code-bg);
+.calendar-scroll-area::-webkit-scrollbar {
+  width: 0;
+  height: 7px;
+}
+
+.calendar-scroll-area::-webkit-scrollbar:vertical {
+  display: none;
+}
+
+.calendar-scroll-area::-webkit-scrollbar:horizontal {
+  height: 7px;
+}
+
+.calendar-scroll-area::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.calendar-scroll-area::-webkit-scrollbar-thumb {
+  border: 2px solid var(--color-surface);
+  border-radius: 9999px;
+  background: var(--color-line-strong);
+}
+
+@layer components {
+  .app-label {
+    @apply mb-1.5 block text-footnote font-medium text-ink-soft;
+  }
+
+  /* 16px on small screens stops iOS Safari from zooming in on focus. */
+  .app-field {
+    @apply w-full rounded-row border border-line-strong bg-surface px-3 py-2.5 text-base text-ink transition md:text-body;
+  }
+
+  .app-field::placeholder {
+    color: var(--color-ink-faint);
+  }
+
+  .app-field:focus {
+    border-color: color-mix(in srgb, var(--color-accent) 70%, transparent);
+    outline: none;
+    box-shadow: 0 0 0 3px color-mix(in srgb, var(--color-accent) 14%, transparent);
+  }
+
+  .app-dialog {
+    @apply w-full max-h-[90dvh] overflow-y-auto rounded-t-sheet border border-line bg-elevated p-5 shadow-lg sm:p-6 md:max-w-md md:rounded-sheet;
+  }
+
+  .app-button-primary {
+    @apply pressable inline-flex items-center justify-center gap-2 rounded-full bg-ink px-4 py-2.5 text-sm font-semibold text-on-ink hover:bg-ink-soft;
+  }
+
+  .app-button-secondary {
+    @apply pressable inline-flex items-center justify-center gap-2 rounded-full border border-line-strong bg-surface px-4 py-2.5 text-sm font-medium text-ink hover:bg-fill;
+  }
+
+  .app-icon-button {
+    @apply pressable inline-flex h-9 w-9 items-center justify-center rounded-full bg-fill text-ink-muted hover:bg-fill-strong hover:text-ink;
+  }
+
+  /*
+   * Welcome, Get started, sign-in: big touch targets in the style of iOS onboarding flows.
+   * 56px tall, 17px text, fully rounded. Primary is ink (black in light, white in dark).
+   */
+  .flow-cta {
+    @apply pressable inline-flex h-14 w-full items-center justify-center gap-2 rounded-full bg-ink px-6 text-[1.0625rem] font-semibold text-on-ink hover:bg-ink-soft disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .flow-cta-secondary {
+    @apply pressable inline-flex h-14 w-full items-center justify-center gap-2 rounded-full bg-fill px-6 text-[1.0625rem] font-semibold text-ink hover:bg-fill-strong disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .flow-cta:focus-visible,
+  .flow-cta-secondary:focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 3px;
+  }
+
+  .flow-link {
+    @apply rounded font-semibold text-ink underline decoration-line-strong decoration-2 underline-offset-4 hover:decoration-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent;
+  }
+
+  /*
+   * Sign-in provider buttons. Brand colours are fixed by each provider's guidelines, so they're the one
+   * place outside the token system (like the course palette). Google: light #fff/#747775/#1f1f1f,
+   * dark #131314/#8e918f/#e3e3e3.
+   */
+  .brand-button {
+    @apply pressable relative inline-flex h-14 w-full items-center justify-center gap-3 rounded-full border px-5 text-[1.0625rem] font-medium disabled:cursor-not-allowed disabled:opacity-60;
+  }
+
+  .brand-button:focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+  }
+
+  .brand-button-google {
+    border-color: #747775;
+    background: #ffffff;
+    color: #1f1f1f;
+  }
+
+  .brand-button-google:hover:not(:disabled) {
+    background: #f8f9fa;
+  }
+
+
+  @media (prefers-color-scheme: dark) {
+    .brand-button-google {
+      border-color: #8e918f;
+      background: #131314;
+      color: #e3e3e3;
+    }
+
+    .brand-button-google:hover:not(:disabled) {
+      background: #1e1f20;
+    }
+  }
+}
+
+/*
+ * Reduced motion. Animations keep a tiny duration so `animationend` still fires (Sheet unmounts on it).
+ * Transitions get exactly 0s: a non-zero duration here would turn on transitions for EVERY property on
+ * every element (transition-property defaults to `all`), so layout changes such as the calendar's
+ * column widths would lag a frame behind, and the calendar would position itself on the stale widths.
+ */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0s !important;
+    transition-delay: 0s !important;
+  }
 }
