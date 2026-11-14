@@ -1,0 +1,20 @@
+{
+  "name": "certpath-semo-scraper",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Scrapes SEMO's public class schedule into backend/data/ (imported by backend/scripts/import_semo_courses.py).",
+  "scripts": {
+    "test": "jest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cheerio": "^1.2.0",
+    "playwright": "^1.65.0"
+  },
+  "devDependencies": {
+    "jest": "^30.5.2"
+  }
+}

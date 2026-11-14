@@ -1,0 +1,1156 @@
+[
+  {
+    "title": "Intro to Computer Program & AI",
+    "crn": "22920",
+    "courseCode": "CS 101",
+    "section": "BX1",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "9:30 am - 10:45 am",
+        "days": "R",
+        "location": "Dempster Hall 026",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Ethan S Chou (P)"
+      },
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Ethan S Chou (P)"
+      }
+    ]
+  },
+  {
+    "title": "Computer Science I",
+    "crn": "23269",
+    "courseCode": "CS 155",
+    "section": "758",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "9:00 am - 10:15 am",
+        "days": "M",
+        "location": "Southeast MO State U-Sikeston 110",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Waleed H Amer (P)"
+      }
+    ]
+  },
+  {
+    "title": "Computer Science I",
+    "crn": "23270",
+    "courseCode": "CS 155",
+    "section": "779",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "9:00 am - 10:15 am",
+        "days": "M",
+        "location": "Southeast MO State U-Kennett 122",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Waleed H Amer (P)"
+      }
+    ]
+  },
+  {
+    "title": "Computer Science I",
+    "crn": "22975",
+    "courseCode": "CS 155",
+    "section": "BX2",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "10:30 am - 11:45 am",
+        "days": "M",
+        "location": "Dempster Hall 026",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Waleed H Amer (P)"
+      },
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Waleed H Amer (P)"
+      }
+    ]
+  },
+  {
+    "title": "Computer Science I",
+    "crn": "23367",
+    "courseCode": "CS 155",
+    "section": "BX3",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "9:30 am - 10:45 am",
+        "days": "T",
+        "location": "Dempster Hall 001",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Waleed H Amer (P)"
+      },
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Waleed H Amer (P)"
+      }
+    ]
+  },
+  {
+    "title": "Computer Science I",
+    "crn": "22974",
+    "courseCode": "CS 155",
+    "section": "FX1",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "9:00 am - 10:15 am",
+        "days": "M",
+        "location": "Dempster Hall 026",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Waleed H Amer (P)"
+      },
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Waleed H Amer (P)"
+      }
+    ]
+  },
+  {
+    "title": "Video Game Theory",
+    "crn": "22922",
+    "courseCode": "CS 207",
+    "section": "BX1",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "9:30 am - 10:45 am",
+        "days": "T",
+        "location": "Dempster Hall 026",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Ethan S Chou (P)"
+      },
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Ethan S Chou (P)"
+      }
+    ]
+  },
+  {
+    "title": "Discrete Structures I",
+    "crn": "22972",
+    "courseCode": "CS 245",
+    "section": "BX1",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "8:00 am - 9:15 am",
+        "days": "T",
+        "location": "Dempster Hall 108",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Waldyr Dias Benits Junior (P)"
+      },
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Waldyr Dias Benits Junior (P)"
+      }
+    ]
+  },
+  {
+    "title": "Discrete Structures I",
+    "crn": "22973",
+    "courseCode": "CS 245",
+    "section": "BX2",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "8:00 am - 9:15 am",
+        "days": "R",
+        "location": "Dempster Hall 109",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Waldyr Dias Benits Junior (P)"
+      },
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Waldyr Dias Benits Junior (P)"
+      }
+    ]
+  },
+  {
+    "title": "Computer Science II",
+    "crn": "22979",
+    "courseCode": "CS 265",
+    "section": "BX1",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "2:30 pm - 3:45 pm",
+        "days": "W",
+        "location": "Dempster Hall 108",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Ziping Liu (P)"
+      },
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Ziping Liu (P)"
+      }
+    ]
+  },
+  {
+    "title": "Comp Syst & Assembly Lang",
+    "crn": "22960",
+    "courseCode": "CS 288",
+    "section": "BX3",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "12:30 pm - 2:50 pm",
+        "days": "R",
+        "location": "Dempster Hall 108",
+        "dateRange": "Jan 19, 2027 - Mar 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Reshmi Mitra (P)"
+      },
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jan 19, 2027 - Mar 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Reshmi Mitra (P)"
+      }
+    ]
+  },
+  {
+    "title": "Computer Science III",
+    "crn": "22980",
+    "courseCode": "CS 300",
+    "section": "BX1",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "4:00 pm - 5:15 pm",
+        "days": "W",
+        "location": "Dempster Hall 108",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Ziping Liu (P)"
+      },
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Ziping Liu (P)"
+      }
+    ]
+  },
+  {
+    "title": "Analysis of Algorithms",
+    "crn": "22945",
+    "courseCode": "CS 350",
+    "section": "BX1",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "9:00 am - 10:15 am",
+        "days": "M",
+        "location": "Dempster Hall 109",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Juefei Yuan (P)"
+      },
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Juefei Yuan (P)"
+      }
+    ]
+  },
+  {
+    "title": "C & the Posix Environment",
+    "crn": "22934",
+    "courseCode": "CS 351",
+    "section": "BX1",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "10:00 am - 11:50 am",
+        "days": "W",
+        "location": "Seabaugh Polytechnic Building 218",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "David Bruce Miller (P)"
+      },
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "David Bruce Miller (P)"
+      }
+    ]
+  },
+  {
+    "title": "Game Programming I",
+    "crn": "22946",
+    "courseCode": "CS 373",
+    "section": "BX1",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "9:00 am - 10:15 am",
+        "days": "W",
+        "location": "Dempster Hall 109",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Juefei Yuan (P)"
+      },
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Juefei Yuan (P)"
+      }
+    ]
+  },
+  {
+    "title": "Com Operating System",
+    "crn": "22948",
+    "courseCode": "CS 380",
+    "section": "01",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "10:00 am - 11:15 am",
+        "days": "M",
+        "location": "Dempster Hall 108",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Junaid Shuja (P)"
+      }
+    ]
+  },
+  {
+    "title": "Com Operating System",
+    "crn": "23281",
+    "courseCode": "CS 380",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Junaid Shuja (P)"
+      }
+    ]
+  },
+  {
+    "title": "Com Operating System",
+    "crn": "23366",
+    "courseCode": "CS 380",
+    "section": "BX3",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "3:30 pm - 4:45 pm",
+        "days": "R",
+        "location": "Dempster Hall 022",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Reshmi Mitra (P)"
+      },
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Reshmi Mitra (P)"
+      }
+    ]
+  },
+  {
+    "title": "Programming Language",
+    "crn": "22939",
+    "courseCode": "CS 390",
+    "section": "BX1",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "1:00 pm - 2:15 pm",
+        "days": "M",
+        "location": "Dempster Hall 026",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Indranil Roy (P)"
+      },
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Indranil Roy (P)"
+      }
+    ]
+  },
+  {
+    "title": "Mixed Reality Game Dev w/ HCI",
+    "crn": "23343",
+    "courseCode": "CS 404",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Suhair H Amer (P)"
+      }
+    ]
+  },
+  {
+    "title": "Data Analytics",
+    "crn": "22981",
+    "courseCode": "CS 433",
+    "section": "BX1",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "5:30 pm - 7:50 pm",
+        "days": "W",
+        "location": "Dempster Hall 108",
+        "dateRange": "Jan 19, 2027 - Mar 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Ziping Liu (P)"
+      },
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jan 19, 2027 - Mar 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Ziping Liu (P)"
+      }
+    ]
+  },
+  {
+    "title": "Database",
+    "crn": "22956",
+    "courseCode": "CS 440",
+    "section": "BX1",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "10:30 am - 11:45 am",
+        "days": "M",
+        "location": "Dempster Hall 109",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Mario A Guimaraes (P)"
+      },
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Mario A Guimaraes (P)"
+      }
+    ]
+  },
+  {
+    "title": "Software Engineer I",
+    "crn": "22949",
+    "courseCode": "CS 445",
+    "section": "02",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "1:00 pm - 2:50 pm",
+        "days": "M",
+        "location": "Dempster Hall 108",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Junaid Shuja (P)"
+      }
+    ]
+  },
+  {
+    "title": "Software Engineer I",
+    "crn": "23282",
+    "courseCode": "CS 445",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Junaid Shuja (P)"
+      }
+    ]
+  },
+  {
+    "title": "Machine Learning",
+    "crn": "22983",
+    "courseCode": "CS 453",
+    "section": "BX1",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "5:30 pm - 7:50 pm",
+        "days": "W",
+        "location": "Dempster Hall 108",
+        "dateRange": "Mar 11, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Ziping Liu (P)"
+      },
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Mar 11, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Ziping Liu (P)"
+      }
+    ]
+  },
+  {
+    "title": "Parallel and Distributed Comp",
+    "crn": "22940",
+    "courseCode": "CS 461",
+    "section": "BX1",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "11:30 am - 12:45 pm",
+        "days": "M",
+        "location": "Dempster Hall 108",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Indranil Roy (P)"
+      },
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Indranil Roy (P)"
+      }
+    ]
+  },
+  {
+    "title": "Dev of Education/Serious Games",
+    "crn": "23344",
+    "courseCode": "CS 469",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Junaid Shuja (P)"
+      }
+    ]
+  },
+  {
+    "title": "Game Programming II",
+    "crn": "23283",
+    "courseCode": "CS 473",
+    "section": "01",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "11:00 am - 12:15 pm",
+        "days": "R",
+        "location": "Dempster Hall 026",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Ethan S Chou (P)"
+      }
+    ]
+  },
+  {
+    "title": "Game Programming II",
+    "crn": "23284",
+    "courseCode": "CS 473",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Ethan S Chou (P)"
+      }
+    ]
+  },
+  {
+    "title": "Data Communications",
+    "crn": "22927",
+    "courseCode": "CS 480",
+    "section": "FX2",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "2:00 pm - 3:50 pm",
+        "days": "M",
+        "location": "Seabaugh Polytechnic Building 218",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "David Bruce Miller (P)"
+      },
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "David Bruce Miller (P)"
+      }
+    ]
+  },
+  {
+    "title": "Data Communications",
+    "crn": "23368",
+    "courseCode": "CS 480",
+    "section": "FX3",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "10:00 am - 11:50 am",
+        "days": "M",
+        "location": "Seabaugh Polytechnic Building 218",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "David Bruce Miller (P)"
+      },
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "David Bruce Miller (P)"
+      }
+    ]
+  },
+  {
+    "title": "Senior Seminar",
+    "crn": "22923",
+    "courseCode": "CS 495",
+    "section": "BX2",
+    "creditHours": 1,
+    "schedule": [
+      {
+        "timeRange": "3:00 pm - 3:50 pm",
+        "days": "M",
+        "location": "Dempster Hall 026",
+        "dateRange": "Mar 11, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Ethan S Chou (P)"
+      },
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Mar 11, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Ethan S Chou (P)"
+      }
+    ]
+  },
+  {
+    "title": "Capstone Experience",
+    "crn": "22961",
+    "courseCode": "CS 499",
+    "section": "FX2",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "3:00 pm - 4:15 pm",
+        "days": "T",
+        "location": "Dempster Hall 108",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Reshmi Mitra (P)"
+      },
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Reshmi Mitra (P)"
+      }
+    ]
+  },
+  {
+    "title": "Fundamentals of Programming",
+    "crn": "22941",
+    "courseCode": "CS 500",
+    "section": "BX2",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "2:30 pm - 4:50 pm",
+        "days": "M",
+        "location": "Dempster Hall 023",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Indranil Roy (P)"
+      },
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Indranil Roy (P)"
+      }
+    ]
+  },
+  {
+    "title": "Fundamentals of Computing",
+    "crn": "22962",
+    "courseCode": "CS 503",
+    "section": "BX1",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "12:30 pm - 2:50 pm",
+        "days": "T",
+        "location": "Dempster Hall 022",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Reshmi Mitra (P)"
+      },
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Reshmi Mitra (P)"
+      }
+    ]
+  },
+  {
+    "title": "Data Mining",
+    "crn": "22943",
+    "courseCode": "CS 505",
+    "section": "BX1",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "1:30 pm - 3:50 pm",
+        "days": "T",
+        "location": "Dempster Hall 026",
+        "dateRange": "Mar 11, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Indranil Roy (P)"
+      },
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Mar 11, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Indranil Roy (P)"
+      }
+    ]
+  },
+  {
+    "title": "Distributed Cloud Computing",
+    "crn": "22950",
+    "courseCode": "CS 506",
+    "section": "BX1",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "1:30 pm - 3:50 pm",
+        "days": "R",
+        "location": "Dempster Hall 026",
+        "dateRange": "Mar 11, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Junaid Shuja (P)"
+      },
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Mar 11, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Junaid Shuja (P)"
+      }
+    ]
+  },
+  {
+    "title": "Mobile Computing",
+    "crn": "22916",
+    "courseCode": "CS 533",
+    "section": "BX1",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "1:30 pm - 3:50 pm",
+        "days": "W",
+        "location": "Dempster Hall 109",
+        "dateRange": "Jan 19, 2027 - Mar 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Xiaoming Liu (P)"
+      },
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jan 19, 2027 - Mar 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Xiaoming Liu (P)"
+      }
+    ]
+  },
+  {
+    "title": "Adv Artificial Intelligence",
+    "crn": "22947",
+    "courseCode": "CS 591",
+    "section": "BX1",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "2:30 pm - 3:50 pm",
+        "days": "M",
+        "location": "Dempster Hall 109",
+        "dateRange": "Jan 19, 2027 - Mar 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Juefei Yuan (P)"
+      },
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jan 19, 2027 - Mar 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Juefei Yuan (P)"
+      }
+    ]
+  },
+  {
+    "title": "Intro to Data Analytics",
+    "crn": "22982",
+    "courseCode": "CS 603",
+    "section": "BX1",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "5:30 pm - 7:50 pm",
+        "days": "W",
+        "location": "Dempster Hall 022",
+        "dateRange": "Jan 19, 2027 - Mar 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "TBA"
+      },
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jan 19, 2027 - Mar 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "TBA"
+      }
+    ]
+  },
+  {
+    "title": "Research Methods",
+    "crn": "22952",
+    "courseCode": "CS 605",
+    "section": "BX1",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "12:00 pm - 2:20 pm",
+        "days": "R",
+        "location": "Dempster Hall 109",
+        "dateRange": "Jan 19, 2027 - Mar 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Mario Alberto Garcia (P)"
+      },
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jan 19, 2027 - Mar 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Mario Alberto Garcia (P)"
+      }
+    ]
+  },
+  {
+    "title": "Advanced Programming Languages",
+    "crn": "22942",
+    "courseCode": "CS 609",
+    "section": "BX2",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "10:00 am - 12:20 pm",
+        "days": "R",
+        "location": "Dempster Hall 108",
+        "dateRange": "Mar 11, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Indranil Roy (P)"
+      },
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Mar 11, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Indranil Roy (P)"
+      }
+    ]
+  },
+  {
+    "title": "Curr Topics Human Comp Interac",
+    "crn": "22912",
+    "courseCode": "CS 630",
+    "section": "BX1",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "9:30 am - 11:50 am",
+        "days": "T",
+        "location": "Dempster Hall 109",
+        "dateRange": "Jan 19, 2027 - Mar 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Suhair H Amer (P)"
+      },
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jan 19, 2027 - Mar 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Suhair H Amer (P)"
+      }
+    ]
+  },
+  {
+    "title": "Advanced Software Engineering",
+    "crn": "22970",
+    "courseCode": "CS 631",
+    "section": "BX1",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "9:30 am - 11:50 am",
+        "days": "T",
+        "location": "Dempster Hall 108",
+        "dateRange": "Mar 11, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Waldyr Dias Benits Junior (P)"
+      },
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Mar 11, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Waldyr Dias Benits Junior (P)"
+      }
+    ]
+  },
+  {
+    "title": "Machine Learning",
+    "crn": "22984",
+    "courseCode": "CS 634",
+    "section": "BX1",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "5:30 pm - 7:50 pm",
+        "days": "W",
+        "location": "Dempster Hall 026",
+        "dateRange": "Mar 11, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "TBA"
+      },
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Mar 11, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "TBA"
+      }
+    ]
+  },
+  {
+    "title": "Advanced Database Systems",
+    "crn": "22957",
+    "courseCode": "CS 640",
+    "section": "BX1",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "12:00 pm - 2:20 pm",
+        "days": "T",
+        "location": "Dempster Hall 109",
+        "dateRange": "Mar 11, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Mario A Guimaraes (P)"
+      },
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Mar 11, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Mario A Guimaraes (P)"
+      }
+    ]
+  },
+  {
+    "title": "Fundamentals of Deep Learning",
+    "crn": "22944",
+    "courseCode": "CS 653",
+    "section": "BX1",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "2:30 pm - 3:50 pm",
+        "days": "M",
+        "location": "Dempster Hall 109",
+        "dateRange": "Mar 11, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Juefei Yuan (P)"
+      },
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Mar 11, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Juefei Yuan (P)"
+      }
+    ]
+  },
+  {
+    "title": "Applied Cryptography",
+    "crn": "22971",
+    "courseCode": "CS 653",
+    "section": "BX3",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "9:30 am - 11:50 am",
+        "days": "R",
+        "location": "Dempster Hall 109",
+        "dateRange": "Jan 19, 2027 - Mar 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Waldyr Dias Benits Junior (P)"
+      },
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jan 19, 2027 - Mar 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Waldyr Dias Benits Junior (P)"
+      }
+    ]
+  },
+  {
+    "title": "Graduate Project",
+    "crn": "22965",
+    "courseCode": "CS 690",
+    "section": "742",
+    "creditHours": 0,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Internship/Practicum",
+        "instructor": "Suhair H Amer (P)"
+      }
+    ]
+  },
+  {
+    "title": "Thesis Research I",
+    "crn": "23325",
+    "courseCode": "CS 697",
+    "section": "745",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Ind Study/Dir Reading/Thesis",
+        "instructor": "Ziping Liu (P)"
+      }
+    ]
+  }
+]

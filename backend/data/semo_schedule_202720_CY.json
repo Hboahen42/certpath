@@ -1,0 +1,379 @@
+[
+  {
+    "title": "Intro to Cybersecurity & AI",
+    "crn": "22953",
+    "courseCode": "CY 201",
+    "section": "BX1",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "12:00 pm - 1:15 pm",
+        "days": "T",
+        "location": "Dempster Hall 108",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Mario Alberto Garcia (P)"
+      },
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Mario Alberto Garcia (P)"
+      }
+    ]
+  },
+  {
+    "title": "Intro to Cybersecurity & AI",
+    "crn": "23365",
+    "courseCode": "CY 201",
+    "section": "BX2",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "11:00 am - 12:15 pm",
+        "days": "R",
+        "location": "Dempster Hall 024",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Reshmi Mitra (P)"
+      },
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Reshmi Mitra (P)"
+      }
+    ]
+  },
+  {
+    "title": "Access Control",
+    "crn": "22935",
+    "courseCode": "CY 320",
+    "section": "BX1",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "9:30 am - 11:50 am",
+        "days": "T",
+        "location": "Dempster Hall 108",
+        "dateRange": "Jan 19, 2027 - Mar 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Zhouzhou Li (P)"
+      },
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jan 19, 2027 - Mar 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Zhouzhou Li (P)"
+      }
+    ]
+  },
+  {
+    "title": "Web Application Security",
+    "crn": "22936",
+    "courseCode": "CY 410",
+    "section": "BX1",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "9:30 am - 11:50 am",
+        "days": "T",
+        "location": "Dempster Hall 109",
+        "dateRange": "Mar 11, 2027 - May 14, 2027",
+        "type": "Lecture/Lab Course",
+        "instructor": "Zhouzhou Li (P)"
+      },
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Mar 11, 2027 - May 14, 2027",
+        "type": "Lecture/Lab Course",
+        "instructor": "Zhouzhou Li (P)"
+      }
+    ]
+  },
+  {
+    "title": "Computer Forensics",
+    "crn": "22954",
+    "courseCode": "CY 420",
+    "section": "BX1",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "1:30 pm - 2:45 pm",
+        "days": "T",
+        "location": "Dempster Hall 108",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture/Lab Course",
+        "instructor": "Mario Alberto Garcia (P)"
+      },
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture/Lab Course",
+        "instructor": "Mario Alberto Garcia (P)"
+      }
+    ]
+  },
+  {
+    "title": "Cloud Computing",
+    "crn": "23289",
+    "courseCode": "CY 440",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Juefei Yuan (P)"
+      }
+    ]
+  },
+  {
+    "title": "Intro to Cyber Operations",
+    "crn": "22919",
+    "courseCode": "CY 450",
+    "section": "BX1",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "10:30 am - 11:45 am",
+        "days": "W",
+        "location": "Dempster Hall 108",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Xiaoming Liu (P)"
+      },
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Xiaoming Liu (P)"
+      }
+    ]
+  },
+  {
+    "title": "Intro to Cybersecurity",
+    "crn": "22937",
+    "courseCode": "CY 501",
+    "section": "BX1",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "9:30 am - 11:50 am",
+        "days": "R",
+        "location": "Dempster Hall 108",
+        "dateRange": "Jan 19, 2027 - Mar 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Zhouzhou Li (P)"
+      },
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jan 19, 2027 - Mar 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Zhouzhou Li (P)"
+      }
+    ]
+  },
+  {
+    "title": "Info Security & Assurance",
+    "crn": "22938",
+    "courseCode": "CY 510",
+    "section": "BX1",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "9:30 am - 11:50 am",
+        "days": "R",
+        "location": "Dempster Hall 109",
+        "dateRange": "Mar 11, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Zhouzhou Li (P)"
+      },
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Mar 11, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Zhouzhou Li (P)"
+      }
+    ]
+  },
+  {
+    "title": "Comp Network Security & Def",
+    "crn": "22951",
+    "courseCode": "CY 530",
+    "section": "BX1",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "1:30 pm - 3:50 pm",
+        "days": "R",
+        "location": "Dempster Hall 026",
+        "dateRange": "Jan 19, 2027 - Mar 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Junaid Shuja (P)"
+      },
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jan 19, 2027 - Mar 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Junaid Shuja (P)"
+      }
+    ]
+  },
+  {
+    "title": "Advanced Computer Forensics",
+    "crn": "22955",
+    "courseCode": "CY 620",
+    "section": "BX1",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "12:00 pm - 2:30 pm",
+        "days": "R",
+        "location": "Dempster Hall 109",
+        "dateRange": "Mar 11, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Mario Alberto Garcia (P)"
+      },
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Mar 11, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Mario Alberto Garcia (P)"
+      }
+    ]
+  },
+  {
+    "title": "2027 eCTF",
+    "crn": "23259",
+    "courseCode": "CY 643",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Ind Study/Dir Reading/Thesis",
+        "instructor": "Zhouzhou Li (P)"
+      }
+    ]
+  },
+  {
+    "title": "Resch Methods in Cybersecurity",
+    "crn": "23345",
+    "courseCode": "CY 655",
+    "section": "BX1",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "12:00 pm - 2:20 pm",
+        "days": "TR",
+        "location": "Dempster Hall 109",
+        "dateRange": "Jan 19, 2027 - Mar 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Mario Alberto Garcia (P)"
+      },
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jan 19, 2027 - Mar 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Mario Alberto Garcia (P)"
+      }
+    ]
+  },
+  {
+    "title": "Graduate Project",
+    "crn": "23275",
+    "courseCode": "CY 690",
+    "section": "741",
+    "creditHours": 0,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Internship/Practicum",
+        "instructor": "Suhair H Amer (P)"
+      }
+    ]
+  },
+  {
+    "title": "Thesis Research I",
+    "crn": "23371",
+    "courseCode": "CY 691",
+    "section": "742",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Thesis",
+        "instructor": "Junaid Shuja (P)"
+      }
+    ]
+  },
+  {
+    "title": "Thesis Research II",
+    "crn": "23288",
+    "courseCode": "CY 692",
+    "section": "741",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Thesis",
+        "instructor": "Junaid Shuja (P)"
+      }
+    ]
+  },
+  {
+    "title": "Thesis Research II",
+    "crn": "23377",
+    "courseCode": "CY 692",
+    "section": "742",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Thesis",
+        "instructor": "Reshmi Mitra (P)"
+      }
+    ]
+  }
+]

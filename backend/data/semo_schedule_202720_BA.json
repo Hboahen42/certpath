@@ -1,0 +1,905 @@
+[
+  {
+    "title": "The Business Universe",
+    "crn": "20631",
+    "courseCode": "BA 101",
+    "section": "01",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "12:30 pm - 1:45 pm",
+        "days": "TR",
+        "location": "Dempster Hall 124",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Erin Rae Fluegge (P)"
+      }
+    ]
+  },
+  {
+    "title": "The Business Universe",
+    "crn": "20869",
+    "courseCode": "BA 101",
+    "section": "019",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "12:30 pm - 1:45 pm",
+        "days": "TR",
+        "location": "Dempster Hall 025",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Siddhartha Kushwaha (P)"
+      }
+    ]
+  },
+  {
+    "title": "The Business Universe",
+    "crn": "20632",
+    "courseCode": "BA 101",
+    "section": "02",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "12:30 pm - 1:45 pm",
+        "days": "TR",
+        "location": "Dempster Hall 127",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Rebecca J Lohmann (P)"
+      }
+    ]
+  },
+  {
+    "title": "The Business Universe",
+    "crn": "20633",
+    "courseCode": "BA 101",
+    "section": "03",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "12:30 pm - 1:45 pm",
+        "days": "TR",
+        "location": "Dempster Hall 247",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Paul D Melvin (P)"
+      }
+    ]
+  },
+  {
+    "title": "The Business Universe",
+    "crn": "20867",
+    "courseCode": "BA 101",
+    "section": "759",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "12:30 pm - 1:45 pm",
+        "days": "TR",
+        "location": "Southeast MO State U-Sikeston 116",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Siddhartha Kushwaha (P)"
+      }
+    ]
+  },
+  {
+    "title": "The Business Universe",
+    "crn": "20868",
+    "courseCode": "BA 101",
+    "section": "779",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "12:30 pm - 1:45 pm",
+        "days": "TR",
+        "location": "Southeast MO State U-Kennett 115",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Siddhartha Kushwaha (P)"
+      }
+    ]
+  },
+  {
+    "title": "Business Communication",
+    "crn": "20797",
+    "courseCode": "BA 252",
+    "section": "01",
+    "creditHours": 2,
+    "schedule": [
+      {
+        "timeRange": "11:00 am - 12:15 pm",
+        "days": "T",
+        "location": "Dempster Hall 127",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Edward Andrew Crowley (P)"
+      },
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Edward Andrew Crowley (P)"
+      }
+    ]
+  },
+  {
+    "title": "Business Communication",
+    "crn": "20799",
+    "courseCode": "BA 252",
+    "section": "740",
+    "creditHours": 2,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jan 19, 2027 - Mar 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Quantella Marie Noto (P)"
+      }
+    ]
+  },
+  {
+    "title": "Business Communication",
+    "crn": "20800",
+    "courseCode": "BA 252",
+    "section": "741",
+    "creditHours": 2,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Christopher J Dittmer (P)"
+      }
+    ]
+  },
+  {
+    "title": "Business Communication",
+    "crn": "20801",
+    "courseCode": "BA 252",
+    "section": "742",
+    "creditHours": 2,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Mar 11, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Scott Thorne (P)"
+      }
+    ]
+  },
+  {
+    "title": "Business Communication",
+    "crn": "20798",
+    "courseCode": "BA 252",
+    "section": "743",
+    "creditHours": 2,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jan 19, 2027 - Mar 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Claire Cho (P)"
+      }
+    ]
+  },
+  {
+    "title": "Applied Ethical Leadership",
+    "crn": "20802",
+    "courseCode": "BA 400",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Mar 11, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Christine A Cunningham Ladwig (P)"
+      }
+    ]
+  },
+  {
+    "title": "Professionalism",
+    "crn": "20279",
+    "courseCode": "BA 452",
+    "section": "740",
+    "creditHours": 1,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jan 19, 2027 - Mar 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Quantella Marie Noto (P)"
+      }
+    ]
+  },
+  {
+    "title": "Professionalism",
+    "crn": "20406",
+    "courseCode": "BA 452",
+    "section": "741",
+    "creditHours": 1,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Mar 11, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Scott Thorne (P)"
+      }
+    ]
+  },
+  {
+    "title": "Professionalism",
+    "crn": "20407",
+    "courseCode": "BA 452",
+    "section": "742",
+    "creditHours": 1,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Mar 11, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Edward Andrew Crowley (P)"
+      }
+    ]
+  },
+  {
+    "title": "Professionalism",
+    "crn": "22209",
+    "courseCode": "BA 452",
+    "section": "743",
+    "creditHours": 1,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Mar 11, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Christopher J Dittmer (P)"
+      }
+    ]
+  },
+  {
+    "title": "Professionalism",
+    "crn": "22208",
+    "courseCode": "BA 452",
+    "section": "744",
+    "creditHours": 1,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Jan 19, 2027 - Mar 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Claire Cho (P)"
+      }
+    ]
+  },
+  {
+    "title": "Business Internship",
+    "crn": "20711",
+    "courseCode": "BA 473",
+    "section": "01",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Internship/Practicum",
+        "instructor": "Moutusi Maity (P)"
+      }
+    ]
+  },
+  {
+    "title": "Business Internship",
+    "crn": "22664",
+    "courseCode": "BA 473",
+    "section": "02",
+    "creditHours": 2,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Internship/Practicum",
+        "instructor": "Moutusi Maity (P)"
+      }
+    ]
+  },
+  {
+    "title": "Business Internship",
+    "crn": "22665",
+    "courseCode": "BA 473",
+    "section": "03",
+    "creditHours": 9,
+    "schedule": []
+  },
+  {
+    "title": "Business Internship",
+    "crn": "22753",
+    "courseCode": "BA 473",
+    "section": "04",
+    "creditHours": 4,
+    "schedule": []
+  },
+  {
+    "title": "Business Internship",
+    "crn": "22784",
+    "courseCode": "BA 473",
+    "section": "05",
+    "creditHours": 6,
+    "schedule": []
+  },
+  {
+    "title": "Business Internship",
+    "crn": "22810",
+    "courseCode": "BA 473",
+    "section": "06",
+    "creditHours": 1,
+    "schedule": []
+  },
+  {
+    "title": "Business Internship",
+    "crn": "22833",
+    "courseCode": "BA 473",
+    "section": "10",
+    "creditHours": 3,
+    "schedule": []
+  },
+  {
+    "title": "Business Internship",
+    "crn": "22719",
+    "courseCode": "BA 473",
+    "section": "46",
+    "creditHours": 6,
+    "schedule": []
+  },
+  {
+    "title": "Business Policy & Strategy",
+    "crn": "20838",
+    "courseCode": "BA 490",
+    "section": "01",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "11:00 am - 12:15 pm",
+        "days": "TR",
+        "location": "Dempster Hall 126",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "James L Caldwell (P)"
+      }
+    ]
+  },
+  {
+    "title": "Business Policy & Strategy",
+    "crn": "20659",
+    "courseCode": "BA 490",
+    "section": "WR1",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Mar 11, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Ismatillo T Mardanov (P)"
+      }
+    ]
+  },
+  {
+    "title": "Business Policy & Strategy",
+    "crn": "21069",
+    "courseCode": "BA 490",
+    "section": "Z74",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "12:00 am - 11:59 pm",
+        "days": "MTWRFSU",
+        "location": "WEB",
+        "dateRange": "Dec 21, 2026 - Jan 15, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "James L Caldwell (P)"
+      }
+    ]
+  },
+  {
+    "title": "Ind Study in Bus Admin",
+    "crn": "22250",
+    "courseCode": "BA 493",
+    "section": "01",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Mar 11, 2027 - May 14, 2027",
+        "type": "Ind Study/Dir Reading/Thesis",
+        "instructor": "TBA"
+      }
+    ]
+  },
+  {
+    "title": "Ind Study in Bus Admin",
+    "crn": "22756",
+    "courseCode": "BA 493",
+    "section": "02",
+    "creditHours": 3,
+    "schedule": []
+  },
+  {
+    "title": "Global Logistics",
+    "crn": "22422",
+    "courseCode": "BA 550",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Mar 11, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Gangaraju Vanteddu (P)"
+      }
+    ]
+  },
+  {
+    "title": "Topics in Int'l Business",
+    "crn": "22572",
+    "courseCode": "BA 560",
+    "section": "20",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Mark Phillip Farley (P)"
+      }
+    ]
+  },
+  {
+    "title": "Topics in Int'l Business",
+    "crn": "22760",
+    "courseCode": "BA 560",
+    "section": "21",
+    "creditHours": 3,
+    "schedule": []
+  },
+  {
+    "title": "Org Behavior in Practice",
+    "crn": "20408",
+    "courseCode": "BA 600",
+    "section": "BX1",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "7:00 pm - 9:50 pm",
+        "days": "T",
+        "location": "TBA",
+        "dateRange": "Jan 19, 2027 - Mar 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "James L Caldwell (P)"
+      },
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jan 19, 2027 - Mar 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "James L Caldwell (P)"
+      }
+    ]
+  },
+  {
+    "title": "Business Statistics Essentials",
+    "crn": "21356",
+    "courseCode": "BA 601",
+    "section": "740",
+    "creditHours": 1,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Jan 19, 2027 - Mar 10, 2027",
+        "type": "Ind Study/Dir Reading/Thesis",
+        "instructor": "Gillian M Nicholls (P)"
+      }
+    ]
+  },
+  {
+    "title": "Business Statistics Essentials",
+    "crn": "21357",
+    "courseCode": "BA 601",
+    "section": "741",
+    "creditHours": 1,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Mar 11, 2027 - May 14, 2027",
+        "type": "Ind Study/Dir Reading/Thesis",
+        "instructor": "Gillian M Nicholls (P)"
+      }
+    ]
+  },
+  {
+    "title": "Business Accounting Essentials",
+    "crn": "21358",
+    "courseCode": "BA 602",
+    "section": "740",
+    "creditHours": 1,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Jan 19, 2027 - Mar 10, 2027",
+        "type": "Ind Study/Dir Reading/Thesis",
+        "instructor": "Gillian M Nicholls (P)"
+      }
+    ]
+  },
+  {
+    "title": "Business Accounting Essentials",
+    "crn": "21359",
+    "courseCode": "BA 602",
+    "section": "741",
+    "creditHours": 1,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Mar 11, 2027 - May 14, 2027",
+        "type": "Ind Study/Dir Reading/Thesis",
+        "instructor": "Gillian M Nicholls (P)"
+      }
+    ]
+  },
+  {
+    "title": "Business Microecon Essentials",
+    "crn": "21417",
+    "courseCode": "BA 603",
+    "section": "740",
+    "creditHours": 1,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Jan 19, 2027 - Mar 10, 2027",
+        "type": "Ind Study/Dir Reading/Thesis",
+        "instructor": "Gillian M Nicholls (P)"
+      }
+    ]
+  },
+  {
+    "title": "Business Microecon Essentials",
+    "crn": "21418",
+    "courseCode": "BA 603",
+    "section": "741",
+    "creditHours": 1,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Mar 11, 2027 - May 14, 2027",
+        "type": "Ind Study/Dir Reading/Thesis",
+        "instructor": "Gillian M Nicholls (P)"
+      }
+    ]
+  },
+  {
+    "title": "Business Finance Essentials",
+    "crn": "21419",
+    "courseCode": "BA 604",
+    "section": "740",
+    "creditHours": 1,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Jan 19, 2027 - Mar 10, 2027",
+        "type": "Ind Study/Dir Reading/Thesis",
+        "instructor": "Gillian M Nicholls (P)"
+      }
+    ]
+  },
+  {
+    "title": "Business Finance Essentials",
+    "crn": "21420",
+    "courseCode": "BA 604",
+    "section": "741",
+    "creditHours": 1,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Mar 11, 2027 - May 14, 2027",
+        "type": "Ind Study/Dir Reading/Thesis",
+        "instructor": "Gillian M Nicholls (P)"
+      }
+    ]
+  },
+  {
+    "title": "Bus Info Systems Essentials",
+    "crn": "21360",
+    "courseCode": "BA 605",
+    "section": "740",
+    "creditHours": 1,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Jan 19, 2027 - Mar 10, 2027",
+        "type": "Ind Study/Dir Reading/Thesis",
+        "instructor": "Gillian M Nicholls (P)"
+      }
+    ]
+  },
+  {
+    "title": "Bus Info Systems Essentials",
+    "crn": "21361",
+    "courseCode": "BA 605",
+    "section": "741",
+    "creditHours": 1,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Mar 11, 2027 - May 14, 2027",
+        "type": "Ind Study/Dir Reading/Thesis",
+        "instructor": "Gillian M Nicholls (P)"
+      }
+    ]
+  },
+  {
+    "title": "Grad Business Mgmt Essentials",
+    "crn": "22419",
+    "courseCode": "BA 607",
+    "section": "740",
+    "creditHours": 1,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Jan 19, 2027 - Mar 10, 2027",
+        "type": "Ind Study/Dir Reading/Thesis",
+        "instructor": "Gillian M Nicholls (P)"
+      }
+    ]
+  },
+  {
+    "title": "Grad Business Mgmt Essentials",
+    "crn": "22420",
+    "courseCode": "BA 607",
+    "section": "741",
+    "creditHours": 1,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Mar 11, 2027 - May 14, 2027",
+        "type": "Ind Study/Dir Reading/Thesis",
+        "instructor": "Gillian M Nicholls (P)"
+      }
+    ]
+  },
+  {
+    "title": "Business Research Methods",
+    "crn": "20081",
+    "courseCode": "BA 620",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Jan 19, 2027 - Mar 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Gillian M Nicholls (P)"
+      }
+    ]
+  },
+  {
+    "title": "Int Dec Info System",
+    "crn": "20247",
+    "courseCode": "BA 630",
+    "section": "FX1",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "5:00 pm - 6:15 pm",
+        "days": "TR",
+        "location": "Dempster Hall 001",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Dana Schwieger (P)"
+      },
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Dana Schwieger (P)"
+      }
+    ]
+  },
+  {
+    "title": "Strategic Dec Making",
+    "crn": "20073",
+    "courseCode": "BA 650",
+    "section": "01",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "7:00 pm - 9:50 pm",
+        "days": "W",
+        "location": "Dempster Hall 024",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Christopher J Dittmer (P)"
+      }
+    ]
+  },
+  {
+    "title": "Strategic Dec Making",
+    "crn": "22707",
+    "courseCode": "BA 650",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Christopher J Dittmer (P)"
+      }
+    ]
+  },
+  {
+    "title": "Strategic Marketing",
+    "crn": "20409",
+    "courseCode": "BA 651",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Mar 11, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Siddhartha Kushwaha (P)"
+      }
+    ]
+  },
+  {
+    "title": "Appl Research",
+    "crn": "22811",
+    "courseCode": "BA 657",
+    "section": "01",
+    "creditHours": 3,
+    "schedule": []
+  },
+  {
+    "title": "Appl Research",
+    "crn": "22802",
+    "courseCode": "BA 657",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": []
+  },
+  {
+    "title": "Business Internship",
+    "crn": "20803",
+    "courseCode": "BA 658",
+    "section": "01",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Internship/Practicum",
+        "instructor": "Moutusi Maity (P)"
+      }
+    ]
+  },
+  {
+    "title": "Accounting for Managers",
+    "crn": "20429",
+    "courseCode": "BA 660",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Mar 11, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Christine A Cunningham Ladwig (P)"
+      }
+    ]
+  },
+  {
+    "title": "Managerial Finance",
+    "crn": "20072",
+    "courseCode": "BA 668",
+    "section": "FX1",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "5:30 pm - 6:45 pm",
+        "days": "TR",
+        "location": "TBA",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Frederick A Adjei (P)"
+      }
+    ]
+  },
+  {
+    "title": "Operations Mgmt",
+    "crn": "23209",
+    "courseCode": "BA 678",
+    "section": "BX1",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "4:00 pm - 5:15 pm",
+        "days": "MW",
+        "location": "Dempster Hall 124",
+        "dateRange": "Jan 19, 2027 - May 14, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Gillian M Nicholls (P)"
+      }
+    ]
+  }
+]
