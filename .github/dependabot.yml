@@ -38,6 +38,13 @@ updates:
       interval: weekly
       day: monday
     open-pull-requests-limit: 5
+    # Pinned by Supabase's Python libraries (postgrest needs httpx<0.29, realtime needs websockets<16), so newer
+    # versions can't be installed. Remove these once a supabase/postgrest/realtime update allows them.
+    ignore:
+      - dependency-name: httpx
+        versions: ['>=0.29']
+      - dependency-name: websockets
+        versions: ['>=16']
     groups:
       backend-minor-and-patch:
         update-types: [minor, patch]
