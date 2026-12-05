@@ -361,6 +361,11 @@ five steps, one at a time:
 
 ## Discovered During Work
 
+- [x] GitHub Actions CI (2026-12-05, user request): `.github/workflows/ci.yml` on push to main, pull requests and
+  by hand. Jobs: frontend (lint, Jest, build), backend (pytest), scraper data (Jest), database (local Supabase stack
+  with only db/auth/REST/gateway: pgTAP, frontend + backend integration tests with the stack's demo keys and a
+  generated Fernet key). No repository secrets. README badge + "Continuous integration" section. Checked before
+  pushing: every suite passes in a clean clone without .env files, and the database steps pass locally.
 - [x] GitHub issues check (2026-12-05, user request): issues #1-#8 (user stories, titles only) all map to built
   features. #2 "remove courses" had no test for removing your own class: added AC-3.11 with
   `CourseDetails.test.jsx` (confirm first, Cancel removes nothing) and `hooks/usePlannedCourses.test.jsx` (a removed

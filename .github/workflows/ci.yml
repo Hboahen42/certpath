@@ -1,0 +1,127 @@
+# Runs every test suite on each push to main and on every pull request. The README badge shows the result.
+# No secrets are needed: unit tests mock Supabase and the AI providers, and the database job uses a throwaway
+# local Supabase stack with its standard demo keys (never Supabase Cloud).
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+# A newer push to the same branch cancels the run still in progress.
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+env:
+  NODE_VERSION: '26'
+  PYTHON_VERSION: '3.14'
+
+jobs:
+  frontend:
+    name: Frontend (lint, Jest, build)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: npm ci
+      - run: npm run lint
+      - run: npx jest --ci
+      - run: npm run build
+
+  backend:
+    name: Backend (pytest)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          cache: pip
+          cache-dependency-path: backend/requirements.txt
+      - run: pip install -r requirements.txt
+      - run: python -m pytest -q
+
+  scraper:
+    name: Scraper data (Jest)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: backend/scraper
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: npm
+          cache-dependency-path: backend/scraper/package-lock.json
+      - run: npm ci
+      - run: npx jest --ci
+
+  database:
+    name: Database (pgTAP + integration)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: npm
+          cache-dependency-path: |
+            package-lock.json
+            frontend/package-lock.json
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          cache: pip
+          cache-dependency-path: backend/requirements.txt
+      - name: Install the Supabase CLI and test dependencies
+        run: |
+          npm ci
+          npm ci --prefix frontend
+          pip install -r backend/requirements.txt
+
+      # Only the database, auth, REST API and gateway are needed; skipping the rest makes startup faster.
+      - name: Start local Supabase (migrations applied)
+        run: npx supabase start -x studio,imgproxy,storage-api,realtime,edge-runtime,logflare,vector,mailpit,postgres-meta,supavisor
+
+      - name: Database tests (pgTAP, RLS)
+        run: npx supabase test db
+
+      - name: Export the local stack's URL and demo keys
+        run: |
+          npx supabase status -o env | grep -E '^(API_URL|ANON_KEY|SERVICE_ROLE_KEY|PUBLISHABLE_KEY)=' | tr -d '"' >> "$GITHUB_ENV"
+          echo "CERTPATH_KEY_ENCRYPTION_KEYS=$(python -c 'from cryptography.fernet import Fernet; print(Fernet.generate_key().decode())')" >> "$GITHUB_ENV"
+
+      - name: Frontend integration tests (planned courses against the local stack)
+        working-directory: frontend
+        env:
+          CERTPATH_LOCAL_DB_TEST: '1'
+        run: SUPABASE_URL="$API_URL" SUPABASE_ANON_KEY="$ANON_KEY" SUPABASE_SERVICE_ROLE_KEY="$SERVICE_ROLE_KEY" npx jest --ci tests/integration
+
+      - name: Backend integration test (encrypted AI key store against the local stack)
+        working-directory: backend
+        env:
+          CERTPATH_LOCAL_DB_TEST: '1'
+        run: |
+          LOCAL_SUPABASE_URL="$API_URL" LOCAL_SUPABASE_ANON_KEY="$ANON_KEY" LOCAL_SUPABASE_SERVICE_ROLE_KEY="$SERVICE_ROLE_KEY" \
+          SUPABASE_URL="$API_URL" SUPABASE_PUBLISHABLE_KEY="$PUBLISHABLE_KEY" \
+          python -m pytest -q tests/test_local_db_keys.py
+
+      - name: Stop local Supabase
+        if: always()
+        run: npx supabase stop --no-backup

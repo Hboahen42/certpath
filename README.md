@@ -1,5 +1,7 @@
 # CertPath
 
+[![CI](https://github.com/Hboahen42/certpath/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Hboahen42/certpath/actions/workflows/ci.yml)
+
 Student course planning and certification recommendations: build semester schedules, view classes in a
 weekly calendar, catch time conflicts, and see which certifications your coursework is heading toward.
 
@@ -300,6 +302,21 @@ backend/.venv/Scripts/python.exe -m pytest backend/tests -v
 
 Tests use fake Supabase settings and never contact a real project.
 
+## Continuous integration
+
+`.github/workflows/ci.yml` runs on every push to `main` and every pull request (and by hand from the Actions tab).
+The badge at the top shows the latest result on `main`. Four jobs run in parallel:
+
+| Job | What it runs |
+|---|---|
+| Frontend | `npm run lint`, Jest (logic and component tests), `npm run build` |
+| Backend | `pytest` |
+| Scraper data | Jest checks on the scraped SEMO schedule in `backend/data/` |
+| Database | A throwaway local Supabase stack: pgTAP RLS tests, then the frontend and backend integration tests |
+
+No secrets are needed: unit tests mock Supabase and the AI providers, and the database job uses the local stack's
+standard demo keys, never Supabase Cloud. Click the badge to see each run's logs.
+
 ## Project workflow
 
 This repo uses the Context Engineering PRP workflow (`/generate-prp`, `/execute-prp`); project rules
@@ -316,6 +333,7 @@ CertPath/
 │   └── scripts/         import_semo_courses.py (loads backend/data/ into Supabase)
 ├── supabase/            config.toml, migrations/, tests/database/ (pgTAP)
 ├── docs/                SPEC.md, ACCEPTANCE.md (AC-x.y criteria, one named test each), TASKS.md; course/ (SRS, worksheets)
+├── .github/workflows/   ci.yml: runs every test suite on GitHub (see Continuous integration)
 ├── .claude/             Claude Code context, PRPs, commands
 └── package.json         Project-root tools only: the Supabase CLI (npx supabase ...)
 ```
