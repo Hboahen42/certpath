@@ -3,6 +3,26 @@
 Student course planning and certification recommendations: build semester schedules, view classes in a
 weekly calendar, catch time conflicts, and see which certifications your coursework is heading toward.
 
+## Team Members
+
+- Humphrey Boahen
+- Nazha Hossain
+
+## Project Abstract
+
+CertPath is a college course tracking and certification recommendation
+system designed to help students connect their academic coursework with
+relevant professional certifications. Users will enter or track the
+classes they are taking during a semester, along with their major and
+academic interests. Based on those courses, the system will recommend
+certifications related to the subjects and skills covered in the
+student's classes. The system will also help students organize their
+semester courses and view their academic progress in one place. The goal
+is to help students understand how their college coursework connects to
+industry certifications and career development.
+
+Our development process (Scrum, GitHub Projects board) is described in [PROCESS.md](PROCESS.md).
+
 > Status: sign-in (email + password, and Google), onboarding, saved semesters and planned courses, and
 > search of Southeast Missouri State University's public class schedule all run on Supabase.
 > Planned courses are not registrations, and catalog listings don't mean a seat is available.
