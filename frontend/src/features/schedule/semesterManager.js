@@ -267,19 +267,3 @@ export function getAdjacentSemesters(semesters, courses, selectedId) {
   return { previous: ordered[index - 1]?.semester ?? null, next: ordered[index + 1]?.semester ?? null }
 }
 
-/**
- * The soonest semester starting after today that already has classes, for an "upcoming semester" link:
- * { semester, classCount, firstClassDate } (firstClassDate null when none of its classes has a date).
- * Null when there is none, or when it is the semester being viewed.
- */
-export function findUpcomingSemester(semesters, courses, today, selectedId) {
-  const todayEnd = endOfDay(today)
-  const upcoming = datedSemesters(semesters, courses)
-    .find(entry => entry.range.start > todayEnd && entry.courses.length > 0)
-  if (!upcoming || upcoming.semester.id === selectedId) return null
-  return {
-    semester: upcoming.semester,
-    classCount: upcoming.courses.length,
-    firstClassDate: getSemesterSpan(upcoming.courses)?.firstDate ?? null,
-  }
-}

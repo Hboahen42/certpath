@@ -1,12 +1,12 @@
-import { useState } from 'react'
-import { CalendarDays, Clock, Coins, Hash, Layers, MapPin, Pencil, User, X } from 'lucide-react'
+import { Fragment, useState } from 'react'
+import { CalendarDays, CalendarRange, Clock, Coins, Hash, Home, Layers, Pencil, User, X } from 'lucide-react'
 import Sheet from '../ui/Sheet'
 import ConfirmSheet from '../ui/ConfirmSheet'
-import { formatTimeRange12h } from '../../lib/time'
+import { formatFullTimeRange12h } from '../../lib/time'
+import { formatCompactDays } from '../../features/schedule/catalogDisplay'
 import {
   courseLabel,
   formatMeetingDates,
-  formatMeetingDays,
   getDisplayMeetings,
   getInstructors,
   isScheduledMeeting,
@@ -70,13 +70,17 @@ export default function CourseDetails({ course, semesterName = null, colorClass 
             {meetings.length === 0 && <Row icon={Clock} label="Meets">Online / no set time</Row>}
             {meetings.map(meeting => {
               const dates = formatMeetingDates(meeting)
-              const detail = [meeting.location, dates].filter(Boolean).join(' · ')
+              const isScheduled = isScheduledMeeting(meeting)
               return (
-                <Row key={meeting.id} icon={isScheduledMeeting(meeting) ? Clock : MapPin} label="Meets" detail={detail || null}>
-                  {isScheduledMeeting(meeting)
-                    ? <>{formatMeetingDays(meeting)} · <span className="tabular-nums">{formatTimeRange12h(meeting.startTime, meeting.endTime)}</span></>
-                    : 'Online / no set time'}
-                </Row>
+                <Fragment key={meeting.id}>
+                  <Row icon={Clock} label={isScheduled ? 'Time' : 'Meets'}>
+                    {isScheduled
+                      ? <>{formatCompactDays(meeting.days)}: <span className="tabular-nums">{formatFullTimeRange12h(meeting.startTime, meeting.endTime)}</span></>
+                      : 'Online / no set time'}
+                  </Row>
+                  {dates && <Row icon={CalendarRange} label="Dates">{dates}</Row>}
+                  {meeting.location && <Row icon={Home} label="Location">{meeting.location}</Row>}
+                </Fragment>
               )
             })}
             {instructors.length > 0 && (
@@ -96,8 +100,7 @@ export default function CourseDetails({ course, semesterName = null, colorClass 
 
           {current.crn && (
             <p className="mt-2 text-caption text-ink-muted">
-              From SEMO&apos;s public class schedule. Planned here only; it doesn&apos;t register you.
-              To change its times, remove it and add a different section.
+              This is planning and tracking purposes only. You still need to register for this class through SEMO&apos;s official registration system.
             </p>
           )}
 

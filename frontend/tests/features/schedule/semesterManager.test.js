@@ -3,7 +3,6 @@ import { createEmptyMeeting, validateClassForm } from '../../../src/features/sch
 import {
   deleteSemesterMessage,
   findSemesterForRange,
-  findUpcomingSemester,
   getAdjacentSemesters,
   parseSemesterName,
   semesterDateRange,
@@ -25,7 +24,7 @@ const meeting = { ...createEmptyMeeting(0), days: '135', startTime: '09:00', end
 const form = courseCode => ({ courseCode, title: 'Software Engineering', credits: '3', meetings: [meeting] })
 
 describe('SemesterManager', () => {
-  it('TC-06 (REQ-3): rejects a duplicate course in the same semester, regardless of case', () => {
+  it('AC-3.4 TC-06 (REQ-3): rejects a duplicate course in the same semester, regardless of case', () => {
     expect(validateClassForm(form('cs445'), [{ courseCode: 'CS445' }]).courseCode)
       .toBe('This course already exists in this semester')
   })
@@ -59,7 +58,7 @@ describe('termMatchesSemester', () => {
     expect(termMatchesSemester(spring2027, 'spring 2027')).toBe(true)
   })
 
-  it('rejects the Spring 2027 term for Fall 2026 (Jan 19 – May 14 sections in a fall semester)', () => {
+  it('AC-2.3 rejects the Spring 2027 term for Fall 2026 (Jan 19 – May 14 sections in a fall semester)', () => {
     expect(termMatchesSemester(spring2027, 'Fall 2026')).toBe(false)
     expect(termMatchesSemester(spring2027, 'Spring 2026')).toBe(false)
     expect(termMatchesSemester(spring2027, 'Fall 2027')).toBe(false)
@@ -159,42 +158,8 @@ describe('getAdjacentSemesters', () => {
   })
 })
 
-describe('findUpcomingSemester', () => {
-  const today = d(2026, 11, 30)
-  const semesters = [
-    { id: 'fall26', name: 'Fall 2026' },
-    { id: 'spring27', name: 'Spring 2027' },
-    { id: 'fall27', name: 'Fall 2027' },
-  ]
-  const springClasses = [meetingCourse('spring27', '2027-01-19', '2027-05-14'), meetingCourse('spring27', '2027-01-20', '2027-05-14')]
-
-  it('returns the next semester with classes, its class count and first class date', () => {
-    const upcoming = findUpcomingSemester(semesters, springClasses, today, 'fall26')
-    expect(upcoming.semester.id).toBe('spring27')
-    expect(upcoming.classCount).toBe(2)
-    // Tuesday meetings from Jan 19: the first one is Jan 19 itself.
-    expect(upcoming.firstClassDate.toDateString()).toBe(d(2027, 1, 19).toDateString())
-  })
-
-  it('edge case: skips a future semester without classes for a later one that has them', () => {
-    const fallClasses = [meetingCourse('fall27', '2027-08-24', '2027-12-10')]
-    expect(findUpcomingSemester(semesters, fallClasses, today, 'fall26').semester.id).toBe('fall27')
-  })
-
-  it('edge case: classes without dates still count, with no first class date', () => {
-    const online = [{ semester: 'spring27', courseCode: 'CS101', meetings: [{ days: '', startTime: null, endTime: null }] }]
-    expect(findUpcomingSemester(semesters, online, today, 'fall26')).toMatchObject({ classCount: 1, firstClassDate: null })
-  })
-
-  it('failure cases: null with no future classes, when already viewing it, or for a semester that has started', () => {
-    expect(findUpcomingSemester(semesters, [], today, 'fall26')).toBeNull()
-    expect(findUpcomingSemester(semesters, springClasses, today, 'spring27')).toBeNull()
-    expect(findUpcomingSemester(semesters, [meetingCourse('fall26', '2026-08-24', '2026-12-11')], today, 'spring27')).toBeNull()
-  })
-})
-
 describe('deleteSemesterMessage', () => {
-  it('says how many classes are deleted with the semester', () => {
+  it('AC-2.5 says how many classes are deleted with the semester', () => {
     expect(deleteSemesterMessage('Fall 2026', 4))
       .toBe("Fall 2026 and its 4 planned classes will be deleted. This can't be undone.")
   })
@@ -243,7 +208,7 @@ describe('semesterYearOptions / suggestNextSemester', () => {
     expect(semesterYearOptions(today)).toEqual([2025, 2026, 2027, 2028, 2029])
   })
 
-  it('suggests the term after today that the student does not have', () => {
+  it('AC-2.1 suggests the term after today that the student does not have', () => {
     expect(suggestNextSemester([], today)).toEqual({ season: 'Spring', year: 2027 })
     expect(suggestNextSemester([spring2027], today)).toEqual({ season: 'Summer', year: 2027 })
     expect(suggestNextSemester([], new Date(2027, 5, 10))).toEqual({ season: 'Fall', year: 2027 })
@@ -259,7 +224,7 @@ describe('semesterYearOptions / suggestNextSemester', () => {
 })
 
 describe('hasSemesterForTerm', () => {
-  it('finds a semester for the same season and year, including legacy names', () => {
+  it('AC-2.2 finds a semester for the same season and year, including legacy names', () => {
     expect(hasSemesterForTerm([fall2026], 'Fall', 2026)).toBe(true)
     expect(hasSemesterForTerm([{ id: 9, name: 'fall 2026 (draft)' }], 'Fall', 2026)).toBe(true)
   })
@@ -356,7 +321,7 @@ describe('orderSemesters', () => {
 })
 
 describe('pickDefaultSemester', () => {
-  it('picks the semester covering today', () => {
+  it('AC-2.4 picks the semester covering today', () => {
     expect(pickDefaultSemester([spring2027, fall2026], [], new Date(2026, 11, 2))).toBe(1)
   })
 

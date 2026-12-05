@@ -1,6 +1,6 @@
 // Course block palette: a tinted fill with dark text of the same hue. Red/rose is left out on purpose
 // so it never looks like the red used for schedule conflicts. Dark mode (the `dark:` classes follow the
-// OS theme, like the tokens in index.css): a translucent tint of the same hue on the dark surface with
+// app's theme, like the tokens in index.css): a translucent tint of the same hue on the dark surface with
 // near-white text.
 export const COURSE_COLORS = [
   'bg-sky-100 text-sky-950 dark:bg-sky-500/20 dark:text-sky-100',

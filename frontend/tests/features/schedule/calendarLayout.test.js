@@ -53,7 +53,7 @@ describe('formatRangeLabel', () => {
 })
 
 describe('getViewAnchor', () => {
-  it('week view starts on Sunday', () => {
+  it('AC-4.3 week view starts on Sunday', () => {
     expect(iso(getViewAnchor(day(2027, 1, 21), 'week'))).toBe('2027-1-17')
   })
 
@@ -89,7 +89,7 @@ describe('layoutDayEvents', () => {
     expect(geometry(layoutDayEvents([ev(b), ev(a)]))).toEqual([[1, 0, 100, false], [2, 0, 100, false]])
   })
 
-  it('puts two overlapping classes side by side, whenever they start', () => {
+  it('AC-4.2 puts two overlapping classes side by side, whenever they start', () => {
     const a = course(1, meeting('a', '1', '09:00', '10:00'))
     const b = course(2, meeting('b', '1', '09:45', '10:30'))
     const c = course(3, meeting('c', '1', '13:00', '14:00'))

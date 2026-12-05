@@ -13,7 +13,7 @@ import {
 } from '../../features/schedule/calendarLayout'
 
 // Hours drawn on the grid. The default "school day" is 6 AM–11 PM (the current-time line is hidden
-// outside it). The full day is an opt-in mode for a future Settings toggle (see `showFullDay`).
+// outside it). The full day is opt-in: Settings > Calendar > Show the full day (see `showFullDay`).
 const SCHOOL_DAY_HOURS = { startHour: 6, endHour: 23 }
 const FULL_DAY_HOURS = { startHour: 0, endHour: 24 }
 const HOUR_HEIGHT = 64

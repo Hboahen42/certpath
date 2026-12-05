@@ -3,16 +3,15 @@ import { pickCalendarShortcut } from '../../../src/features/schedule/calendarSho
 
 const d = (y, m, day, h = 0) => new Date(y, m - 1, day, h)
 const today = d(2026, 11, 30, 15)
-const spring = { semester: { id: 'spring27', name: 'Spring 2027' }, classCount: 1, firstClassDate: d(2027, 1, 21) }
 
 describe('pickCalendarShortcut', () => {
-  it('offers the upcoming semester while today is on screen', () => {
-    expect(pickCalendarShortcut({ visibleRange: { start: d(2026, 11, 29), end: d(2026, 12, 5) }, today, upcoming: spring }))
-      .toEqual({ kind: 'semester', semester: spring.semester })
+  it('does not offer a shortcut while today is already on screen', () => {
+    expect(pickCalendarShortcut({ visibleRange: { start: d(2026, 11, 29), end: d(2026, 12, 5) }, today }))
+      .toBeNull()
   })
 
-  it('offers Today, pointing back, after scrolling ahead (even when a semester could be offered)', () => {
-    expect(pickCalendarShortcut({ visibleRange: { start: d(2027, 1, 17), end: d(2027, 1, 23) }, today, upcoming: spring }))
+  it('offers Today, pointing back, after scrolling ahead', () => {
+    expect(pickCalendarShortcut({ visibleRange: { start: d(2027, 1, 17), end: d(2027, 1, 23) }, today }))
       .toEqual({ kind: 'today', direction: 'back' })
   })
 
@@ -26,8 +25,7 @@ describe('pickCalendarShortcut', () => {
     expect(pickCalendarShortcut({ visibleRange: { start: d(2026, 11, 28), end: d(2026, 11, 30) }, today: d(2026, 11, 30, 23) })).toBeNull()
   })
 
-  it('failure cases: nothing before the grid has measured, or with nothing to offer', () => {
-    expect(pickCalendarShortcut({ visibleRange: null, today, upcoming: spring })).toBeNull()
-    expect(pickCalendarShortcut({ visibleRange: { start: d(2026, 11, 29), end: d(2026, 12, 5) }, today, upcoming: null })).toBeNull()
+  it('offers nothing before the grid has measured', () => {
+    expect(pickCalendarShortcut({ visibleRange: null, today })).toBeNull()
   })
 })

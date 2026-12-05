@@ -1,5 +1,12 @@
 import { describe, expect, it } from '@jest/globals'
-import { formatHours, formatMinutesUntil, formatTime12h, formatTimeRange12h, timeToMinutes } from '../../src/lib/time'
+import {
+  formatFullTimeRange12h,
+  formatHours,
+  formatMinutesUntil,
+  formatTime12h,
+  formatTimeRange12h,
+  timeToMinutes,
+} from '../../src/lib/time'
 
 describe('formatMinutesUntil', () => {
   it('formats minutes and hours', () => {
@@ -77,5 +84,17 @@ describe('formatTimeRange12h', () => {
   it('returns an empty string if either time is invalid', () => {
     expect(formatTimeRange12h('09:00', 'later')).toBe('')
     expect(formatTimeRange12h(null, '10:00')).toBe('')
+  })
+})
+
+describe('formatFullTimeRange12h', () => {
+  it('keeps minutes and meridiem on both ends of a range', () => {
+    expect(formatFullTimeRange12h('15:00', '16:15')).toBe('3:00pm - 4:15pm')
+    expect(formatFullTimeRange12h('11:30', '12:45')).toBe('11:30am - 12:45pm')
+  })
+
+  it('returns an empty string if either time is invalid', () => {
+    expect(formatFullTimeRange12h('15:00', 'later')).toBe('')
+    expect(formatFullTimeRange12h(null, '16:15')).toBe('')
   })
 })

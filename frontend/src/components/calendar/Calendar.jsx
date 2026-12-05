@@ -9,7 +9,7 @@ import { useCalendarState } from '../../hooks/useCalendarState'
 import { courseLabel, getDisplayMeetings, hasScheduledMeeting } from '../../features/schedule/courseModel'
 import { findConflicts } from '../../features/schedule/scheduleStats'
 import { formatRangeLabel, getSemesterJumpTarget, getSemesterSpan } from '../../features/schedule/calendarLayout'
-import { findSemesterForRange, findUpcomingSemester, getAdjacentSemesters, semesterDateRange } from '../../features/schedule/semesterManager'
+import { findSemesterForRange, getAdjacentSemesters, semesterDateRange } from '../../features/schedule/semesterManager'
 
 // A glide that never reaches its target (the student scrolled away mid-way) stops waiting after this.
 const GLIDE_TIMEOUT_MS = 4000
@@ -21,8 +21,8 @@ const unscheduledLabel = (meetings) => {
   return meetings.length > 0 ? 'Time TBA' : 'No set time'
 }
 
-// Jumps to the semester before or after the selected one (by date). In the toolbar it's icon-only below
-// lg so the toolbar keeps one row (`showName` for the phone row); the name is always in the label.
+// Jumps to the semester before or after the selected one (by date). On phones, the next-term button
+// sits on the row below the view switcher, opposite the previous-term button.
 function SemesterJumpButton({ semester, direction, onSelect, showName = false }) {
   const Icon = direction === 'previous' ? ChevronLeft : ChevronRight
   return (
@@ -44,9 +44,9 @@ function SemesterJumpButton({ semester, direction, onSelect, showName = false })
 
 /*
  * showConflictHighlights / onToggleConflictHighlights: owned by the page (the greeting uses it too).
- * onSelectSemester: present when semesters can be changed from here: the previous/next buttons and the
- * upcoming-semester shortcut glide to a semester (see glideToSemester) and select it through
- * onAutoSelectSemester on arrival.
+ * showFullDay: Settings > Calendar > Show the full day (midnight to midnight instead of 6 AM–11 PM).
+ * onSelectSemester: present when semesters can be changed from here: the previous/next buttons glide to
+ * a semester (see glideToSemester) and select it through onAutoSelectSemester on arrival.
  * semesters / onAutoSelectSemester: scrolling past the selected semester's dates selects the semester
  * that covers the visible days (see findSemesterForRange); that switch doesn't move the calendar.
  */
@@ -61,6 +61,7 @@ export default function Calendar({
   now,
   showConflictHighlights = true,
   onToggleConflictHighlights,
+  showFullDay = false,
 }) {
   const {
     view,
@@ -78,13 +79,9 @@ export default function Calendar({
     () => getAdjacentSemesters(semesters, courses, selectedSemester),
     [semesters, courses, selectedSemester]
   )
-  // Floating "Today" / "Spring 2027" pill, shown only once the student stops scrolling.
+  // Floating "Today" pill, shown only when today is off screen and scrolling has stopped.
   const isScrollIdle = useScrollIdle()
-  const upcomingSemester = useMemo(
-    () => findUpcomingSemester(semesters, courses, now, selectedSemester),
-    [semesters, courses, now, selectedSemester]
-  )
-  const shortcut = pickCalendarShortcut({ visibleRange, today: now, upcoming: onSelectSemester ? upcomingSemester : null })
+  const shortcut = pickCalendarShortcut({ visibleRange, today: now })
 
   const hasSemesterJumps = Boolean(onSelectSemester && (previousSemester || nextSemester))
   const semesterRange = useMemo(
@@ -224,23 +221,23 @@ export default function Calendar({
             <span aria-hidden="true" className="hidden sm:inline">{conflictWord}</span>
           </button>
         )}
-        {hasSemesterJumps && (
-          // Phones get their own row below instead: the date range would have no room left.
+        {hasSemesterJumps && previousSemester && (
+          // Keep the previous-term jump by the date range; on phones it gets its own row.
           <div className="hidden shrink-0 items-center gap-1 sm:flex">
-            {previousSemester && (
-              <SemesterJumpButton semester={previousSemester} direction="previous" onSelect={glideToSemester} />
-            )}
-            {nextSemester && (
-              <SemesterJumpButton semester={nextSemester} direction="next" onSelect={glideToSemester} />
-            )}
+            <SemesterJumpButton semester={previousSemester} direction="previous" onSelect={glideToSemester} />
           </div>
         )}
-        <div className="ml-auto shrink-0">
+        <div className="ml-auto flex shrink-0 items-center gap-1">
+          {hasSemesterJumps && nextSemester && (
+            <div className="hidden sm:block">
+              <SemesterJumpButton semester={nextSemester} direction="next" onSelect={glideToSemester} />
+            </div>
+          )}
           <CalendarViewSwitcher view={view} setView={setView} />
         </div>
       </div>
 
-      {hasSemesterJumps && (
+      {hasSemesterJumps && (previousSemester || nextSemester) && (
         <div className="flex items-center gap-2 border-b border-line px-3 py-1.5 sm:hidden">
           {previousSemester && (
             <SemesterJumpButton semester={previousSemester} direction="previous" onSelect={glideToSemester} showName />
@@ -282,9 +279,10 @@ export default function Calendar({
         jumpRequest={jumpRequest}
         onVisibleRangeChange={handleVisibleRangeChange}
         showConflictHighlights={showConflictHighlights}
+        showFullDay={showFullDay}
       />
       {shortcut && isScrollIdle && (
-        <CalendarShortcut shortcut={shortcut} onToday={() => requestJump(now, true)} onSemester={glideToSemester} />
+        <CalendarShortcut shortcut={shortcut} onToday={() => requestJump(now, true)} />
       )}
     </section>
   )

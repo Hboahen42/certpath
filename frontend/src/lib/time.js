@@ -58,3 +58,18 @@ export function formatTimeRange12h(startTime, endTime) {
   }
   return `${formatTime12h(startTime)} – ${formatTime12h(endTime)}`
 }
+
+/** Full time range with minutes and lowercase meridiem: "3:00pm - 4:15pm". */
+export function formatFullTimeRange12h(startTime, endTime) {
+  const start = timeToMinutes(startTime)
+  const end = timeToMinutes(endTime)
+  if (start === null || end === null) return ''
+
+  const formatFullTime = (minutes) => {
+    const hours = Math.floor(minutes / 60)
+    const hour12 = hours % 12 || 12
+    return `${hour12}:${String(minutes % 60).padStart(2, '0')}${meridiemOf(minutes).toLowerCase()}`
+  }
+
+  return `${formatFullTime(start)} - ${formatFullTime(end)}`
+}

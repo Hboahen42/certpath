@@ -63,6 +63,7 @@ describe('getMeetingRange / isScheduledMeeting', () => {
     expect(getMeetingRange(online)).toBeNull()
     expect(isScheduledMeeting(online)).toBe(false)
     expect(isScheduledMeeting({ days: '', startTime: '09:00', endTime: '10:00' })).toBe(false) // no days
+    expect(isScheduledMeeting({ days: '5', startTime: null, endTime: null })).toBe(false) // no times
   })
 
   it('rejects zero-length, reversed and malformed times', () => {
@@ -122,7 +123,7 @@ describe('intersectDateRanges', () => {
 })
 
 describe('isMeetingOnDate', () => {
-  it('is true on a matching weekday inside the date range, boundaries included', () => {
+  it('AC-4.1 is true on a matching weekday inside the date range, boundaries included', () => {
     expect(isMeetingOnDate(lecture, day(2027, 1, 21))).toBe(true)
     expect(isMeetingOnDate(lecture, day(2027, 5, 13))).toBe(true)
     expect(isMeetingOnDate({ ...lecture, startDate: '2027-01-21' }, day(2027, 1, 21))).toBe(true)
@@ -142,7 +143,7 @@ describe('isMeetingOnDate', () => {
 })
 
 describe('getDisplayMeetings', () => {
-  it('drops the online meeting of a flex course (class time + online)', () => {
+  it('AC-4.4 drops the online meeting of a flex course (class time + online)', () => {
     expect(hasScheduledMeeting({ meetings: [lecture, online] })).toBe(true)
     expect(getDisplayMeetings({ meetings: [online, lecture] })).toEqual([lecture])
   })
@@ -161,6 +162,14 @@ describe('getDisplayMeetings', () => {
   it('treats a meeting with days but an invalid time as no set time', () => {
     const broken = { id: 'e', days: '1', startTime: '11:00', endTime: '10:00' }
     expect(getDisplayMeetings({ meetings: [broken, online] })).toEqual([broken, online])
+  })
+
+  it("hides partial day/time meetings from a flex section's displayed schedule", () => {
+    const timeWithoutDays = { id: 'f', days: '', startTime: '08:00', endTime: '15:00' }
+    const daysWithoutTime = { id: 'g', days: '5', startTime: null, endTime: null }
+
+    expect(getDisplayMeetings({ meetings: [lecture, timeWithoutDays, daysWithoutTime] })).toEqual([lecture])
+    expect(getDisplayMeetings({ meetings: [timeWithoutDays] })).toEqual([timeWithoutDays])
   })
 
   it('handles missing or empty meetings', () => {

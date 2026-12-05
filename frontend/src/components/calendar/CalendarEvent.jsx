@@ -1,7 +1,7 @@
 import { AlertTriangle } from 'lucide-react'
-import { courseLabel, getMeetingRange } from '../../features/schedule/courseModel'
+import { courseLabel } from '../../features/schedule/courseModel'
 import { formatTimeRange12h } from '../../lib/time'
-import { compactLineBudget } from './compactLayout'
+import { compactLineBudget, regularLineBudget } from './compactLayout'
 
 // Red diagonal hatch over the course colour for a class that overlaps another.
 const CONFLICT_STYLE = {
@@ -18,16 +18,8 @@ const clampLines = (lines) => ({
 })
 
 /**
- * One scheduled meeting of a course on the grid, labelled like SEMO's schedule: "CS 480-FX2" for a
- * catalog section, "CS 480" for a manual class. What fits depends on the block:
- *   code always; time from 30 minutes; title from 55 minutes; location from 75 minutes (md and up).
- *   blockWidth  rendered width in px: under 72px is compact, e.g. a phone's week view or side-by-side
- *               conflicting classes. A compact block wraps the label over up to three lines
- *               ("CS / 480- / FX2"), then shows the time and location one line each, cut off with an
- *               ellipsis; how many lines each part gets depends on blockHeight (see compactLineBudget).
- *               No warning icon or title (a conflict still shows as the red hatch).
- *               The larger label size is used from 130px.
- *   blockHeight rendered height in px, used only by compact blocks.
+ * The bold course code is always shown; smaller time and location lines are added when the block has
+ * room. Blocks narrower than 72px wrap the label over up to three lines and prioritize location over time.
  *   showConflictHighlight  false when the student turned conflict highlights off in the toolbar: a
  *               conflicting block then looks like any other (screen readers still hear "overlaps another class").
  * Content is pinned to the top (buttons centre it by default).
@@ -38,20 +30,21 @@ export default function CalendarEvent({
   blockWidth = 200, blockHeight = 200, onClick,
 }) {
   const isCompact = blockWidth < 72
-  const isWide = blockWidth >= 130
-  const { start, end } = getMeetingRange(meeting)
-  const duration = end - start
   const timeRange = formatTimeRange12h(meeting.startTime, meeting.endTime)
   const label = courseLabel(course)
+  const hasTime = Boolean(timeRange)
+  const hasLocation = Boolean(meeting.location)
   const isHighlighted = isConflicting && showConflictHighlight
-  const budget = isCompact ? compactLineBudget(blockHeight, Boolean(meeting.location)) : null
+  const budget = isCompact
+    ? compactLineBudget(blockHeight, hasTime, hasLocation)
+    : regularLineBudget(blockHeight, hasTime, hasLocation)
 
   return (
     <button
       type="button"
       onClick={onClick}
       aria-label={`${label} ${course.title}, ${timeRange}${meeting.location ? `, ${meeting.location}` : ''}${isConflicting ? ', overlaps another class' : ''}`}
-      title={`${label} · ${course.title} · ${timeRange}`}
+      title={`${label} · ${timeRange}${meeting.location ? ` · ${meeting.location}` : ''}`}
       style={isHighlighted ? CONFLICT_STYLE : undefined}
       className={`flex h-full w-full flex-col items-stretch justify-start overflow-hidden rounded-lg text-left transition-[filter,scale,box-shadow] duration-200 hover:brightness-95 dark:hover:brightness-125 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-accent ${
         isCompact ? 'p-1' : 'px-1.5 py-1'
@@ -59,38 +52,33 @@ export default function CalendarEvent({
     >
       {isCompact ? (
         <>
-          <span className="wrap-break-word text-[11px] font-bold leading-[14px]" style={clampLines(budget.labelLines)}>
+          <span className="wrap-break-word text-[11px] font-bold leading-3" style={clampLines(budget.labelLines)}>
             {label}
           </span>
           {budget.timeLines > 0 && (
-            <span className="block truncate text-[10px] font-semibold leading-[14px] tabular-nums text-current/75">
+            <span className="block truncate text-[10px] leading-3 tabular-nums text-current/85">
               {timeRange}
             </span>
           )}
           {budget.locationLines > 0 && (
-            <span className="block truncate text-[10px] font-semibold leading-[14px] text-current/65">
+            <span className="block truncate text-[10px] leading-3 text-current/65">
               {meeting.location}
             </span>
           )}
         </>
       ) : (
         <>
-          <span className={`flex items-center gap-1 font-bold ${isWide ? 'text-sm leading-4' : 'text-xs leading-4'}`}>
+          <span className="flex items-center gap-1 text-[11px] font-bold leading-[14px]">
             {isHighlighted && <AlertTriangle size={12} aria-hidden="true" className="shrink-0 text-danger" />}
             <span className="truncate">{label}</span>
           </span>
-          {duration >= 30 && (
-            <span className="block truncate text-xs leading-[14px] tabular-nums text-current/80">
+          {budget.timeLines > 0 && (
+            <span className="block truncate text-[10px] leading-3 tabular-nums text-current/85">
               {timeRange}
             </span>
           )}
-          {duration >= 55 && (
-            <span className="block truncate text-xs leading-4 text-current/85">
-              {course.title}
-            </span>
-          )}
-          {duration >= 75 && meeting.location && (
-            <span className="hidden truncate text-xs leading-[14px] text-current/65 md:block">
+          {budget.locationLines > 0 && (
+            <span className="block truncate text-[10px] leading-3 text-current/65">
               {meeting.location}
             </span>
           )}
