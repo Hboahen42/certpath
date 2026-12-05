@@ -361,6 +361,17 @@ five steps, one at a time:
 
 ## Discovered During Work
 
+- [x] Dependabot alerts (2026-12-05, user request): 11 open, all dev-only (ESLint/Jest); `npm audit --omit=dev` = 0.
+  `npm audit fix` (no --force) in frontend: cross-spawn 7.0.6 -> 7.1.2, eslint 10.14 -> 10.16 (lockfile only),
+  closing the critical/high cross-spawn alerts (#9, #11, #12). Added `.github/dependabot.yml` (npm frontend, scraper,
+  root; pip backend; github-actions) and a README note. Jest 521 passed, lint 0, build ok.
+- [ ] Open: glob (<=14.0.5) and minimatch (<=11.0.7) alerts in frontend and backend/scraper, moderate, dev-only (Jest's
+  own dependencies; `npm audit fix --force` would downgrade babel-jest, so not used). Wait for a Jest release, try npm
+  `overrides`, or dismiss as tolerable risk on GitHub.
+- [ ] Deployment (planned 2026-12-05, user request): `docs/DEPLOYMENT_PLAN.md`. Frontend on Vercel, backend on
+  Render (one always-on instance: background research and the in-memory rate limiter rule out serverless), Supabase
+  Cloud unchanged. Before starting: move "deployment" out of SPEC.md's Won't list; code changes needed are only
+  `frontend/vercel.json` (SPA rewrite) and `render.yaml`. Not started.
 - [x] GitHub Actions CI (2026-12-05, user request): `.github/workflows/ci.yml` on push to main, pull requests and
   by hand. Jobs: frontend (lint, Jest, build), backend (pytest), scraper data (Jest), database (local Supabase stack
   with only db/auth/REST/gateway: pgTAP, frontend + backend integration tests with the stack's demo keys and a

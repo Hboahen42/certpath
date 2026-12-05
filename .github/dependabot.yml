@@ -1,0 +1,52 @@
+# Dependabot opens pull requests to keep dependencies up to date; CI (.github/workflows/ci.yml) tests each one.
+# Security fixes arrive as soon as an advisory is published, independent of this weekly schedule.
+# Minor and patch updates are grouped into one pull request per folder to keep the noise down; a major version
+# arrives on its own so its breaking changes can be reviewed separately.
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /frontend
+    schedule:
+      interval: weekly
+      day: monday
+    open-pull-requests-limit: 5
+    groups:
+      frontend-minor-and-patch:
+        update-types: [minor, patch]
+
+  - package-ecosystem: npm
+    directory: /backend/scraper
+    schedule:
+      interval: weekly
+      day: monday
+    open-pull-requests-limit: 3
+    groups:
+      scraper-minor-and-patch:
+        update-types: [minor, patch]
+
+  # Root package.json: only the Supabase CLI.
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+    open-pull-requests-limit: 2
+
+  - package-ecosystem: pip
+    directory: /backend
+    schedule:
+      interval: weekly
+      day: monday
+    open-pull-requests-limit: 5
+    groups:
+      backend-minor-and-patch:
+        update-types: [minor, patch]
+
+  # The actions used by the CI workflow (checkout, setup-node, setup-python).
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      github-actions:
+        patterns: ['*']
