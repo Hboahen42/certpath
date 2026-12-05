@@ -82,7 +82,7 @@ def test_edge_case_stale_pending_requeued_and_failed_only_when_retrying():
     assert plan_refresh([CS480, CY201], rows, NOW, retry_failed=True) == [CS480, CY201]
 
 
-def test_edge_case_at_most_eight_per_refresh():
+def test_ac_7_2_edge_case_at_most_eight_per_refresh():
     courses = [CourseInput(f"CS{100 + i}", f"Course {i}") for i in range(12)]
     assert len(plan_refresh(courses, [], NOW)) == MAX_COURSES_PER_REFRESH
 
@@ -97,7 +97,7 @@ def test_run_saves_cleaned_results_per_course():
     assert results[0]["sources"] == [{"url": "https://comptia.example/net", "title": "Network+"}]
 
 
-def test_failure_a_key_problem_stops_the_batch():
+def test_ac_7_4_failure_a_key_problem_stops_the_batch():
     store = FakeStore()
     provider = FakeProvider({"CS480": AIError(AIErrorKind.BILLING)})
     asyncio.run(run_research(opener(store), "student-token", "u1", provider, [CS480, CY201, MA223]))

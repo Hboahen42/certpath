@@ -1,6 +1,6 @@
 # CertPath - Development Task Tracker
 
-Last updated: December 4, 2026
+Last updated: December 5, 2026
 
 ## Status Legend
 
@@ -22,6 +22,10 @@ Next actions:
 3. Pick the next feature from the Backlog (deployment is the largest remaining phase).
 
 ## Open Items
+
+- [x] Shared course research copy (2026-12-05, user clarification): explains reuse and contribution of recommendations
+  for the same SEMO catalog course, reducing duplicate AI searches and API costs. Validated with 28 focused Jest tests,
+  changed-file ESLint, and a production build. Related: Certifications / AI settings.
 
 ### High
 
@@ -357,6 +361,12 @@ five steps, one at a time:
 
 ## Discovered During Work
 
+- [x] Test fixes after the full-term scrape (2026-12-05). `test_import_semo_courses.py` imported
+  `backend.scripts...`, which only resolves from the repo root; it now imports `scripts...` (conftest puts `backend/`
+  on the path). The scraper test read the deleted `semo_schedule_202720_CY.json`; it now reads
+  `semo_schedule_202720_ALL.json` and allows what a whole term really has: sections with no meetings (internships),
+  and Saturday/Sunday days (S/U). The CS-only check became "many subjects, CS among them". The new
+  ranking migration applied locally; pgTAP 8 files / 116 tests pass, `catalog_search.test.sql` included.
 - [x] Cleanup (2026-12-04, user request): folder structure. The user moved the scraper to `backend/scraper/` and the
   scraped JSON to `backend/data/`; fixed what that broke: the scraper now writes to `backend/data/` from any working
   directory (it wrote `scraped_data/` in the current folder), its test reads from there, the importer's usage line,
@@ -370,6 +380,53 @@ five steps, one at a time:
   Jest 468 passed / 5 skipped, lint clean (0 problems), build ok, pytest 201 passed / 1 skipped, importer dry run on
   `backend/data/` ok. Scraper tests not run (`backend/scraper/` has no node_modules yet; `npm install` there first).
 
+- [x] Changed (2026-12-04, user request, modelled on the user's example_doc / example_test): docs/ is now
+  `SPEC.md` (problem, users, Must F1–F7 / Should F8–F11 / Won't, business rules, constraints, pitch), `ACCEPTANCE.md`
+  (78 criteria AC-1.1 – AC-11.5 in Given/When/Then plus a human demo checklist) and `TASKS.md` (build slices with an
+  honest done status); course documents moved to `docs/course/` with clean names; the earlier per-feature
+  `docs/specs/` and `docs/project-structure.md` were folded in and removed. Every AC has a test named after it: 79
+  Jest/pytest tests renamed in place (`it('AC-3.4 …')`, `test_ac_7_2_…`; behavior unchanged); AC-2.7 and AC-3.10
+  cite existing pgTAP assertions (not renamed: Docker wasn't running). Jest 468 passed / 5 skipped, pytest 201
+  passed / 1 skipped; 59 AC IDs in Jest + 17 in pytest. Not committed yet.
+
+- [x] Added (2026-12-04, user request): Settings page `/settings` (F12, AC-12.1 – AC-12.11). Sections: Profile (moved
+  from the avatar-menu sheet; ProfileSheet removed), Account (email, sign-in methods, change password for email accounts,
+  sign out), AI assistant (AiSettingsSheet became `components/settings/AiSettingsPanel.jsx`; the Certifications chip,
+  KeyRequired, ResearchStatusCard and chat now navigate to /settings#ai with a "Back to Certifications" link; key-save
+  retry and sharing refresh moved to `components/settings/AiSettings.jsx`), Calendar (show full day, now wired to the
+  calendar; highlight conflicts), Appearance (System/Light/Dark: dark tokens and Tailwind `dark:` now key off
+  `data-theme` on <html>, set before first paint by an inline script in index.html and kept in sync by `lib/theme.js`),
+  About, Delete account (type DELETE; `DELETE /api/me` in `backend/app/api/me.py` + `app/services/account.py` deletes
+  the Auth user with the secret key in the `apikey` header per Supabase docs; Postgres cascades every student table;
+  503 without the key, 502 on failure, 3/min). Avatar menu: Profile -> /settings#profile, Settings enabled.
+  Device preferences in localStorage (user choice). Jest 493 passed / 5 skipped, pytest 213 passed / 1 skipped, lint 0,
+  build ok. AI browser check (mocked services) 18/18, light/dark/phone, no console errors. Not committed.
+- [ ] Discovered (2026-12-04): Supabase's docs don't confirm that the Auth admin "delete user" endpoint accepts the new
+  `sb_secret_` keys (they say "requires a service_role key"). Implemented per the documented header rule and tested with
+  mocked HTTP only. Next action: delete one throwaway account on the local stack or cloud and confirm. Priority: Medium.
+
+- [x] Changed (2026-12-04, user request): Settings page no longer scrolls as a whole: the title and section list stay
+  put and only the cards scroll; the section list highlights (bold + soft background, aria-current) the section being
+  read (`features/settings/sectionSpy.js`, AC-12.12); clicking a section scrolls the cards, not the page.
+  Fixed (user report: "the screen becomes totally black or white after choosing a theme"): not a theme or paint bug.
+  The theme cards' visually hidden radios had no positioned ancestor, so they sat ~2000px down the page and made the
+  document scrollable; clicking a card focused the radio and the browser scrolled the whole app out of view, leaving the
+  bare background. Fix: theme cards and the shared CHOICE_ROW (school / career goal rows, also used in onboarding) are
+  `relative`, and the settings scroll area is `relative` too, so nothing inside can make the page scrollable. No reload
+  needed. Browser check (mocked services) 28/28 at 1280x800, 1366x600 dark, 390x844: page never scrolls, document height
+  = window height, title and list stay put, highlight follows scroll and clicks, theme switch paints the full app.
+  Jest 500 passed / 5 skipped, pytest 213 / 1 skipped, lint 0, build ok. Not committed.
+- [x] Improved (2026-12-05, user request): Settings section navigation is available as a pinned horizontal scroller on
+  mobile and retains the desktop sidebar; career-goal choices use a compact two-column accessible radio-card layout
+  in Settings; AI key-load errors now explain whether the connection/settings check failed and keep the retry action.
+  Browser-checked at phone and desktop widths. Frontend Jest 514 passed / 5 skipped, changed-file lint clean, build ok
+  (existing large-bundle warning). Not committed.
+- [x] Improved (2026-12-05, user request): the mobile Settings section strip now scrolls the active tab into view as
+  the student scrolls through cards, with enough inset to keep the selected tab readable. Reworded profile, account,
+  AI, calendar, appearance, about, and delete-account copy; AI privacy text now accurately includes questions typed
+  into chat while clarifying that name and email aren't sent. Browser-checked at 390x844 going to Delete account and
+  back to Profile. Jest 86/86, changed-file lint clean, build ok (large-bundle warning). Not committed.
+
 Record new issues and tasks here using:
 
 - Date
@@ -380,6 +437,50 @@ Record new issues and tasks here using:
 
 History of finished work. Open items live in "Open Items" above.
 
+- [x] Changed (2026-12-04, user request): the SEMO scraper selects every available subject in one Banner search and
+  saves the combined results as `semo_schedule_<term>_ALL.json`. Importer examples updated; scraper tests 15/15 pass.
+- [x] Fixed (2026-12-05, user request): the SEMO scraper locates the five-digit CRN instead of assuming it immediately
+  follows the first title segment, preserving hyphenated thesis titles. Parser tests pass (9/9).
+- [x] Changed (2026-12-04, user request): calendar event cards keep the course label bold, replace the visible title
+  with time when the block has room, and prioritize location on shorter blocks; the accessible label retains the
+  course title and full event details. PL 120 was previously verified in Playwright; updated calendar tests 11/11 pass,
+  lint passes, and the production build passes.
+- [x] Fixed (2026-12-04, user report): the profile menu was in the same stacking layer as the sticky calendar header,
+  allowing the header to cover menu items on phones. Raised the top bar above the calendar; verified the full menu is
+  visible over the calendar at a 440px viewport, and lint/build pass.
+- [x] Changed (2026-12-04, user request): the floating calendar shortcut now only offers "Today" when today's date is
+  off screen; switching semesters remains available through the semester selector and calendar controls. Removed the
+  unused upcoming-semester shortcut helper. Targeted calendar/semester tests 61/61 pass; lint and build pass.
+- [x] Changed (2026-12-04, user request): Course Details now shows compact meeting days (e.g. `MWF`, `TuTh`) with full
+  lowercase times (e.g. `3:00pm - 4:15pm`), course dates in a separate Dates row, and location in its own row with a
+  house icon.
+  Targeted time/course-detail tests 56/56 pass; lint and build pass; verified visually with PL 120.
+- [x] Changed (2026-12-05, user request): the SEMO importer now reports the source JSON line where a failing course
+  record starts, alongside its record index and meeting number. CLI dry-run regression test passes.
+- [x] Changed (2026-12-05, user request): both dry-run and real imports report every invalid course record and a
+  valid/invalid tally, including a zero-invalid tally; invalid real imports abort before database access. Regression
+  tests pass (3/3). Dry-run of the 202730 export validated 456 sections with 0 invalid records and 443 meetings
+  (376 without set times); no database changes were made.
+- [ ] In progress (2026-12-05, user request): rank catalog course-code matches ahead of title-only matches across
+  pages. Added an authenticated SECURITY INVOKER search RPC and frontend ranked-id fetching; focused tests (24/24),
+  ESLint, and production build pass. pgTAP and applying the migration remain pending because the local Supabase
+  stack cannot start without the Docker Desktop engine.
+- [x] Changed (2026-12-05, user request): when a catalog search finishes loading, reset the results scroller to the
+  top so the first match is immediately visible. Catalog search component tests pass (23/23), ESLint and build pass.
+- [x] Changed (2026-12-05, user request): catalog cards now label a `WEB`-only room as "Online" (case-insensitive),
+  while continuing to show physical rooms instead of the online marker for flex sections. Catalog search tests pass
+  (24/24) and ESLint passes.
+- [x] Changed (2026-12-05, user request): the SEMO importer accepts meetings with a valid time but no days, or days
+  but no time, retaining the raw source values and parsed fields. The app treats these meetings as unscheduled, so
+  they do not create calendar blocks or conflicts; a course with no scheduled meeting can still appear as TBA / no
+  set time. Dry-run and normal-import reports now warn per incomplete meeting with its source line, course, section,
+  CRN and missing pairing, plus counts by case; warnings do not block import. Parser/importer tests pass (66/66).
+  The 202710 dry run reported 3 meetings with time but no days and 1 with days but no time; all 2,488 sections and
+  2,709 meetings validated, with no database changes.
+- [x] Changed (2026-12-05, user request): the next-semester button (e.g. Summer 2027) sits beside the
+  3-day/5-day/week switch on desktop; on phones it moves to the row beneath the switch, aligned right opposite the
+  previous-semester button. Added a responsive toolbar regression test; frontend tests pass (512), ESLint and
+  production build pass.
 - [x] Research cost (user decision, 2026-12-03): cheaper lookup models (Sonnet 5.5 / gpt-5.4-mini, verified on the
   providers' docs), shared research for catalog courses (`shared_course_research`, written only by the backend with
   the secret key), and asking before more than 3 paid lookups. pytest 198 / 1 skipped, Jest 356, lint 0 errors,

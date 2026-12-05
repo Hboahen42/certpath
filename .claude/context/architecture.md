@@ -1,6 +1,6 @@
 # CertPath Architecture
 
-Last updated 2026-11-13 (PRP `ui-polish-and-greetings`, Phases 8.5 and 9).
+Last updated 2026-12-05 (catalog search ranking).
 
 ## Overview
 
@@ -76,7 +76,14 @@ backend/scripts (Python) --service-role key (trusted)-->  import_semo_catalog() 
 | `course_sections` | `course_id`, `term_code` (6 digits), `crn`, `section`, `credit_hours` | unique (term_code, crn) |
 | `section_meetings` | `section_id`, `meeting_order`, text: `time_range`, `days`, `date_range`, `location`, `meeting_type`, `instructor`; structured: `start_time`, `end_time`, `day_numbers smallint[]` (Sunday = 0), `start_date`, `end_date` | text kept for traceability; CHECKs: times come in pairs and start < end, dates ordered, days 0-6 |
 
+- Meeting times and days are parsed independently. If one is missing, the raw source text and whichever
+  structured value exists are retained, but the frontend treats the meeting as unscheduled: it creates no
+  calendar block or conflict. When the section has a scheduled meeting, the incomplete meeting is hidden from
+  its displayed schedule; otherwise the course remains visible as TBA / no set time.
 - RLS: `SELECT` for `authenticated` only (anon sees nothing).
+- `search_catalog_course_ids(text, text, integer, integer)`: SECURITY INVOKER, EXECUTE for `authenticated` only.
+  Filters to one term and ranks course-code matches ahead of title-only matches before applying pagination; the
+  frontend fetches nested section details for those ranked course ids under the same RLS policies.
 - `import_semo_catalog(jsonb)`: SECURITY DEFINER, empty search_path, EXECUTE granted to `service_role` only.
   Validates every record, upserts courses/sections, replaces a section's meetings.
 - `catalog_terms()`: SECURITY INVOKER, EXECUTE for `authenticated`. Terms with `typical_start` (most common

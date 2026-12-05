@@ -94,7 +94,7 @@ def ask(client, messages, focus=None):
 QUESTION = [{"role": "user", "content": "Which certification should I start with?"}]
 
 
-def test_chat_answers_with_the_students_key_and_course_context(env):
+def test_ac_10_1_chat_answers_with_the_students_key_and_course_context(env):
     client, providers, _ = env
     response = ask(client, QUESTION, focus="comptia-security-plus")
     assert response.status_code == 200
@@ -109,7 +109,7 @@ def test_chat_answers_with_the_students_key_and_course_context(env):
     assert [turn.content for turn in turns] == ["Which certification should I start with?"]
 
 
-def test_system_prompt_has_no_personal_data(env):
+def test_ac_10_2_system_prompt_has_no_personal_data(env):
     client, providers, _ = env
     ask(client, QUESTION)
     system, _ = providers[0].calls[0]
@@ -117,7 +117,7 @@ def test_system_prompt_has_no_personal_data(env):
         assert secret not in system
 
 
-def test_edge_case_only_the_last_12_turns_are_sent_starting_with_the_student(env):
+def test_ac_10_3_edge_case_only_the_last_12_turns_are_sent_starting_with_the_student(env):
     client, providers, _ = env
     history = [{"role": "user" if i % 2 == 0 else "assistant", "content": f"turn {i}"} for i in range(21)]
     assert ask(client, history).status_code == 200
@@ -145,7 +145,7 @@ def test_failure_chat_needs_a_signed_in_student(env):
     assert ask(client, QUESTION).status_code == 401 and providers == []
 
 
-def test_failure_no_key_or_unreadable_key_is_409(env):
+def test_ac_10_4_failure_no_key_or_unreadable_key_is_409(env):
     client, _, state = env
     state["key"] = None
     assert ask(client, QUESTION).json() == {"detail": {"kind": "no_key"}}
@@ -165,7 +165,7 @@ def test_failure_provider_errors_keep_only_the_kind(env, kind, code):
     assert response.status_code == code and response.json() == {"detail": {"kind": kind.value}}
 
 
-def test_failure_chat_is_rate_limited(env):
+def test_ac_10_5_failure_chat_is_rate_limited(env):
     client, _, _ = env
     for _ in range(20):
         assert ask(client, QUESTION).status_code == 200

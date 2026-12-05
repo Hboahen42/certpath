@@ -92,7 +92,7 @@ describe('SemesterSelector: keyboard use', () => {
     expect(item('Spring 2027')).toHaveFocus()
   })
 
-  it('moves with the arrow keys (wrapping), Home and End, and selects with Enter', async () => {
+  it('AC-2.6 moves with the arrow keys (wrapping), Home and End, and selects with Enter', async () => {
     const { user, onSelectSemester } = renderSelector()
     trigger().focus()
     await user.keyboard('{ArrowDown}')

@@ -120,7 +120,7 @@ describe('auth form validation', () => {
     expect(firstErrorField({}, ['email'])).toBeNull()
   })
 
-  it('edge cases: 8 characters is enough, spaces-only and >72-byte passwords are not, 41-character names are too long', () => {
+  it('AC-1.5 edge cases: 8 characters is enough, spaces-only and >72-byte passwords are not, 41-character names are too long', () => {
     expect(validateSignUp({ firstName: 'A', email: 'a@b.co', password: '12345678' })).toEqual({})
     expect(validateSignUp({ firstName: 'A', email: 'a@b.co', password: '         ' }).password).toMatch(/only spaces/)
     expect(validateSignUp({ firstName: 'A', email: 'a@b.co', password: 'é'.repeat(37) }).password).toMatch(/too long/)

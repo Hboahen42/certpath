@@ -8,19 +8,19 @@ const meeting = { ...createEmptyMeeting(0), days: '135', startTime: '09:00', end
 const form = courseCode => ({ courseCode, title: 'Software Engineering', credits: '3', meetings: [meeting] })
 
 describe('CourseValidator (REQ-2)', () => {
-  it('TC-02: accepts a valid course code (CS445)', () => {
+  it('AC-3.3 TC-02: accepts a valid course code (CS445)', () => {
     expect(validateClassForm(form('CS445')).courseCode).toBeUndefined()
   })
 
-  it('TC-03: rejects a course code that is too short (CS44)', () => {
+  it('AC-3.3 TC-03: rejects a course code that is too short (CS44)', () => {
     expect(validateClassForm(form('CS44')).courseCode).toBe(FORMAT_ERROR)
   })
 
-  it('TC-04: rejects a course code that is too long (CS4450)', () => {
+  it('AC-3.3 TC-04: rejects a course code that is too long (CS4450)', () => {
     expect(validateClassForm(form('CS4450')).courseCode).toBe(FORMAT_ERROR)
   })
 
-  it('TC-05: rejects an incorrectly formatted course code (C3445)', () => {
+  it('AC-3.3 TC-05: rejects an incorrectly formatted course code (C3445)', () => {
     expect(validateClassForm(form('C3445')).courseCode).toBe(FORMAT_ERROR)
   })
 })

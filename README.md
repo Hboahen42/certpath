@@ -150,8 +150,9 @@ cloud project.
 
 ### Scraping SEMO's schedule
 
-`backend/scraper/` reads SEMO's public class schedule (one subject at a time, with pauses between requests)
-and writes `backend/data/semo_schedule_<term>_<subject>.json`. It's a separate Node project:
+`backend/scraper/` reads SEMO's public class schedule by selecting every available subject in one search,
+then writes all sections to `backend/data/semo_schedule_<term>_ALL.json`. It locates the five-digit CRN in each
+Banner heading so hyphen-separated title text is preserved. It's a separate Node project:
 
 ```bash
 cd backend/scraper
@@ -162,16 +163,20 @@ node semoScraper.js
 
 ### Importing the SEMO catalog
 
-The scraper's JSON (`backend/data/semo_schedule_<term>_<dept>.json`) is loaded by
+The scraper's JSON (`backend/data/semo_schedule_<term>_ALL.json`) is loaded by
 `backend/scripts/import_semo_courses.py`, which validates every record and parses meeting text with
 `backend/app/services/meeting_parser.py` ("9:30 am - 10:45 am" -> 09:30-10:45, "TR" -> Tue/Thu,
-"Jan 19, 2027 - May 14, 2027" -> dates). Bad data stops the import with the record and meeting number.
+"Jan 19, 2027 - May 14, 2027" -> dates). Partial day/time pairs are retained with their source text but treated
+as unscheduled, so they do not create calendar blocks. Both dry-run and real imports warn for each meeting with a
+time but no days or days but no time, include the source line and course/meeting details, and tally each case; the
+warnings do not block import. Both modes also list every invalid record with its source line and print a
+valid/invalid tally. An import with invalid records is aborted before any database changes.
 
 ```bash
 # Check a file without touching any database
-backend/.venv/Scripts/python.exe backend/scripts/import_semo_courses.py backend/data/semo_schedule_202720_CS.json --term 202720 --dry-run
+backend/.venv/Scripts/python.exe backend/scripts/import_semo_courses.py backend/data/semo_schedule_202720_ALL.json --term 202720 --dry-run
 # Import: reads SUPABASE_URL + SUPABASE_SERVICE_ROLE_KEY from the project-root .env (see .env.example)
-backend/.venv/Scripts/python.exe backend/scripts/import_semo_courses.py backend/data/semo_schedule_202720_CS.json --term 202720
+backend/.venv/Scripts/python.exe backend/scripts/import_semo_courses.py backend/data/semo_schedule_202720_ALL.json --term 202720
 ```
 
 The service-role key bypasses RLS: keep it in the root `.env` only (git-ignored), never in `frontend/`.
@@ -193,15 +198,30 @@ Copy-Item backend\.env.example backend\.env   # then fill in SUPABASE_URL and SU
 cd backend; .venv\Scripts\python.exe -m uvicorn main:app --reload --port 8000
 ```
 
-`backend/.env` is git-ignored. It only ever holds the publishable (anon) key, never the service-role key. The backend
+`backend/.env` is git-ignored. Student data is always read and written with the publishable key and the student's
+own token (RLS applies). The optional `SUPABASE_SECRET_KEY` is used server-side only, for two things: writing shared
+course research and deleting a student's own account (`DELETE /api/me`, Settings > Delete account). Without it,
+both are off (account deletion answers 503 `account_deletion_unavailable`). It never goes to the frontend. The backend
 stops at startup with a message naming any missing setting. It also needs `CERTPATH_KEY_ENCRYPTION_KEYS` (see
 `backend/.env.example` for the one-line command that generates it).
+
+### Settings page (`/settings`)
+
+Opened from the avatar menu (Profile and Settings). Sections: **Profile** (name, school, major, career goal), **Account**
+(email, sign-in method, change password for email accounts, sign out), **AI assistant** (key and shared results; the
+Certifications page links here), **Calendar** (show the full day, highlight conflicts), **Appearance** (System / Light /
+Dark), **About**, and **Delete account** (type DELETE to confirm; deletes the Auth user, and Postgres cascades every
+student table). Calendar and appearance choices are saved per device in localStorage (`certpath.calendar.*`,
+`certpath.appearance.theme`); `index.html` applies the theme before first paint by setting `data-theme` on `<html>`.
+
+API: `GET /api/me` → `{ userId }`; `DELETE /api/me` → 204, or 401 / 429 (3 a minute) / 502 `unavailable` / 503
+`account_deletion_unavailable`.
 
 ### AI features: bring your own key
 
 Certification recommendations and the certification chat use each student's **own** Claude (Anthropic) or ChatGPT
 (OpenAI) API key; CertPath provides none, and without a key those features stay off ("Get certification
-recommendations" on the Certifications page). In **AI settings** a student picks a provider and pastes a key:
+recommendations" on the Certifications page). In **Settings > AI assistant** a student picks a provider and pastes a key:
 
 - The backend tests the key with a tiny request (a few tokens, billed to the student's account), encrypts it with
   `CERTPATH_KEY_ENCRYPTION_KEYS`, and stores only the ciphertext and the last 4 characters
@@ -295,7 +315,7 @@ CertPath/
 │   ├── scraper/         Node + Playwright scraper for SEMO's public schedule; its own package.json
 │   └── scripts/         import_semo_courses.py (loads backend/data/ into Supabase)
 ├── supabase/            config.toml, migrations/, tests/database/ (pgTAP)
-├── docs/                project-structure.md
+├── docs/                SPEC.md, ACCEPTANCE.md (AC-x.y criteria, one named test each), TASKS.md; course/ (SRS, worksheets)
 ├── .claude/             Claude Code context, PRPs, commands
 └── package.json         Project-root tools only: the Supabase CLI (npx supabase ...)
 ```

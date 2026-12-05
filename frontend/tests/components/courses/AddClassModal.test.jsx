@@ -59,7 +59,7 @@ describe('AddClassModal: adding a class (expected use)', () => {
     expect(field('Course code')).toHaveAccessibleDescription('2 letters + 3 numbers, like CS445')
   })
 
-  it('saves a class with a quick-fill meeting and clears the form', async () => {
+  it('AC-3.1 saves a class with a quick-fill meeting and clears the form', async () => {
     const { user, onAdd } = renderModal()
     await fillBasics(user, { code: 'cs445' }) // typed in lower case
     expect(field('Course code')).toHaveValue('CS445')
@@ -83,7 +83,7 @@ describe('AddClassModal: adding a class (expected use)', () => {
     await waitFor(() => expect(field('Course code')).toHaveValue(''))
   })
 
-  it('saves an online class with no set time and no credits', async () => {
+  it('AC-3.6 saves an online class with no set time and no credits', async () => {
     const { user, onAdd } = renderModal()
     await fillBasics(user, { credits: '' })
     await user.click(screen.getByRole('switch', { name: 'No set time (online)' }))
@@ -139,7 +139,7 @@ describe('AddClassModal: adding a class (expected use)', () => {
 })
 
 describe('AddClassModal: validation (failure cases)', () => {
-  it('shows every required-field error, marks the fields invalid and focuses the first one', async () => {
+  it('AC-3.2 shows every required-field error, marks the fields invalid and focuses the first one', async () => {
     const { user, onAdd } = renderModal()
     await user.click(submitButton())
 
@@ -172,7 +172,7 @@ describe('AddClassModal: validation (failure cases)', () => {
     expect(field('Course code')).toHaveAccessibleDescription('This course already exists in this semester')
   })
 
-  it('rejects an end time before the start time, then clears the error once fixed', async () => {
+  it('AC-3.5 rejects an end time before the start time, then clears the error once fixed', async () => {
     const { user, onAdd } = renderModal()
     await fillBasics(user)
     await user.click(screen.getByRole('button', { name: 'Wednesday' }))
@@ -203,7 +203,7 @@ describe('AddClassModal: validation (failure cases)', () => {
     expect(field('Ends on')).toHaveAccessibleDescription('End date must be on or after the start date')
   })
 
-  it('keeps the form and shows the message when saving fails', async () => {
+  it('AC-3.9 keeps the form and shows the message when saving fails', async () => {
     const { user, onAdd } = renderModal({ onAdd: jest.fn(async () => ({ error: 'Could not save the class. Try again.' })) })
     await fillBasics(user)
     await user.click(screen.getByRole('button', { name: 'MWF · 50 min' }))
@@ -283,7 +283,7 @@ describe('AddClassModal: SEMO credit-hour limits (REQ-4 / TC-07)', () => {
 })
 
 describe('AddClassModal: class dates pick the semester', () => {
-  it('adds a class dated in spring to Spring 2027 and says so', async () => {
+  it('AC-3.7 adds a class dated in spring to Spring 2027 and says so', async () => {
     const allCourses = [...coursesWorth(6, 'fall'), ...coursesWorth(3, 'spring')]
     const { user, onAdd } = renderModal({ semesters: [fall, spring], allCourses, existingCourses: coursesWorth(6, 'fall') })
     await fillBasics(user)
@@ -298,7 +298,7 @@ describe('AddClassModal: class dates pick the semester', () => {
     }), 'spring')
   })
 
-  it('checks the credit limit of the semester the class moves into', async () => {
+  it('AC-8.7 checks the credit limit of the semester the class moves into', async () => {
     const allCourses = [...coursesWorth(3, 'fall'), ...coursesWorth(20, 'spring')]
     const { user, onAdd } = renderModal({ semesters: [fall, spring], allCourses, existingCourses: coursesWorth(3, 'fall') })
     await fillBasics(user, { credits: '3' })
@@ -338,7 +338,7 @@ describe('AddClassModal: editing a class', () => {
     expect(onAdd).toHaveBeenCalledWith(expect.objectContaining({ courseCode: 'CS445', title: 'Software Engineering I' }), 'fall')
   })
 
-  it('edge case: leaves the edited class out of the duplicate and credit checks', async () => {
+  it('AC-3.8 edge case: leaves the edited class out of the duplicate and credit checks', async () => {
     // 17 other credits + this class's 3 = 20: allowed, even though the class itself is in the list.
     const allCourses = [editing, ...coursesWorth(17)]
     const { user, onAdd } = renderModal({ editingCourse: editing, allCourses, existingCourses: allCourses })

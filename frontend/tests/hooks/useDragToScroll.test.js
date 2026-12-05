@@ -13,7 +13,7 @@ describe('exceedsDragThreshold', () => {
     expect(exceedsDragThreshold(3, 3.9)).toBe(false)
   })
 
-  it('failure case: a jittery click is not a drag', () => {
+  it('AC-4.6 failure case: a jittery click is not a drag', () => {
     expect(exceedsDragThreshold(0, 0)).toBe(false)
     expect(exceedsDragThreshold(2, -2)).toBe(false)
     expect(exceedsDragThreshold(-4, 0)).toBe(false)

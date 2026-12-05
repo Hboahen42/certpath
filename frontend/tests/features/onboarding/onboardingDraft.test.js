@@ -21,7 +21,7 @@ describe('onboarding draft', () => {
     expect(loadDraft(storage, NOW)).toBeNull()
   })
 
-  it('edge cases: expired drafts, unknown fields and non-string values are dropped', () => {
+  it('AC-1.6 edge cases: expired drafts, unknown fields and non-string values are dropped', () => {
     const storage = memoryStorage()
     saveDraft(storage, { form, step: 'name' }, NOW)
     expect(loadDraft(storage, NOW + DRAFT_MAX_AGE_MS + 1)).toBeNull()

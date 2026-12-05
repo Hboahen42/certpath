@@ -51,7 +51,7 @@ describe('greeting lines', () => {
 })
 
 describe('detectContexts', () => {
-  it('flags a class starting within 30 minutes', () => {
+  it('AC-11.3 flags a class starting within 30 minutes', () => {
     const contexts = detectContexts({ now: at(16, 8, 40), courses: [CS445, MA223] })
     expect(contexts.classSoon).toEqual({ course: CS445, minutes: 20 })
     expect(contexts.monday).toBe(true)
@@ -107,7 +107,7 @@ describe('pickGreeting', () => {
     expect(CONTEXT_LINES.lateNight).toContain(pickGreeting({ contexts: nightAndMonday, random: () => 0 }))
   })
 
-  it('never repeats the last greeting', () => {
+  it('AC-11.5 never repeats the last greeting', () => {
     const lastId = POOL_LINES[0].id
     for (let roll = 0; roll < 1; roll += 0.05) {
       expect(pickGreeting({ contexts: noContexts, lastId, random: () => roll }).id).not.toBe(lastId)
@@ -134,7 +134,7 @@ describe('pickGreeting', () => {
 })
 
 describe('pickLiveGreeting', () => {
-  it('prefers a class starting soon over a conflict', () => {
+  it('AC-11.4 prefers a class starting soon over a conflict', () => {
     const line = pickLiveGreeting({ contexts: { classSoon: { minutes: 5 }, conflict: true }, random: () => 0 })
     expect(CONTEXT_LINES.classSoon).toContain(line)
   })

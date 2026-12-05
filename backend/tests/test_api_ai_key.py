@@ -73,7 +73,7 @@ def save(client, key, provider="anthropic"):
     return client.post("/api/ai/key", json={"provider": provider, "apiKey": key})
 
 
-def test_save_tests_encrypts_and_returns_the_hint_only(env):
+def test_ac_6_4_save_tests_encrypts_and_returns_the_hint_only(env):
     client, store, verified = env
     response = save(client, GOOD_KEY)
     assert response.status_code == 200
@@ -144,7 +144,7 @@ def test_failure_storage_problem_is_503_with_no_details(env):
     assert save(client, GOOD_KEY).status_code == 503
 
 
-def test_failure_rate_limited_after_five_saves_a_minute(env):
+def test_ac_6_6_failure_rate_limited_after_five_saves_a_minute(env):
     client, _, _ = env
     for _ in range(5):
         save(client, BAD_KEY)
@@ -152,7 +152,7 @@ def test_failure_rate_limited_after_five_saves_a_minute(env):
     assert response.status_code == 429 and response.json() == {"detail": {"kind": "too_many_requests"}}
 
 
-def test_failure_requires_a_signed_in_student():
+def test_ac_6_5_failure_requires_a_signed_in_student():
     class RejectAll:
         async def user_id_for(self, token):
             raise unauthorized()

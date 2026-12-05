@@ -29,7 +29,7 @@ def test_known_certification_uses_the_catalog_name_and_keeps_real_sources():
     assert stored.sources[0].title == "CompTIA Security+"
 
 
-def test_failure_urls_the_search_never_returned_are_dropped():
+def test_ac_7_5_failure_urls_the_search_never_returned_are_dropped():
     research = CourseResearch(matches=[match(source_urls=[
         "https://made-up.example/security", "javascript:alert(1)", "https://semo.edu/catalog/cy-201#top",
     ])])

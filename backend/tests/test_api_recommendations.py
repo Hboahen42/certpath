@@ -131,7 +131,7 @@ def env():
     app.dependency_overrides.clear()
 
 
-def test_refresh_researches_unresearched_courses_with_the_students_key(env):
+def test_ac_7_1_refresh_researches_unresearched_courses_with_the_students_key(env):
     client, store, providers, _ = env
     response = client.post("/api/recommendations/refresh")
     assert response.status_code == 200
@@ -191,7 +191,7 @@ def shared_row(code, days_old=1):
             "model": "claude-sonnet-5-5", "researched_at": when.isoformat()}
 
 
-def test_shared_research_is_copied_for_free_and_new_catalog_results_are_shared(env):
+def test_ac_7_10_shared_research_is_copied_for_free_and_new_catalog_results_are_shared(env):
     client, store, providers, state = env
     store.catalog = {"CY201": "Intro to Cybersecurity & AI", "CS480": "Data Communications (official)"}
     store.shared = {"CY201": shared_row("CY201")}
@@ -222,7 +222,7 @@ def test_redo_all_skips_shared_research(env):
     assert redo["copied"] == [] and redo["queued"] == ["CS480", "CY201"]
 
 
-def test_more_than_three_new_courses_wait_for_the_students_ok(env):
+def test_ac_7_3_more_than_three_new_courses_wait_for_the_students_ok(env):
     client, store, providers, _ = env
     store.courses = [CourseInput(f"CS{100 + i}", f"Course {i}") for i in range(10)]
     asked = client.post("/api/recommendations/refresh").json()
@@ -256,7 +256,7 @@ def test_failure_a_failed_course_with_shared_research_is_filled_in_for_free(env)
     assert bad.status_code == 422
 
 
-def test_failure_opted_out_students_neither_use_nor_add_to_the_shared_pool(env):
+def test_ac_7_9_failure_opted_out_students_neither_use_nor_add_to_the_shared_pool(env):
     client, store, providers, state = env
     store.sharing = False
     store.catalog = {"CY201": "Intro to Cybersecurity & AI", "CS480": "Data Communications"}

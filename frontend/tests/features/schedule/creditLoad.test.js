@@ -54,7 +54,7 @@ describe('creditLoad', () => {
     expect(creditLoad(spring, coursesWorth(18), 3)).toMatchObject({ total: 21, status: 'over' })
   })
 
-  it('classifies summer loads: up to 9 normal, 10-13 approval, above 13 over', () => {
+  it('AC-8.3 classifies summer loads: up to 9 normal, 10-13 approval, above 13 over', () => {
     expect(creditLoad(summer, coursesWorth(6), 3).status).toBe('normal')
     expect(creditLoad(summer, coursesWorth(9), 1).status).toBe('approval')
     expect(creditLoad(summer, coursesWorth(12), 1).status).toBe('approval')
@@ -68,7 +68,7 @@ describe('creditLoad', () => {
     expect(creditLoad(fall, tenths)).toMatchObject({ total: 18, status: 'normal' })
   })
 
-  it('failure case: a semester without a season has no limit', () => {
+  it('AC-8.5 failure case: a semester without a season has no limit', () => {
     expect(creditLoad(custom, coursesWorth(30), 3)).toEqual({ total: 33, limits: null, status: 'none' })
   })
 })
@@ -84,7 +84,7 @@ describe('creditLimitError', () => {
       .toBe('This would bring Summer 2027 to 15 credit hours. SEMO allows at most 13 in a summer term')
   })
 
-  it('edge cases: allows exactly 20, and a class without credits even when already over', () => {
+  it('AC-8.4 edge cases: allows exactly 20, and a class without credits even when already over', () => {
     expect(creditLimitError(fall, coursesWorth(18), 2)).toBeNull()
     expect(creditLimitError(fall, coursesWorth(22), '')).toBeNull()
     expect(creditLimitError(fall, coursesWorth(22), 0)).toBeNull()
@@ -110,17 +110,17 @@ describe('advisorApprovalNote and creditLimitReachedMessage', () => {
 })
 
 describe('TC-07 (REQ-4): validateClassForm enforces the credit-hour limit', () => {
-  it('TC-07: rejects a class that would put a fall semester above 20 credit hours', () => {
+  it('AC-8.1 TC-07: rejects a class that would put a fall semester above 20 credit hours', () => {
     expect(validateClassForm(form('3'), coursesWorth(18), fall).credits)
       .toBe('This would bring Fall 2026 to 21 credit hours. SEMO allows at most 20 in a fall or spring semester')
   })
 
-  it('edge case: accepts 19-20 credit hours (advisor approval is a note, not an error)', () => {
+  it('AC-8.2 edge case: accepts 19-20 credit hours (advisor approval is a note, not an error)', () => {
     expect(validateClassForm(form('2'), coursesWorth(18), fall)).toEqual({})
     expect(validateClassForm(form('4'), coursesWorth(9), summer)).toEqual({})
   })
 
-  it('edge case: an eighth course is fine now that the 7-course limit is gone', () => {
+  it('AC-8.8 edge case: an eighth course is fine now that the 7-course limit is gone', () => {
     const seven = Array.from({ length: 7 }, (_, i) => ({ courseCode: `CS${101 + i}`, credits: 2 }))
     expect(validateClassForm(form('3'), seven, fall)).toEqual({})
   })

@@ -65,7 +65,7 @@ beforeEach(() => {
 })
 
 describe('SignInPage: expected use', () => {
-  it('signs in with email and password and opens the Schedule page', async () => {
+  it('AC-1.1 signs in with email and password and opens the Schedule page', async () => {
     const user = renderAt('/sign-in')
     expect(screen.getByRole('heading', { name: 'Welcome back' })).toBeInTheDocument()
     await user.type(email(), 'student@semo.edu')
@@ -84,7 +84,7 @@ describe('SignInPage: expected use', () => {
     expect(await screen.findByText('Certifications page')).toBeInTheDocument()
   })
 
-  it('edge case: never follows a return address to another site', async () => {
+  it('AC-1.3 edge case: never follows a return address to another site', async () => {
     const user = renderAt({ pathname: '/sign-in', state: { from: '//evil.example.com' } })
     await user.type(email(), 'student@semo.edu')
     await user.type(password(), PASSWORD)
@@ -134,7 +134,7 @@ describe('SignInPage: failures', () => {
     expect(email()).toHaveAccessibleDescription('Enter a valid email address.')
   })
 
-  it('wrong password: one message for both fields, the password is cleared and focused, the email kept', async () => {
+  it('AC-1.2 wrong password: one message for both fields, the password is cleared and focused, the email kept', async () => {
     signInWithPassword.mockResolvedValue({ error: { code: 'invalid_credentials', status: 400, message: 'Invalid login credentials' } })
     const user = renderAt('/sign-in')
     await user.type(email(), 'student@semo.edu')
@@ -173,7 +173,7 @@ describe('ForgotPasswordPage', () => {
     expect(screen.getByText('student@semo.edu')).toBeInTheDocument() // normalized
   })
 
-  it('gives the same reply when no account exists, so it never reveals who has one', async () => {
+  it('AC-1.4 gives the same reply when no account exists, so it never reveals who has one', async () => {
     requestPasswordReset.mockResolvedValue({ error: { code: 'user_not_found', status: 400, message: 'User not found' } })
     const user = renderAt('/forgot-password')
     await user.type(email(), 'nobody@semo.edu')

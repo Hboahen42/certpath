@@ -43,7 +43,7 @@ describe('getSemesterSummary', () => {
     expect(getSemesterSummary([lectureAndLab])).toEqual({ credits: 4, classCount: 1, weeklyMinutes: 75 * 2 + 120 })
   })
 
-  it('counts online-only courses toward credits and classes', () => {
+  it('AC-11.1 counts online-only courses toward credits and classes', () => {
     expect(getSemesterSummary([{ id: 5, credits: 3, meetings: [TBA] }, { id: 6, credits: 1, meetings: [] }]))
       .toEqual({ credits: 4, classCount: 2, weeklyMinutes: 0 })
   })
@@ -79,7 +79,7 @@ describe('getNextClass', () => {
     expect(getNextClass([twoMeetings], monday(12, 0))).toMatchObject({ meeting: { id: 'b' }, minutesUntil: 180 })
   })
 
-  it('skips meetings that already started, including one starting this minute', () => {
+  it('AC-11.2 skips meetings that already started, including one starting this minute', () => {
     expect(getNextClass([CS445], monday(9, 0))).toBeNull()
     expect(getNextClass([CS445], monday(9, 5))).toBeNull()
   })
@@ -100,7 +100,7 @@ describe('getNextClass', () => {
 })
 
 describe('findConflicts', () => {
-  it('reports two courses that overlap on the same day', () => {
+  it('AC-9.1 reports two courses that overlap on the same day', () => {
     const a = course(1, '1', '09:00', '10:00')
     const b = course(2, '1', '09:30', '10:30')
     expect(findConflicts([a, b])).toEqual([{ a: 1, b: 2, days: [1] }])
@@ -117,7 +117,7 @@ describe('findConflicts', () => {
     expect(findConflicts(list)).toHaveLength(3)
   })
 
-  it('never reports two meetings of the same course', () => {
+  it('AC-9.4 never reports two meetings of the same course', () => {
     const overlappingSelf = { id: 1, meetings: [meeting('a', '1', '09:00', '10:00'), meeting('b', '1', '09:30', '10:30')] }
     expect(findConflicts([overlappingSelf])).toEqual([])
   })
@@ -130,7 +130,7 @@ describe('findConflicts', () => {
     expect(findConflicts([fall, undated])).toEqual([{ a: 1, b: 3, days: [1] }])
   })
 
-  it('ignores a shared weekday that never falls inside both date ranges', () => {
+  it('AC-9.3 ignores a shared weekday that never falls inside both date ranges', () => {
     // Ranges overlap only on Tue Jan 19 – Wed Jan 20, 2027, but both classes meet on Mondays.
     const a = course(1, '1', '09:00', '10:00', { startDate: '2026-08-24', endDate: '2027-01-20' })
     const b = course(2, '1', '09:00', '10:00', { startDate: '2027-01-19', endDate: '2027-05-14' })
@@ -141,7 +141,7 @@ describe('findConflicts', () => {
     expect(findConflicts([wednesday, wednesdayToo])).toEqual([{ a: 3, b: 4, days: [3] }]) // Wed Jan 20 is shared
   })
 
-  it('does not flag back-to-back classes or the same time on different days', () => {
+  it('AC-9.2 does not flag back-to-back classes or the same time on different days', () => {
     const early = course(1, '1', '09:00', '10:00')
     const late = course(2, '1', '10:00', '11:00')
     expect(findConflicts([early, late])).toEqual([])
