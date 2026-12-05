@@ -13,3 +13,6 @@ dist/
 coverage/
 
 supabase/.temp/
+
+# Personal Claude Code settings (each teammate keeps their own)
+.claude/settings.local.json
