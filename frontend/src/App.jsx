@@ -4,6 +4,7 @@ import AuthProvider from './features/auth/AuthProvider'
 import { PublicOnly, RequireAuth, RequireOnboarding } from './features/auth/RouteGuards'
 import SchedulePage from './pages/SchedulePage'
 import CertificationsPage from './pages/CertificationsPage'
+import SettingsPage from './pages/SettingsPage'
 import SignInPage from './pages/SignInPage'
 import WelcomePage from './pages/WelcomePage'
 import GetStartedPage from './pages/GetStartedPage'
@@ -17,7 +18,7 @@ import OnboardingPage from './pages/OnboardingPage'
  *   signed out only   /welcome, /get-started (questions, then create the account), /sign-in, /forgot-password
  *   anyone            /auth/callback (Google + email links), /update-password (reset links)
  *   signed in         /onboarding (saves the Get started answers, or asks them if there are none)
- *   signed in + onboarded   / (Schedule), /certifications
+ *   signed in + onboarded   / (Schedule), /certifications, /settings
  */
 function App() {
   return (
@@ -40,6 +41,7 @@ function App() {
               <Route element={<AppLayout />}>
                 <Route path="/" element={<SchedulePage />} />
                 <Route path="/certifications" element={<CertificationsPage />} />
+                <Route path="/settings" element={<SettingsPage />} />
               </Route>
             </Route>
           </Route>

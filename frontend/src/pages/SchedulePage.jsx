@@ -13,6 +13,7 @@ import ScheduleSkeleton from '../components/dashboard/ScheduleSkeleton'
 import { ErrorScreen } from '../components/ui/StatusScreen'
 import { useNow } from '../hooks/useNow'
 import { useConflictHighlights } from '../hooks/useConflictHighlights'
+import { readFullDay } from '../features/settings/preferences'
 import { useAuth } from '../hooks/useAuth'
 import { useSemesters } from '../hooks/useSemesters'
 import { usePlannedCourses } from '../hooks/usePlannedCourses'
@@ -71,6 +72,8 @@ export default function SchedulePage() {
   const [pageError, setPageError] = useState(null)
   const now = useNow()
   const [showConflictHighlights, toggleConflictHighlights] = useConflictHighlights()
+  // Settings > Calendar, read once per visit to this page.
+  const [showFullDay] = useState(() => readFullDay(getBrowserStorage('localStorage')))
 
   const { courses } = planned
   // SEMO's terms give linked semesters their real dates. If they can't be loaded, season months are used.
@@ -264,6 +267,7 @@ export default function SchedulePage() {
               onSelectSemester={selectSemester}
               showConflictHighlights={showConflictHighlights}
               onToggleConflictHighlights={toggleConflictHighlights}
+              showFullDay={showFullDay}
               selectedCourse={selectedCourse}
               onSelectCourse={setSelectedCourse}
               now={now}

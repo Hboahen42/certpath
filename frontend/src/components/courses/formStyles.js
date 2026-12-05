@@ -10,4 +10,6 @@ export const FIELD_ERROR = 'px-1 text-footnote text-danger'
 // Left-aligned text input for sign-in / onboarding rows (names, emails, passwords read better left-aligned).
 export const ROW_INPUT_START = 'min-w-0 flex-1 bg-transparent py-1 text-base text-ink outline-none placeholder:text-ink-faint md:text-body'
 // Tappable choice row (radio) inside a GROUP.
-export const CHOICE_ROW = 'flex min-h-12 cursor-pointer items-center gap-3 px-4 py-2.5 transition-colors hover:bg-fill has-[:focus-visible]:bg-accent-soft/40'
+// relative: choice rows hold a visually hidden radio; it must stay inside the row, or it can make the whole page
+// scrollable and focusing it jumps the page.
+export const CHOICE_ROW = 'relative flex min-h-12 cursor-pointer items-center gap-3 px-4 py-2.5 transition-colors hover:bg-fill has-[:focus-visible]:bg-accent-soft/40'

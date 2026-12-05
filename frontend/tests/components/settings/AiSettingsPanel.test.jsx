@@ -1,41 +1,40 @@
 import { describe, expect, it, jest } from '@jest/globals'
 import { render, screen, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
-import AiSettingsSheet from '../../../src/components/certifications/AiSettingsSheet'
+import AiSettingsPanel from '../../../src/components/settings/AiSettingsPanel'
 
-// A made-up key: the sheet only hands it to onSave (mocked here); no provider is ever called.
+// A made-up key: the panel only hands it to onSave (mocked here); no provider is ever called.
 const FAKE_KEY = 'sk-test-not-a-real-key-7Q2x'
 const savedClaude = { provider: 'anthropic', keyHint: '7Q2x', verifiedAt: '2026-12-02T15:00:00Z' }
 
 function renderSettings(props = {}) {
   const handlers = {
-    onClose: jest.fn(),
     onSave: jest.fn(async () => ({ error: null })),
     onRemove: jest.fn(async () => ({ error: null })),
     ...Object.fromEntries(Object.entries(props).filter(([key]) => key.startsWith('on'))),
   }
   const user = userEvent.setup()
-  render(<AiSettingsSheet isOpen keyStatus={{ provider: null }} {...props} {...handlers} />)
+  render(<AiSettingsPanel keyStatus={{ provider: null }} {...props} {...handlers} />)
   return { user, ...handlers }
 }
 
 const keyInput = () => screen.getByLabelText(/API key$/)
-const saveButton = () => screen.getByRole('button', { name: 'Save' })
+const saveButton = () => screen.getByRole('button', { name: 'Save key' })
 
-describe('AiSettingsSheet: saving a key (expected use)', () => {
+describe('AiSettingsPanel: saving a key (expected use)', () => {
   it('starts with Claude chosen and an empty, hidden key field', () => {
     renderSettings()
-    expect(screen.getByRole('dialog', { name: 'AI assistant' })).toBeInTheDocument()
+    expect(screen.getByText(/Use your own API key/)).toBeInTheDocument()
     expect(screen.getByRole('radio', { name: /Claude/ })).toBeChecked()
+    expect(screen.getByText(/course codes, titles, and the questions you type/)).toBeInTheDocument()
     expect(keyInput()).toHaveAccessibleName('Claude API key')
     expect(keyInput()).toHaveAttribute('type', 'password')
     expect(keyInput()).toHaveValue('')
-    expect(keyInput()).toHaveFocus()
     expect(saveButton()).toBeDisabled()
     expect(screen.getByRole('link', { name: 'Open the Anthropic Console' })).toHaveAttribute('href', 'https://platform.claude.com/')
   })
 
-  it('saves the trimmed key for the chosen provider, then clears the field', async () => {
+  it('AC-6.1 saves the trimmed key for the chosen provider, then clears the field', async () => {
     const { user, onSave } = renderSettings()
     await user.click(screen.getByRole('radio', { name: /ChatGPT/ }))
     expect(keyInput()).toHaveAccessibleName('ChatGPT API key')
@@ -49,16 +48,13 @@ describe('AiSettingsSheet: saving a key (expected use)', () => {
     expect(keyInput()).toHaveValue('')
   })
 
-  it('shows a saved key only by its last characters, with Replace and Done', async () => {
-    const { user, onClose } = renderSettings({ keyStatus: savedClaude })
+  it('AC-6.3 shows a saved key only by its last characters, with Replace', async () => {
+    const { user } = renderSettings({ keyStatus: savedClaude })
     expect(within(screen.getByRole('radio', { name: /Claude/ }).closest('label')).getByText('Connected')).toBeInTheDocument()
-    expect(within(screen.getByRole('radio', { name: /ChatGPT/ }).closest('label')).getByText('No key')).toBeInTheDocument()
+    expect(within(screen.getByRole('radio', { name: /ChatGPT/ }).closest('label')).getByText('Not connected')).toBeInTheDocument()
     expect(screen.getByText('Saved key ending in ••7Q2x')).toBeInTheDocument()
     expect(screen.getByText(/Key worked when checked on Dec 2, 2026/)).toBeInTheDocument()
     expect(screen.queryByLabelText(/API key$/)).not.toBeInTheDocument()
-
-    await user.click(screen.getByRole('button', { name: 'Done' }))
-    expect(onClose).toHaveBeenCalledTimes(1)
 
     await user.click(screen.getByRole('button', { name: 'Replace' }))
     expect(keyInput()).toHaveValue('') // the old key is never filled back in
@@ -86,8 +82,8 @@ describe('AiSettingsSheet: saving a key (expected use)', () => {
   })
 })
 
-describe('AiSettingsSheet: failures', () => {
-  it('shows a friendly message for a rejected key and keeps what was typed', async () => {
+describe('AiSettingsPanel: failures', () => {
+  it('AC-6.2 shows a friendly message for a rejected key and keeps what was typed', async () => {
     const onSave = jest.fn(async () => ({ error: { kind: 'invalid_key' } }))
     const { user } = renderSettings({ onSave })
     await user.type(keyInput(), FAKE_KEY)
@@ -107,8 +103,8 @@ describe('AiSettingsSheet: failures', () => {
   })
 })
 
-describe('AiSettingsSheet: removing a key', () => {
-  it('asks first, then removes', async () => {
+describe('AiSettingsPanel: removing a key', () => {
+  it('AC-6.7 asks first, then removes', async () => {
     const { user, onRemove } = renderSettings({ keyStatus: savedClaude })
     await user.click(screen.getByRole('button', { name: 'Remove key' }))
 
@@ -127,15 +123,15 @@ describe('AiSettingsSheet: removing a key', () => {
 
     await user.click(screen.getAllByRole('button', { name: 'Remove key' })[0])
     await user.click(within(screen.getByRole('dialog', { name: 'Remove your Claude key?' })).getByRole('button', { name: 'Remove key' }))
-    expect(await screen.findByRole('alert')).toHaveTextContent("Can't reach CertPath's server.")
+    expect(await screen.findByRole('alert')).toHaveTextContent("We can't reach CertPath right now.")
   })
 })
 
-describe('AiSettingsSheet: shared course results', () => {
+describe('AiSettingsPanel: shared course results', () => {
   it('turns sharing on with its switch without submitting the key form', async () => {
     const onSharingChange = jest.fn(async () => ({ error: null }))
     const { user, onSave } = renderSettings({ sharing: { value: false, status: 'ready' }, onSharingChange })
-    const toggle = screen.getByRole('switch', { name: 'Shared course results' })
+    const toggle = screen.getByRole('switch', { name: 'Shared course research' })
     expect(toggle).toHaveAttribute('aria-checked', 'false')
 
     await user.click(toggle)
@@ -145,6 +141,6 @@ describe('AiSettingsSheet: shared course results', () => {
 
   it('edge case: the switch is disabled until the setting has loaded', () => {
     renderSettings({ sharing: { value: null, status: 'loading' }, onSharingChange: jest.fn() })
-    expect(screen.getByRole('switch', { name: 'Shared course results' })).toBeDisabled()
+    expect(screen.getByRole('switch', { name: 'Shared course research' })).toBeDisabled()
   })
 })

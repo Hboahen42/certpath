@@ -17,7 +17,7 @@ export default function TopBar() {
   const { pathname } = useLocation()
 
   return (
-    <header className="relative z-30 shrink-0 border-b border-line bg-surface/80 pt-[env(safe-area-inset-top)] backdrop-blur-xl">
+    <header className="relative z-40 shrink-0 border-b border-line bg-surface/80 pt-[env(safe-area-inset-top)] backdrop-blur-xl">
       <div className="grid h-12 grid-cols-[1fr_auto_1fr] items-center px-4 md:h-14 md:px-6">
         <Link
           to="/"

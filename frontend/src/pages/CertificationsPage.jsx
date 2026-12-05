@@ -1,10 +1,9 @@
 import { useEffect, useMemo, useState } from 'react'
-import { Link } from 'react-router-dom'
+import { Link, useNavigate } from 'react-router-dom'
 import { Award, CalendarPlus, Loader2, RefreshCw, SearchX, Settings } from 'lucide-react'
 import FormAlert from '../components/auth/FormAlert'
 import ConfirmSheet from '../components/ui/ConfirmSheet'
 import KeyRequired from '../components/certifications/KeyRequired'
-import AiSettingsSheet from '../components/certifications/AiSettingsSheet'
 import CertificationCard from '../components/certifications/CertificationCard'
 import CertificationChat from '../components/certifications/CertificationChat'
 import { useCertificationChat } from '../hooks/useCertificationChat'
@@ -43,9 +42,9 @@ export default function CertificationsPage() {
   const planned = usePlannedCourses()
   const plan = useSemesters()
   const taken = useTakenCourses()
-  const [settings, setSettings] = useState({ isOpen: false, key: 0 })
-  const openSettings = () => setSettings(previous => ({ isOpen: true, key: previous.key + 1 }))
-  const closeSettings = () => setSettings(previous => ({ ...previous, isOpen: false }))
+  const navigate = useNavigate()
+  // AI settings live on the Settings page; it offers a link back here.
+  const openSettings = () => navigate('/settings#ai', { state: { from: '/certifications' } })
 
   const { start, reset, refresh } = research
   // Each visit with a key: research new courses (free when nothing is new). Removing the key forgets the results.
@@ -79,15 +78,7 @@ export default function CertificationsPage() {
     setIsConfirmingRedo(false)
     refresh({ redoAll: true })
   }
-  // A new or replaced key picks up where the old one stopped: courses that failed (e.g. out of credit) are looked up
-  // again with it. Finished courses are kept. (A first-ever key needs nothing here: the visit effect starts research.)
-  const saveKey = async (provider, apiKey) => {
-    const hadKey = ai.hasKey
-    const result = await ai.save(provider, apiKey)
-    if (!result?.error && hadKey) refresh({ retryFailed: true })
-    return result
-  }
-  // Shared course results (opt-in). Turning it on fills in courses other students already looked up, for free.
+  // Shared course research (opt-in). Matching research can be reused instead of repeating AI searches.
   const sharing = useResearchSharing()
   const changeSharing = async (enabled) => {
     const result = await sharing.set(enabled)
@@ -261,17 +252,6 @@ export default function CertificationsPage() {
         confirmLabel="Look up again"
         onCancel={() => setIsConfirmingRedo(false)}
         onConfirm={redoAll}
-      />
-
-      <AiSettingsSheet
-        key={`ai-settings-${settings.key}`}
-        isOpen={settings.isOpen}
-        onClose={closeSettings}
-        keyStatus={ai.keyStatus}
-        onSave={saveKey}
-        sharing={sharing}
-        onSharingChange={changeSharing}
-        onRemove={ai.remove}
       />
     </div>
   )

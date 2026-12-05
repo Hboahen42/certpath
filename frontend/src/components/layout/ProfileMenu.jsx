@@ -4,17 +4,16 @@ import { LogOut, Settings, User, UserCircle } from 'lucide-react'
 import { useMenuButton } from '../../hooks/useMenuButton'
 import { useAuth } from '../../hooks/useAuth'
 import { signOut } from '../../services/authService'
-import ProfileSheet from '../profile/ProfileSheet'
 
 const ITEMS = [
   { id: 'profile', label: 'Profile', icon: UserCircle },
-  { id: 'settings', label: 'Settings', icon: Settings, soon: true },
+  { id: 'settings', label: 'Settings', icon: Settings },
   { id: 'sign-out', label: 'Sign out', icon: LogOut },
 ]
 
 /**
  * Avatar button with the account menu: the student's initial (or a person icon), their name and
- * email, Profile (edit onboarding answers), Settings (not built yet) and Sign out.
+ * email, Profile (Settings > Profile), Settings and Sign out.
  */
 export default function ProfileMenu({ avatarUrl = null, idPrefix = 'profile' }) {
   const { user, firstName } = useAuth()
@@ -22,17 +21,13 @@ export default function ProfileMenu({ avatarUrl = null, idPrefix = 'profile' }) 
   const {
     isOpen, toggle, close, containerRef, triggerRef, registerItem, handleTriggerKeyDown, handleMenuKeyDown,
   } = useMenuButton(ITEMS.length)
-  const [isProfileOpen, setIsProfileOpen] = useState(false)
-  const [profileSheetKey, setProfileSheetKey] = useState(0)
   const [isSigningOut, setIsSigningOut] = useState(false)
   const initial = firstName?.trim()?.[0]?.toUpperCase()
 
   const handleSelect = async (id) => {
-    if (id === 'profile') {
-      // Focus goes back to the avatar first, so the sheet returns focus there when it closes.
-      close()
-      setProfileSheetKey(key => key + 1)
-      setIsProfileOpen(true)
+    if (id === 'profile' || id === 'settings') {
+      close({ returnFocus: false })
+      navigate(id === 'profile' ? '/settings#profile' : '/settings')
     } else if (id === 'sign-out') {
       setIsSigningOut(true)
       await signOut()
@@ -95,8 +90,6 @@ export default function ProfileMenu({ avatarUrl = null, idPrefix = 'profile' }) 
           ))}
         </div>
       )}
-
-      <ProfileSheet key={profileSheetKey} isOpen={isProfileOpen} onClose={() => setIsProfileOpen(false)} />
     </div>
   )
 }

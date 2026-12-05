@@ -46,9 +46,9 @@ export function NameField({ form, errors, onChange, idPrefix = '', inputRef }) {
 }
 
 /** A native radio styled as a grouped-list row with a trailing checkmark. */
-function ChoiceRow({ name, value, checked, onSelect, label, hint, describedBy }) {
+function ChoiceRow({ name, value, checked, onSelect, label, hint, describedBy, className = CHOICE_ROW }) {
   return (
-    <label className={CHOICE_ROW}>
+    <label className={className}>
       <input
         type="radio"
         name={name}
@@ -111,8 +111,8 @@ export function SchoolField({ form, errors, onChange, idPrefix = '', labelledBy 
       <FieldError idPrefix={idPrefix} field="schoolOther" errors={errors} />
       <p id={`${idPrefix}school-note`} className="px-1 text-footnote text-ink-muted">
         {form.schoolChoice === 'other'
-          ? "Class search only covers Southeast Missouri State University for now, but you can still plan by hand."
-          : 'Class search only covers Southeast Missouri State University for now.'}
+          ? "Course search is currently available only for Southeast Missouri State University, but you can still plan by hand."
+          : 'Course search is currently available only for Southeast Missouri State University.'}
       </p>
     </div>
   )
@@ -140,10 +140,14 @@ export function MajorField({ form, errors, onChange, idPrefix = '', inputRef }) 
   )
 }
 
-export function CareerGoalField({ form, errors, onChange, idPrefix = '', labelledBy }) {
+export function CareerGoalField({ form, errors, onChange, idPrefix = '', labelledBy, compact = false }) {
   return (
     <div className="space-y-2">
-      <div role="radiogroup" aria-labelledby={labelledBy} className={GROUP}>
+      <div
+        role="radiogroup"
+        aria-labelledby={labelledBy}
+        className={compact ? 'grid grid-cols-2 gap-2' : GROUP}
+      >
         {CAREER_GOALS.map(goal => (
           <ChoiceRow
             key={goal.id}
@@ -153,6 +157,9 @@ export function CareerGoalField({ form, errors, onChange, idPrefix = '', labelle
             onSelect={value => onChange('careerGoal', value)}
             label={goal.label}
             hint={goal.hint}
+            className={compact
+              ? 'relative flex min-h-24 cursor-pointer items-start gap-2 rounded-row border border-line px-3 py-3 transition-colors hover:bg-fill has-[:checked]:border-accent has-[:checked]:bg-accent-soft/40 has-[:focus-visible]:outline has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-accent'
+              : undefined}
           />
         ))}
       </div>

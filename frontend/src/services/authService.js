@@ -61,6 +61,11 @@ export function signOut() {
   return safely(() => supabase.auth.signOut())
 }
 
+/** Forgets the session on this device only, without calling the server (used after the account was deleted). */
+export function signOutLocally() {
+  return safely(() => supabase.auth.signOut({ scope: 'local' }))
+}
+
 export function requestPasswordReset(email) {
   return safely(() => supabase.auth.resetPasswordForEmail(normalizeEmail(email), {
     redirectTo: `${origin()}${UPDATE_PASSWORD_PATH}`,
