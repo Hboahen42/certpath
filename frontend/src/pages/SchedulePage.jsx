@@ -276,16 +276,22 @@ export default function SchedulePage() {
           <FloatingAddButton onAddClass={openAddClass} />
         </>
       ) : (
-        <div className="px-4 pb-6 pt-2 sm:px-5 md:px-6">
-          <section aria-labelledby="first-semester-title" className="rounded-card border border-line bg-surface px-6 py-10 text-center shadow-sm md:py-14">
-            <span className="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl bg-accent-soft text-accent">
-              <CalendarPlus size={26} strokeWidth={1.8} aria-hidden="true" />
+        // Same card as Certifications' "add a key" card (KeyRequired), centered in the space under the greeting.
+        // my-auto rather than justify-center: on short screens the card starts at the top and scrolls instead of
+        // being clipped.
+        <div className="flex min-h-0 flex-1 flex-col overflow-y-auto px-4 py-6 sm:px-6">
+          <section
+            aria-labelledby="first-semester-title"
+            className="mx-auto my-auto flex w-full max-w-xl flex-col items-center gap-4 rounded-card border border-line bg-surface px-5 py-8 text-center shadow-sm sm:px-8"
+          >
+            <span className="flex h-14 w-14 items-center justify-center rounded-2xl bg-accent-soft text-accent">
+              <CalendarPlus size={26} strokeWidth={1.9} aria-hidden="true" />
             </span>
-            <h2 id="first-semester-title" className="mt-4 text-title text-ink">Set up your first semester</h2>
-            <p className="mx-auto mt-2 max-w-sm text-body text-ink-muted">
+            <h2 id="first-semester-title" className="text-title text-ink">Set up your first semester</h2>
+            <p className="text-body text-ink-soft">
               Add a semester, then search SEMO&apos;s class schedule or enter classes by hand. Conflicts show up as you go.
             </p>
-            <button type="button" onClick={() => openSemesterSheet()} className="app-button-primary mt-6">
+            <button type="button" onClick={() => openSemesterSheet()} className="app-button-primary mt-1 w-full">
               <CalendarPlus size={16} aria-hidden="true" />
               Add semester
             </button>
