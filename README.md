@@ -1,296 +1,284 @@
-# Context Engineering Template
+# CertPath
 
-A comprehensive template for getting started with Context Engineering - the discipline of engineering context for AI coding assistants so they have the information necessary to get the job done end to end.
+Student course planning and certification recommendations: build semester schedules, view classes in a
+weekly calendar, catch time conflicts, and see which certifications your coursework is heading toward.
 
-> **Context Engineering is 10x better than prompt engineering and 100x better than vibe coding.**
+> Status: sign-in (email + password, and Google), onboarding, saved semesters and planned courses, and
+> search of Southeast Missouri State University's public class schedule all run on Supabase.
+> Planned courses are not registrations, and catalog listings don't mean a seat is available.
 
-## 🚀 Quick Start
+## Frontend
 
-```bash
-# 1. Clone this template
-git clone https://github.com/coleam00/Context-Engineering-Intro.git
-cd Context-Engineering-Intro
-
-# 2. Set up your project rules (optional - template provided)
-# Edit CLAUDE.md to add your project-specific guidelines
-
-# 3. Add examples (highly recommended)
-# Place relevant code examples in the examples/ folder
-
-# 4. Create your initial feature request
-# Edit INITIAL.md with your feature requirements
-
-# 5. Generate a comprehensive PRP (Product Requirements Prompt)
-# In Claude Code, run:
-/generate-prp INITIAL.md
-
-# 6. Execute the PRP to implement your feature
-# In Claude Code, run:
-/execute-prp PRPs/your-feature-name.md
-```
-
-## 📚 Table of Contents
-
-- [What is Context Engineering?](#what-is-context-engineering)
-- [Template Structure](#template-structure)
-- [Step-by-Step Guide](#step-by-step-guide)
-- [Writing Effective INITIAL.md Files](#writing-effective-initialmd-files)
-- [The PRP Workflow](#the-prp-workflow)
-- [Using Examples Effectively](#using-examples-effectively)
-- [Best Practices](#best-practices)
-
-## What is Context Engineering?
-
-Context Engineering represents a paradigm shift from traditional prompt engineering:
-
-### Prompt Engineering vs Context Engineering
-
-**Prompt Engineering:**
-- Focuses on clever wording and specific phrasing
-- Limited to how you phrase a task
-- Like giving someone a sticky note
-
-**Context Engineering:**
-- A complete system for providing comprehensive context
-- Includes documentation, examples, rules, patterns, and validation
-- Like writing a full screenplay with all the details
-
-### Why Context Engineering Matters
-
-1. **Reduces AI Failures**: Most agent failures aren't model failures - they're context failures
-2. **Ensures Consistency**: AI follows your project patterns and conventions
-3. **Enables Complex Features**: AI can handle multi-step implementations with proper context
-4. **Self-Correcting**: Validation loops allow AI to fix its own mistakes
-
-## Template Structure
-
-```
-context-engineering-intro/
-├── .claude/
-│   ├── commands/
-│   │   ├── generate-prp.md    # Generates comprehensive PRPs
-│   │   └── execute-prp.md     # Executes PRPs to implement features
-│   └── settings.local.json    # Claude Code permissions
-├── PRPs/
-│   ├── templates/
-│   │   └── prp_base.md       # Base template for PRPs
-│   └── EXAMPLE_multi_agent_prp.md  # Example of a complete PRP
-├── examples/                  # Your code examples (critical!)
-├── CLAUDE.md                 # Global rules for AI assistant
-├── INITIAL.md               # Template for feature requests
-├── INITIAL_EXAMPLE.md       # Example feature request
-└── README.md                # This file
-```
-
-This template doesn't focus on RAG and tools with context engineering because I have a LOT more in store for that soon. ;)
-
-## Step-by-Step Guide
-
-### 1. Set Up Global Rules (CLAUDE.md)
-
-The `CLAUDE.md` file contains project-wide rules that the AI assistant will follow in every conversation. The template includes:
-
-- **Project awareness**: Reading planning docs, checking tasks
-- **Code structure**: File size limits, module organization
-- **Testing requirements**: Unit test patterns, coverage expectations
-- **Style conventions**: Language preferences, formatting rules
-- **Documentation standards**: Docstring formats, commenting practices
-
-**You can use the provided template as-is or customize it for your project.**
-
-### 2. Create Your Initial Feature Request
-
-Edit `INITIAL.md` to describe what you want to build:
-
-```markdown
-## FEATURE:
-[Describe what you want to build - be specific about functionality and requirements]
-
-## EXAMPLES:
-[List any example files in the examples/ folder and explain how they should be used]
-
-## DOCUMENTATION:
-[Include links to relevant documentation, APIs, or MCP server resources]
-
-## OTHER CONSIDERATIONS:
-[Mention any gotchas, specific requirements, or things AI assistants commonly miss]
-```
-
-**See `INITIAL_EXAMPLE.md` for a complete example.**
-
-### 3. Generate the PRP
-
-PRPs (Product Requirements Prompts) are comprehensive implementation blueprints that include:
-
-- Complete context and documentation
-- Implementation steps with validation
-- Error handling patterns
-- Test requirements
-
-They are similar to PRDs (Product Requirements Documents) but are crafted more specifically to instruct an AI coding assistant.
-
-Run in Claude Code:
-```bash
-/generate-prp INITIAL.md
-```
-
-**Note:** The slash commands are custom commands defined in `.claude/commands/`. You can view their implementation:
-- `.claude/commands/generate-prp.md` - See how it researches and creates PRPs
-- `.claude/commands/execute-prp.md` - See how it implements features from PRPs
-
-The `$ARGUMENTS` variable in these commands receives whatever you pass after the command name (e.g., `INITIAL.md` or `PRPs/your-feature.md`).
-
-This command will:
-1. Read your feature request
-2. Research the codebase for patterns
-3. Search for relevant documentation
-4. Create a comprehensive PRP in `PRPs/your-feature-name.md`
-
-### 4. Execute the PRP
-
-Once generated, execute the PRP to implement your feature:
+Requires Node.js 22.12+ (Vite 8 and Babel 8 also run on 20.19+).
 
 ```bash
-/execute-prp PRPs/your-feature-name.md
+cd frontend
+npm install
+npm run dev      # dev server at http://localhost:5173
+npm test         # Jest: logic tests (tests/**/*.test.js, Node) + React component tests (tests/**/*.test.jsx,
+                 # React Testing Library in jsdom); config: jest.config.js + babel.config.cjs + tests/setupComponentTests.js
+npx jest --selectProjects components   # only the component tests
+npm run lint     # ESLint
+npm run build    # production build into dist/
 ```
 
-The AI coding assistant will:
-1. Read all context from the PRP
-2. Create a detailed implementation plan
-3. Execute each step with validation
-4. Run tests and fix any issues
-5. Ensure all success criteria are met
+If styles look missing after pulling changes, stop and restart `npm run dev`.
 
-## Writing Effective INITIAL.md Files
+- **Environment:** copy `frontend/.env.example` to `frontend/.env.local` and fill in `VITE_SUPABASE_URL`,
+  `VITE_SUPABASE_PUBLISHABLE_KEY` (publishable key only, never the service-role key) and
+  `VITE_AUTH_PROVIDERS`. The app stops with a message naming any missing variable.
+- **Font:** Inter (400–700) is loaded from Google Fonts in `frontend/index.html`. Offline, the app falls back
+  to the system font (San Francisco / Segoe UI), so nothing breaks, it just looks slightly different.
+- **Design tokens:** colours, shadows, radii, type sizes and animations are defined once in
+  `frontend/src/index.css` (Tailwind v4 `@theme`) and used as utilities such as `bg-surface` and `text-ink-muted`.
+- **Dark mode** follows the OS setting by overriding those tokens under `prefers-color-scheme: dark`.
+  Use tokens rather than literal colours so new UI gets dark mode for free.
+- **Tests** sit next to the code they cover (`*.test.js` in `src/features/` and `src/lib/`).
 
-### Key Sections Explained
+### Rotating greeting
 
-**FEATURE**: Be specific and comprehensive
-- ❌ "Build a web scraper"
-- ✅ "Build an async web scraper using BeautifulSoup that extracts product data from e-commerce sites, handles rate limiting, and stores results in PostgreSQL"
+The Schedule page opens with a short, playful greeting that changes each browser session and never
+repeats the previous one. It reacts to the situation: a class starting within 30 minutes, a schedule
+conflict, an empty semester, late night, early morning, Monday or Friday.
 
-**EXAMPLES**: Leverage the examples/ folder
-- Place relevant code patterns in `examples/`
-- Reference specific files and patterns to follow
-- Explain what aspects should be mimicked
+- Lines and tone rules: `frontend/src/features/greeting/greetingLines.js` (read its header before adding lines).
+- Selection logic: `pickGreeting.js`; session memory: `greetingSession.js`; React hook: `src/hooks/useGreeting.js`.
+- Login integration: `resetGreeting()` runs after an email sign-in, on the OAuth/email callback page and
+  on sign-out, never on Supabase's `SIGNED_IN` event (it also fires on session recovery and tab refocus).
+  The name comes from `getFirstName(user, profile)`: the onboarding answer first, then Google's
+  metadata; never the email. Finishing onboarding shows "Welcome aboard, {name}" once.
 
-**DOCUMENTATION**: Include all relevant resources
-- API documentation URLs
-- Library guides
-- MCP server documentation
-- Database schemas
+## Sign-in and onboarding
 
-**OTHER CONSIDERATIONS**: Capture important details
-- Authentication requirements
-- Rate limits or quotas
-- Common pitfalls
-- Performance requirements
+Supabase Auth with PKCE. Signed-out visitors land on **`/welcome`**: one **Get started** button and
+"Already have an account? Sign in" under it.
 
-## The PRP Workflow
+- **Get started** (`/get-started`) asks the onboarding questions first (first name, required; school,
+  major and career goal, each skippable) and ends with **Save your plan**: create the account with Google
+  or email + password. Answers are kept as a draft on the device (`features/onboarding/onboardingDraft.js`)
+  through reloads, the email-confirmation link and the Google round trip; `/onboarding` saves them to
+  `public.profiles` as soon as the student is signed in, then they land on the app.
+- **`/onboarding`** also asks the questions itself when there's no draft (e.g. a new Google account
+  from the sign-in page, or a confirmation link opened on another device).
+- **Sign in** (`/sign-in`), **forgot / update password** and **`/auth/callback`** (Google and email links
+  return here). Route guards in `features/auth/RouteGuards.jsx` send signed-out visitors to `/welcome`
+  (and back to the page they wanted afterwards).
+- Shared look: `components/flow/` (full-screen steps with Back + progress, big fields, option cards and a
+  pinned bottom button).
+- **Profiles:** `supabase/migrations/20261112220000_profiles.sql`. RLS lets each student read, create and
+  change only their own row; no delete from the API. Students edit answers from Profile in the avatar menu.
+- **Error messages** come from one place (`features/auth/authErrors.js`); sign-in failures never reveal
+  whether an email has an account.
 
-### How /generate-prp Works
+### Local development (recommended)
 
-The command follows this process:
+Requires Docker Desktop. Uses a throwaway local Supabase, so test accounts never touch the cloud project.
 
-1. **Research Phase**
-   - Analyzes your codebase for patterns
-   - Searches for similar implementations
-   - Identifies conventions to follow
-
-2. **Documentation Gathering**
-   - Fetches relevant API docs
-   - Includes library documentation
-   - Adds gotchas and quirks
-
-3. **Blueprint Creation**
-   - Creates step-by-step implementation plan
-   - Includes validation gates
-   - Adds test requirements
-
-4. **Quality Check**
-   - Scores confidence level (1-10)
-   - Ensures all context is included
-
-### How /execute-prp Works
-
-1. **Load Context**: Reads the entire PRP
-2. **Plan**: Creates detailed task list using TodoWrite
-3. **Execute**: Implements each component
-4. **Validate**: Runs tests and linting
-5. **Iterate**: Fixes any issues found
-6. **Complete**: Ensures all requirements met
-
-See `PRPs/EXAMPLE_multi_agent_prp.md` for a complete example of what gets generated.
-
-## Using Examples Effectively
-
-The `examples/` folder is **critical** for success. AI coding assistants perform much better when they can see patterns to follow.
-
-### What to Include in Examples
-
-1. **Code Structure Patterns**
-   - How you organize modules
-   - Import conventions
-   - Class/function patterns
-
-2. **Testing Patterns**
-   - Test file structure
-   - Mocking approaches
-   - Assertion styles
-
-3. **Integration Patterns**
-   - API client implementations
-   - Database connections
-   - Authentication flows
-
-4. **CLI Patterns**
-   - Argument parsing
-   - Output formatting
-   - Error handling
-
-### Example Structure
-
-```
-examples/
-├── README.md           # Explains what each example demonstrates
-├── cli.py             # CLI implementation pattern
-├── agent/             # Agent architecture patterns
-│   ├── agent.py      # Agent creation pattern
-│   ├── tools.py      # Tool implementation pattern
-│   └── providers.py  # Multi-provider pattern
-└── tests/            # Testing patterns
-    ├── test_agent.py # Unit test patterns
-    └── conftest.py   # Pytest configuration
+```bash
+npx supabase start          # first run downloads images; prints the API URL and publishable key
+npx supabase db reset       # apply all migrations from scratch
+npx supabase test db        # pgTAP RLS tests (supabase/tests/database)
 ```
 
-## Best Practices
+Point `frontend/.env.local` at it (`VITE_SUPABASE_URL=http://localhost:54321` and the printed publishable
+key) and restart `npm run dev`. Confirmation and reset emails land in Mailpit at http://127.0.0.1:54324.
+`supabase/config.toml` sets the site URL to `http://localhost:5173`, an 8-character password minimum and
+email confirmation on (like the cloud default).
 
-### 1. Be Explicit in INITIAL.md
-- Don't assume the AI knows your preferences
-- Include specific requirements and constraints
-- Reference examples liberally
+### Google
 
-### 2. Provide Comprehensive Examples
-- More examples = better implementations
-- Show both what to do AND what not to do
-- Include error handling patterns
+Set up in the Supabase dashboard (Authentication -> Providers -> Google) with a Google Cloud OAuth client
+(Web application) whose authorized redirect URI is `https://<project-ref>.supabase.co/auth/v1/callback`
+and JavaScript origin `http://localhost:5173`. Then `VITE_AUTH_PROVIDERS=google` shows the button.
+To use Google against the local stack too, add `http://localhost:54321/auth/v1/callback` to the client,
+put its id in `[auth.external.google]` in `supabase/config.toml` (`enabled = true`) and export
+`SUPABASE_AUTH_EXTERNAL_GOOGLE_CLIENT_SECRET` before `npx supabase start`. Secrets never go in `frontend/`
+env files or git. (Microsoft sign-in was removed for now.)
 
-### 3. Use Validation Gates
-- PRPs include test commands that must pass
-- AI will iterate until all validations succeed
-- This ensures working code on first try
+**Cloud project checklist** (dashboard, can't be done from code): Authentication -> URL Configuration:
+Site URL = your app's URL; Redirect URLs = `<app>/auth/callback` and `<app>/update-password`. Then push the
+`profiles` migration (`npx supabase db push`) after reviewing it; until then onboarding can't save on the
+cloud project.
 
-### 4. Leverage Documentation
-- Include official API docs
-- Add MCP server resources
-- Reference specific documentation sections
+## Semesters, courses and the SEMO catalog
 
-### 5. Customize CLAUDE.md
-- Add your conventions
-- Include project-specific rules
-- Define coding standards
+- **Your plan** lives in `semesters`, `planned_courses` and `planned_meetings`
+  (`supabase/migrations/20261113061000_student_plans.sql`). RLS limits every row to its owner. New students
+  see "Set up your first semester"; the selected semester is remembered on the device.
+- **Add class** has two tabs. **Search Catalog** (the default once a semester is linked to a SEMO term)
+  searches by code or title ("cs 155", "data"), shows each section's CRN, credits and meetings, warns about
+  time conflicts without blocking, and plans a section by reference (`planned_courses.section_id`; meetings
+  are read from the catalog, never copied). **Manual Entry** saves your own meetings to `planned_meetings`.
+- **Adding a semester** means picking a season (Spring, Summer, Fall) and a year; it's named "Fall 2027"
+  and a student can have only one semester per term (`supabase/migrations/20261202120000_semester_terms.sql`).
+  If SEMO's catalog has that term it's linked automatically; otherwise link it later from the Search tab.
+- **Semester dates** on the calendar are the season's usual months (Spring Jan–May, Summer Jun–Jul, Fall
+  Aug–Dec), stretched to the linked term's real dates and to the semester's own classes if those run longer.
+  Semesters are listed in date order, and with nothing remembered the page opens on the semester covering today
+  (else the next one).
+- **Classes go where their dates are:** a class you add or edit by hand with dates in another of your semesters
+  is saved there ("Add to Fall 2026"), and the page switches to it. Dates in none of your semesters keep it in
+  the selected one.
+- Older semesters with a custom name ("My plan") are kept, listed last as "No term", with a **Set term** action.
+- **Edit a class** you added by hand from its details sheet ("Edit class"): code, title, credits, dates and
+  meeting times. Catalog sections can't be edited (their times come from SEMO); remove one and add another section.
+- **Integration test** for saving edits, against the local stack only: see the header of
+  `frontend/tests/integration/plannedCourseService.test.js` (skipped in a normal `npm test`).
+- **Delete a semester** from the semester menu ("Delete Fall 2027"); its planned classes are deleted with it.
+- The catalog (`courses`, `course_sections`, `section_meetings`) is read-only for signed-in students.
+  Meeting times, days and dates are stored as structured columns, parsed by the importer.
 
-## Resources
+### Scraping SEMO's schedule
 
-- [Claude Code Documentation](https://docs.anthropic.com/en/docs/claude-code)
-- [Context Engineering Best Practices](https://www.philschmid.de/context-engineering)
+`backend/scraper/` reads SEMO's public class schedule (one subject at a time, with pauses between requests)
+and writes `backend/data/semo_schedule_<term>_<subject>.json`. It's a separate Node project:
+
+```bash
+cd backend/scraper
+npm install
+npx playwright install chromium   # first time only
+node semoScraper.js
+```
+
+### Importing the SEMO catalog
+
+The scraper's JSON (`backend/data/semo_schedule_<term>_<dept>.json`) is loaded by
+`backend/scripts/import_semo_courses.py`, which validates every record and parses meeting text with
+`backend/app/services/meeting_parser.py` ("9:30 am - 10:45 am" -> 09:30-10:45, "TR" -> Tue/Thu,
+"Jan 19, 2027 - May 14, 2027" -> dates). Bad data stops the import with the record and meeting number.
+
+```bash
+# Check a file without touching any database
+backend/.venv/Scripts/python.exe backend/scripts/import_semo_courses.py backend/data/semo_schedule_202720_CS.json --term 202720 --dry-run
+# Import: reads SUPABASE_URL + SUPABASE_SERVICE_ROLE_KEY from the project-root .env (see .env.example)
+backend/.venv/Scripts/python.exe backend/scripts/import_semo_courses.py backend/data/semo_schedule_202720_CS.json --term 202720
+```
+
+The service-role key bypasses RLS: keep it in the root `.env` only (git-ignored), never in `frontend/`.
+For the local stack, `npx supabase status -o env` prints the local URL and key.
+
+### Running the backend (FastAPI)
+
+The backend serves the API the frontend calls for features that need a server (AI recommendations, coming in
+steps). It checks the student's Supabase access token on every protected route (`GET /api/me` returns who you
+are) and allows browser calls only from `ALLOWED_ORIGINS`.
+
+```powershell
+# One-time setup (Python 3.11-3.14; the venv must be rebuilt if its base Python is removed)
+py -V:Astral/CPython3.14.7 -m venv backend\.venv
+backend\.venv\Scripts\python.exe -m pip install -r backend\requirements.txt
+Copy-Item backend\.env.example backend\.env   # then fill in SUPABASE_URL and SUPABASE_PUBLISHABLE_KEY
+
+# Run (http://localhost:8000; the frontend's VITE_API_URL points here by default)
+cd backend; .venv\Scripts\python.exe -m uvicorn main:app --reload --port 8000
+```
+
+`backend/.env` is git-ignored. It only ever holds the publishable (anon) key, never the service-role key. The backend
+stops at startup with a message naming any missing setting. It also needs `CERTPATH_KEY_ENCRYPTION_KEYS` (see
+`backend/.env.example` for the one-line command that generates it).
+
+### AI features: bring your own key
+
+Certification recommendations and the certification chat use each student's **own** Claude (Anthropic) or ChatGPT
+(OpenAI) API key; CertPath provides none, and without a key those features stay off ("Get certification
+recommendations" on the Certifications page). In **AI settings** a student picks a provider and pastes a key:
+
+- The backend tests the key with a tiny request (a few tokens, billed to the student's account), encrypts it with
+  `CERTPATH_KEY_ENCRYPTION_KEYS`, and stores only the ciphertext and the last 4 characters
+  (`public.ai_credentials`, migration `20261203090000_ai_credentials.sql`, owner-only RLS).
+- The key is never sent back to the browser ("Saved key ending in ••7Q2x"), never logged, and only used for that
+  student's own requests. Remove deletes it; deleting the account deletes it too.
+- Only course codes and titles go to the AI provider, never names or emails.
+
+**Course research** (`POST /api/recommendations/refresh`, `GET /api/recommendations`): when a student with a key opens
+Certifications, the backend looks up each of their courses (every planned course in any semester, plus courses
+marked "I've taken this") that it hasn't looked up for them yet, in the background, at most 8 per refresh. Each
+course costs two AI calls on the student's own key: a web search for SEMO's course description and the certifications'
+official exam objectives, then a structured summary. Results are saved per student (`public.course_research`,
+migration `20261203120000_course_research.sql`); nothing is shared between students. Only links the web search actually
+returned are kept as sources. A "Checking N new courses" card shows progress; key problems (invalid key, billing)
+stop the batch and point to AI settings; after you save a new key (or add credit and press **Try again with my
+key**) the failed courses continue from where they stopped, and finished ones are kept.
+
+**Keeping lookups cheap:**
+- Lookups use cheaper models than the chat: Claude Sonnet 5.5 (`ANTHROPIC_RESEARCH_MODEL`) or gpt-5.4-mini
+  (`OPENAI_RESEARCH_MODEL`); the chat keeps Claude Opus 5.5 / gpt-6.2-astra.
+- Shared results are **opt-in** (`profiles.share_course_research`, migration
+  `20261204100000_profile_research_sharing.sql`): off until the student turns it on, either from a one-time card on
+  Certifications or the **Shared course results** switch in AI settings. Off (or not chosen yet) means private both
+  ways: nothing is added to the pool, nothing is taken from it, and every course is looked up with the student's own
+  key and shown only to them. Results already taken from the pool stay until **Look up again**.
+- Shared results (when opted in): which certifications a catalog course prepares for is the same for everyone, so each course in the
+  official catalog (`public.courses`) is looked up once and reused by every student for free (stored in
+  `public.shared_course_research`, migration `20261204090000_shared_course_research.sql`; re-checked after 180 days).
+  Students can only read that table; the backend writes it with the project's **secret key** (`SUPABASE_SECRET_KEY`
+  in `backend/.env`, server-only, used for nothing else), and only for catalog courses looked up under the catalog's
+  own title, so nobody can plant results for others. Without the secret key nothing new is shared (existing shared
+  results are still reused). Courses typed in by hand that aren't in the catalog are looked up for that student only.
+  **Look up again** ignores shared results and refreshes them.
+- Ask first: up to 3 new courses are looked up automatically; with more, the page asks ("Look up 9 more courses?
+  About 18 AI requests on your key") and waits for **Look them up**. Approved courses aren't asked about again that
+  session.
+
+**Recommendation cards** (Certifications page): one card per certification, built in the browser from finished
+research (`features/certifications/buildCertificationCards.js`) and shown as each course finishes, without waiting
+for the rest. Each card shows the match strength, progress ("3 of 4 related courses"), the related courses (on your
+calendar with its semester, taken, or not yet with an **I've taken this** button and an Undo), why it fits, and the
+sources (AI-suggested, never official). Research keeps being checked while you use other pages
+(`RecommendationsProvider` in the app layout), and a toast says when it's done, with a **View** link if you are
+elsewhere. Research only starts when you open Certifications, never just because the app loaded. **Look up again**
+(after a confirmation) clears your saved research and looks every course up again, for example to get newer wording.
+
+**Certification chat** (`POST /api/ai/chat`): the **Ask AI** button on Certifications (a chat window bottom-right on
+large screens, a sheet on phones and tablets) and **Ask about this** on a card. Each question is answered by your own
+provider and key, which can search the web (Claude: up to 3 searches per answer). What is sent: your typed messages
+(the last 12), plus your course codes and titles and your saved recommendations (names, reasons), never your name,
+email or account id. Answers show their sources as links and are displayed as plain text. Nothing is saved: the
+conversation lives only in the open page (gone after leaving it or pressing New chat). Limited to 20 questions per
+minute per student.
+
+Refresh request (`POST /api/recommendations/refresh`, all optional): `{"retryFailed": bool, "redoAll": bool,
+"confirmed": bool, "approvedCodes": ["CS480"]}`. Response: `{"queued": [...], "copied": [...], "needsConfirmation":
+[...]}`: queued = looked up now with the student's key, copied = filled in from shared results, needsConfirmation =
+waiting for the student's OK (nothing queued).
+
+Chat request: `{"messages": [{"role": "user" | "assistant", "content": "..."}], "focusSlug": "comptia-security-plus"}`
+(1-24 messages, each up to 4000 characters, the last one the student's; `focusSlug` optional). Response:
+`{"reply": "...", "sources": [{"url": "...", "title": "..."}]}`. Errors (`{"detail": {"kind": ...}}`): 401 not signed
+in, 409 `no_key` / `key_unreadable`, 422 `invalid_request`, 429 `too_many_requests`, 400 key problems (`invalid_key`,
+`billing`, `no_access`), 502 temporary provider problems (`rate_limited`, `unavailable`, `refused`, `bad_output`).
+
+Opt-in integration test for the key storage (local stack only): see the header of
+`backend/tests/test_local_db_keys.py`.
+
+### Backend tests
+
+```bash
+backend/.venv/Scripts/python.exe -m pip install -r backend/requirements.txt
+backend/.venv/Scripts/python.exe -m pytest backend/tests -v
+```
+
+Tests use fake Supabase settings and never contact a real project.
+
+## Project workflow
+
+This repo uses the Context Engineering PRP workflow (`/generate-prp`, `/execute-prp`); project rules
+are in `CLAUDE.md` and task tracking in `.claude/context/TASK.md`.
+
+## Folder layout
+
+```text
+CertPath/
+├── frontend/            React + Vite app (src/, tests/); its own package.json
+├── backend/             FastAPI app (app/, tests/, requirements.txt)
+│   ├── data/            Scraped SEMO schedule JSON (input for the importer)
+│   ├── scraper/         Node + Playwright scraper for SEMO's public schedule; its own package.json
+│   └── scripts/         import_semo_courses.py (loads backend/data/ into Supabase)
+├── supabase/            config.toml, migrations/, tests/database/ (pgTAP)
+├── docs/                project-structure.md
+├── .claude/             Claude Code context, PRPs, commands
+└── package.json         Project-root tools only: the Supabase CLI (npx supabase ...)
+```
+
+The root `.env` (git-ignored, see `.env.example`) holds the importer's settings; `backend/.env` and
+`frontend/.env.local` hold the backend's and frontend's.
