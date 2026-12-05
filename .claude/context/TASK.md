@@ -361,6 +361,16 @@ five steps, one at a time:
 
 ## Discovered During Work
 
+- [x] GitHub issues check (2026-12-05, user request): issues #1-#8 (user stories, titles only) all map to built
+  features. #2 "remove courses" had no test for removing your own class: added AC-3.11 with
+  `CourseDetails.test.jsx` (confirm first, Cancel removes nothing) and `hooks/usePlannedCourses.test.jsx` (a removed
+  class leaves the list; a failed delete keeps it). Each issue gets a comment linking its ACs and is closed.
+  Jest 521 passed / 5 skipped, lint 0. `.vscode/settings.json` (personal editor setting, committed by mistake on
+  2026-12-04) is no longer tracked; `.vscode/` is git-ignored and the local file is kept.
+- [x] First-semester card (2026-12-05, user request): the Schedule page's "Set up your first semester" card stretched
+  across the page and sat at the top. It now matches the Certifications "add a key" card (KeyRequired: max-w-xl,
+  same padding, icon and full-width button) and is centered under the greeting (my-auto, so short screens scroll
+  instead of clipping). Browser check at 1916x991, 390x700 and 1280x520: centered, page never taller than the window.
 - [x] Test fixes after the full-term scrape (2026-12-05). `test_import_semo_courses.py` imported
   `backend.scripts...`, which only resolves from the repo root; it now imports `scripts...` (conftest puts `backend/`
   on the path). The scraper test read the deleted `semo_schedule_202720_CY.json`; it now reads
@@ -401,9 +411,9 @@ five steps, one at a time:
   503 without the key, 502 on failure, 3/min). Avatar menu: Profile -> /settings#profile, Settings enabled.
   Device preferences in localStorage (user choice). Jest 493 passed / 5 skipped, pytest 213 passed / 1 skipped, lint 0,
   build ok. AI browser check (mocked services) 18/18, light/dark/phone, no console errors. Not committed.
-- [ ] Discovered (2026-12-04): Supabase's docs don't confirm that the Auth admin "delete user" endpoint accepts the new
+- [x] Discovered (2026-12-04): Supabase's docs don't confirm that the Auth admin "delete user" endpoint accepts the new
   `sb_secret_` keys (they say "requires a service_role key"). Implemented per the documented header rule and tested with
-  mocked HTTP only. Next action: delete one throwaway account on the local stack or cloud and confirm. Priority: Medium.
+  mocked HTTP. Resolved 2026-12-05: the user deleted a throwaway account end to end and it was removed from the database.
 
 - [x] Changed (2026-12-04, user request): Settings page no longer scrolls as a whole: the title and section list stay
   put and only the cards scroll; the section list highlights (bold + soft background, aria-current) the section being

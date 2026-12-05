@@ -156,6 +156,12 @@ Run: `cd frontend && npm test` · `cd backend && .venv/Scripts/python.exe -m pyt
 - Then no rows change
 - Test (pgTAP): `student_plans_rls.test.sql`, assertion "B cannot edit A's courses"
 
+**AC-3.11 Removing a class asks first, then takes it off my schedule**
+- Given CS 101 is in Spring 2027 and I open its details
+- When I press Remove class, then Remove on "Remove CS 101?"
+- Then CS 101 is deleted and leaves my list; Cancel removes nothing, and if the delete fails the class stays and the error is returned so the page can say "Couldn't remove CS 101"
+- Tests: `components/courses/CourseDetails.test.jsx`, `hooks/usePlannedCourses.test.jsx`; pgTAP `student_plans_rls.test.sql` ("B cannot delete A's courses")
+
 ---
 
 ## F4 Weekly calendar

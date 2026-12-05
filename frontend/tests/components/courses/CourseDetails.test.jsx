@@ -1,5 +1,6 @@
 import { describe, expect, it, jest } from '@jest/globals'
 import { render, screen } from '@testing-library/react'
+import userEvent from '@testing-library/user-event'
 import CourseDetails from '../../../src/components/courses/CourseDetails'
 
 const meeting = {
@@ -63,5 +64,46 @@ describe('CourseDetails meeting rows', () => {
     expect(screen.getByText('Online / no set time')).toBeInTheDocument()
     expect(screen.queryByText('Dates')).not.toBeInTheDocument()
     expect(screen.queryByText('Location')).not.toBeInTheDocument()
+  })
+})
+
+describe('Removing a class (issue #2)', () => {
+  function renderRemovable() {
+    const onDelete = jest.fn()
+    const user = userEvent.setup()
+    render(
+      <CourseDetails
+        course={{ id: 'course-1', courseCode: 'CS 101', title: 'Intro to Computing', credits: 3, meetings: [meeting] }}
+        semesterName="Spring 2027"
+        isOpen
+        onClose={jest.fn()}
+        onDelete={onDelete}
+      />
+    )
+    return { user, onDelete }
+  }
+
+  it('AC-3.11 Remove class asks first, then removes that class', async () => {
+    const { user, onDelete } = renderRemovable()
+    await user.click(screen.getByRole('button', { name: 'Remove class' }))
+    expect(screen.getByRole('heading', { name: 'Remove CS 101?' })).toBeInTheDocument()
+    expect(screen.getByText(/Intro to Computing will be taken out of Spring 2027/)).toBeInTheDocument()
+    expect(onDelete).not.toHaveBeenCalled()
+
+    await user.click(screen.getByRole('button', { name: 'Remove' }))
+    expect(onDelete).toHaveBeenCalledTimes(1)
+    expect(onDelete).toHaveBeenCalledWith('course-1')
+  })
+
+  it('edge case: Cancel keeps the class', async () => {
+    const { user, onDelete } = renderRemovable()
+    await user.click(screen.getByRole('button', { name: 'Remove class' }))
+    await user.click(screen.getByRole('button', { name: 'Cancel' }))
+    expect(onDelete).not.toHaveBeenCalled()
+    // The confirm sheet stays mounted until its exit animation ends (jsdom never plays it), so check behaviour:
+    // asking again works, and only that second confirmation removes the class.
+    await user.click(screen.getByRole('button', { name: 'Remove class' }))
+    await user.click(screen.getByRole('button', { name: 'Remove' }))
+    expect(onDelete).toHaveBeenCalledTimes(1)
   })
 })
