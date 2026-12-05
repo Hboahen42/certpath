@@ -37,6 +37,6 @@ export function confirmationText(codesCount, providerName, sharing = false) {
   const base = `Looking up ${courses} takes about ${requests} AI requests on your ${providerName} key, plus a few web `
     + 'searches each. Each course is only looked up once.'
   return sharing === true
-    ? `${base} Courses other students already looked up were filled in for free.`
-    : `${base} Turn on shared course results in AI settings to reuse lookups other students already did.`
+    ? `${base} Recent shared research was reused for matching SEMO courses, avoiding repeat AI searches.`
+    : `${base} Turn on shared course research in AI settings so CertPath can reuse recent results for the same SEMO course.`
 }

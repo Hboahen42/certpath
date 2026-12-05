@@ -28,7 +28,7 @@ export default function SharingChoiceCard({ onChoose }) {
       <div className="flex items-start gap-3">
         <Users size={20} aria-hidden="true" className="mt-0.5 shrink-0 text-accent" />
         <div className="min-w-0 flex-1 space-y-2">
-          <h2 id="sharing-choice-title" className="text-headline text-ink">Save AI requests with shared course results?</h2>
+          <h2 id="sharing-choice-title" className="text-headline text-ink">Share course research to help avoid repeat AI searches?</h2>
           <ul className="list-disc space-y-1 pl-5 text-footnote text-ink-soft">
             {SHARING_ON_POINTS.map(point => <li key={point}>{point}</li>)}
           </ul>
@@ -45,11 +45,11 @@ export default function SharingChoiceCard({ onChoose }) {
           <div className="flex flex-wrap gap-2 pt-1">
             <button type="button" onClick={() => choose(true)} disabled={saving !== null} className="app-button-primary disabled:opacity-60">
               {saving === true && <Loader2 size={15} className="animate-spin" aria-hidden="true" />}
-              Turn on shared results
+              Share my course research
             </button>
             <button type="button" onClick={() => choose(false)} disabled={saving !== null} className="app-button-secondary disabled:opacity-60">
               {saving === false && <Loader2 size={15} className="animate-spin" aria-hidden="true" />}
-              Keep my lookups private
+              Keep my research private
             </button>
           </div>
           {error && <p role="alert" className="text-footnote text-danger">{error}</p>}

@@ -13,7 +13,7 @@ describe('aiErrorMessage', () => {
     expect(aiErrorMessage({ kind: 'invalid_key', status: 400 })).toMatch(/didn't work/)
     expect(aiErrorMessage({ kind: 'billing' })).toMatch(/billing or credit/)
     expect(aiErrorMessage({ kind: 'no_access' })).toMatch(/can't use the AI model/)
-    expect(aiErrorMessage({ kind: 'network' })).toMatch(/backend is running/)
+    expect(aiErrorMessage({ kind: 'network' })).toMatch(/We can't reach CertPath right now/)
     expect(aiErrorMessage({ kind: 'too_many_requests' })).toMatch(/Wait a minute/)
   })
 

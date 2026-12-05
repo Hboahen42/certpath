@@ -9,7 +9,7 @@ const MESSAGES = {
   rate_limited: 'Your provider is limiting requests right now. Try again in a minute.',
   too_many_requests: 'Too many tries in a short time. Wait a minute and try again.',
   unavailable: "The AI provider couldn't be reached. Try again in a moment.",
-  network: "Can't reach CertPath's server. Check your connection, and that the backend is running.",
+  network: "We can't reach CertPath right now. Check your connection and try again.",
   storage_unavailable: "Your key couldn't be saved or loaded right now. Try again.",
   auth_unavailable: "Couldn't confirm your sign-in right now. Try again.",
   unauthorized: 'Your session ended. Sign in again to continue.',

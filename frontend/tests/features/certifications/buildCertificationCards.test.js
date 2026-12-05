@@ -18,7 +18,7 @@ const match = (slug, overrides = {}) => ({
 const row = (courseCode, results, status = 'done') => ({ courseCode, courseTitle: courseCode, status, results })
 
 describe('buildCertificationCards', () => {
-  it('builds one card per certification with planned, taken and not-yet courses and progress', () => {
+  it('AC-7.6 builds one card per certification with planned, taken and not-yet courses and progress', () => {
     const rows = [row('CY201', [match('comptia-security-plus', {
       strength: 'core',
       relatedCourses: [{ code: 'CY410', title: 'Web Application Security' }, { code: 'CS155', title: 'Computer Science I' }],
@@ -48,7 +48,7 @@ describe('buildCertificationCards', () => {
     expect(network.reasons.map(reason => reason.text)).toEqual(['comptia-network-plus reason', 'networking reason'])
   })
 
-  it('edge case: a course both planned and taken shows as taken, and only once', () => {
+  it('AC-7.7 edge case: a course both planned and taken shows as taken, and only once', () => {
     const rows = [row('CY201', [match('isc2-cc')])]
     const [card] = buildCertificationCards(rows, planned, semesters, [{ courseCode: 'cy 201', title: 'Intro' }])
     expect(card.courses).toEqual([{ code: 'CY201', title: 'Intro to Cybersecurity & AI', status: 'taken', semesterName: null }])
@@ -71,7 +71,7 @@ describe('buildCertificationCards', () => {
 })
 
 describe('rowsForStudentCourses', () => {
-  it('keeps research rows only for courses the student still has', () => {
+  it('AC-7.8 keeps research rows only for courses the student still has', () => {
     const rows = [row('CY201', [], 'pending'), row('CY410', [], 'pending'), row('CS155', [], 'failed'), null]
     const kept = rowsForStudentCourses(rows, planned, semesters, [{ courseCode: 'CS155', title: 'CS I' }])
     expect(kept.map(item => item.courseCode)).toEqual(['CY201', 'CS155'])

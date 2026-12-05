@@ -3,32 +3,32 @@
  * Kept here so both places say exactly the same thing.
  */
 
-export const SHARING_TITLE = 'Shared course results'
+export const SHARING_TITLE = 'Shared course research'
 
 /** What turning it on does. */
 export const SHARING_ON_POINTS = [
-  'Courses another student already looked up show up right away and cost you nothing.',
-  'Your lookups are added to the pool to save other students money too.',
+  'With sharing on, CertPath checks for recent recommendations for the same SEMO catalog course before running a new AI search.',
+  'It can reuse another student’s results instead of repeating the search. Your opt-in also lets your research help others and reduce duplicate API costs.',
 ]
 
 /** What is and isn't shared. */
 export const SHARING_PRIVACY_POINTS = [
-  "Only courses from SEMO's catalog are shared: the course code, its official title, and the certifications the AI matched (with the reasons and sources).",
-  "Never shared: your name, email, schedule, courses you typed in yourself, your API key, your chat, or who looked a course up.",
-  'Shared results are AI-generated, like your own, and are checked again after 180 days. "Look up again" always uses your own key.',
+  "Only research for SEMO catalog courses goes into the pool: course code and title, certification matches, explanations, and sources. Other students can reuse those results for the same course.",
+  "We never share your name, email, personal schedule, manually added courses, API key, chat messages, or who requested the research.",
+  'Recommendations are AI-generated, not official. Results are rechecked every 180 days. Choosing "Look up again" uses your API key for a fresh search.',
 ]
 
 /** What turning it off (or never turning it on) means. */
-export const SHARING_OFF_TEXT = "Your lookups won't be added to the shared pool, and you won't get results from it. "
-  + 'Every course is looked up new with your own key, and the results are shown only to you.'
+export const SHARING_OFF_TEXT = "With sharing off, CertPath won't check or add to the shared pool. "
+  + 'It will research your courses with your API key, and those results stay private to you.'
 
 /** Note for someone switching off after using the pool. */
-export const SHARING_OFF_EXISTING_TEXT = 'Results you already got from the pool stay on your cards until you press '
-  + '"Look up again", which researches every course with your key.'
+export const SHARING_OFF_EXISTING_TEXT = 'Results already reused from the shared pool stay in your recommendations until '
+  + 'you choose "Look up again"; that runs a fresh search with your API key.'
 
 /** One line describing the current choice. */
 export function sharingSummary(value) {
-  if (value === true) return 'On: using and adding to shared results for catalog courses.'
-  if (value === false) return 'Off: every course is looked up with your own key, just for you.'
-  return "Off until you choose: every course is looked up with your own key, just for you."
+  if (value === true) return 'On: CertPath can reuse shared research and add your SEMO course results to the pool.'
+  if (value === false) return "Off: CertPath won't use or add to shared research; searches use your API key."
+  return "Not shared yet: CertPath won't use or add to the pool until you opt in."
 }

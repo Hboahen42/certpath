@@ -65,9 +65,9 @@ describe('confirmationText', () => {
     expect(REQUESTS_PER_COURSE).toBe(2)
   })
 
-  it('mentions free shared results only when sharing is on', () => {
-    expect(confirmationText(4, 'Claude', true)).toMatch(/filled in for free/)
-    expect(confirmationText(4, 'Claude', false)).toMatch(/Turn on shared course results in AI settings/)
+  it('mentions reused shared research only when sharing is on', () => {
+    expect(confirmationText(4, 'Claude', true)).toMatch(/Recent shared research was reused/)
+    expect(confirmationText(4, 'Claude', false)).toMatch(/Turn on shared course research in AI settings/)
     expect(confirmationText(4, 'Claude', null)).not.toMatch(/for free/)
   })
 
