@@ -1,0 +1,7619 @@
+[
+  {
+    "title": "Principles of Accounting I",
+    "crn": "30032",
+    "courseCode": "AC 221",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Leisa Lynn Marshall (P)"
+      }
+    ]
+  },
+  {
+    "title": "Principles of Accounting II",
+    "crn": "30005",
+    "courseCode": "AC 222",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Zhonghua Cao (P)"
+      }
+    ]
+  },
+  {
+    "title": "Accounting Internship",
+    "crn": "30164",
+    "courseCode": "AC 473",
+    "section": "01",
+    "creditHours": 3,
+    "schedule": []
+  },
+  {
+    "title": "Internatl Persp Acc",
+    "crn": "30468",
+    "courseCode": "AC 540",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Rebecca J Lohmann (P)"
+      }
+    ]
+  },
+  {
+    "title": "Fraud Exam & Forensic Acct",
+    "crn": "30672",
+    "courseCode": "AC 550",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Leisa Lynn Marshall (P)"
+      }
+    ]
+  },
+  {
+    "title": "World Food & Society",
+    "crn": "30603",
+    "courseCode": "AG 201",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Arusha Ijaz (P)"
+      }
+    ]
+  },
+  {
+    "title": "Agriculture Internship",
+    "crn": "30602",
+    "courseCode": "AG 465",
+    "section": "01",
+    "creditHours": 6,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Experiential - Internship",
+        "instructor": "Marissa J Franke (P)"
+      }
+    ]
+  },
+  {
+    "title": "Agriculture Internship",
+    "crn": "30604",
+    "courseCode": "AG 465",
+    "section": "02",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Experiential - Internship",
+        "instructor": "Samantha Lee Siemers (P)"
+      }
+    ]
+  },
+  {
+    "title": "Art History Survey II",
+    "crn": "30311",
+    "courseCode": "AH 210",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Joni M Hand (P)"
+      }
+    ]
+  },
+  {
+    "title": "Found Of Human Behav",
+    "crn": "30461",
+    "courseCode": "AN 100",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Jennifer A Rickard (P)"
+      }
+    ]
+  },
+  {
+    "title": "Cold Case Anthropology",
+    "crn": "30635",
+    "courseCode": "AN 339",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Jennifer Bengtson (P)"
+      }
+    ]
+  },
+  {
+    "title": "Perspectives In Art",
+    "crn": "30178",
+    "courseCode": "AR 112",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Nancy Maria Palmeri (P)"
+      }
+    ]
+  },
+  {
+    "title": "Perspectives In Art",
+    "crn": "30712",
+    "courseCode": "AR 112",
+    "section": "741",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jul 12, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Delana S Gabbard (P)"
+      }
+    ]
+  },
+  {
+    "title": "Digital Lit for Art + Design",
+    "crn": "30407",
+    "courseCode": "AR 180",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lab/Clinical/Studio Course",
+        "instructor": "Jeremy Lee Griffin (P)"
+      }
+    ]
+  },
+  {
+    "title": "Photography Fundamentals",
+    "crn": "30391",
+    "courseCode": "AR 284",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lab/Clinical/Studio Course",
+        "instructor": "Emily J Denlinger (P)"
+      }
+    ]
+  },
+  {
+    "title": "Flight Lab Scheduling",
+    "crn": "30426",
+    "courseCode": "AV 001",
+    "section": "01",
+    "creditHours": 0,
+    "schedule": [
+      {
+        "timeRange": "8:30 am - 11:00 am",
+        "days": "MWF",
+        "location": "Off-Campus Site",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Ind Study/Dir Reading/Thesis",
+        "instructor": "Darika Chappell (P), Miranda Sullivan"
+      }
+    ]
+  },
+  {
+    "title": "Flight Lab Scheduling",
+    "crn": "30427",
+    "courseCode": "AV 001",
+    "section": "02",
+    "creditHours": 0,
+    "schedule": [
+      {
+        "timeRange": "11:30 am - 2:00 pm",
+        "days": "MWF",
+        "location": "Off-Campus Site",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Ind Study/Dir Reading/Thesis",
+        "instructor": "Darika Chappell (P), Miranda Sullivan"
+      }
+    ]
+  },
+  {
+    "title": "Flight Lab Scheduling",
+    "crn": "30428",
+    "courseCode": "AV 001",
+    "section": "03",
+    "creditHours": 0,
+    "schedule": [
+      {
+        "timeRange": "2:00 pm - 4:30 pm",
+        "days": "MWF",
+        "location": "Off-Campus Site",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Ind Study/Dir Reading/Thesis",
+        "instructor": "Darika Chappell (P), Miranda Sullivan"
+      }
+    ]
+  },
+  {
+    "title": "Flight Lab Scheduling",
+    "crn": "30429",
+    "courseCode": "AV 001",
+    "section": "04",
+    "creditHours": 0,
+    "schedule": [
+      {
+        "timeRange": "4:30 pm - 7:00 pm",
+        "days": "MWF",
+        "location": "Off-Campus Site",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Ind Study/Dir Reading/Thesis",
+        "instructor": "Darika Chappell (P), Miranda Sullivan"
+      }
+    ]
+  },
+  {
+    "title": "Flight Lab Scheduling",
+    "crn": "30430",
+    "courseCode": "AV 001",
+    "section": "05",
+    "creditHours": 0,
+    "schedule": [
+      {
+        "timeRange": "8:30 am - 11:00 am",
+        "days": "TRS",
+        "location": "Off-Campus Site",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Ind Study/Dir Reading/Thesis",
+        "instructor": "Darika Chappell (P), Miranda Sullivan"
+      }
+    ]
+  },
+  {
+    "title": "Flight Lab Scheduling",
+    "crn": "30431",
+    "courseCode": "AV 001",
+    "section": "06",
+    "creditHours": 0,
+    "schedule": [
+      {
+        "timeRange": "11:30 am - 2:00 pm",
+        "days": "TRS",
+        "location": "Off-Campus Site",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Ind Study/Dir Reading/Thesis",
+        "instructor": "Darika Chappell (P), Miranda Sullivan"
+      }
+    ]
+  },
+  {
+    "title": "Flight Lab Scheduling",
+    "crn": "30432",
+    "courseCode": "AV 001",
+    "section": "07",
+    "creditHours": 0,
+    "schedule": [
+      {
+        "timeRange": "2:00 pm - 4:30 pm",
+        "days": "TRS",
+        "location": "Off-Campus Site",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Ind Study/Dir Reading/Thesis",
+        "instructor": "Darika Chappell (P), Miranda Sullivan"
+      }
+    ]
+  },
+  {
+    "title": "Flight Lab Scheduling",
+    "crn": "30433",
+    "courseCode": "AV 001",
+    "section": "08",
+    "creditHours": 0,
+    "schedule": [
+      {
+        "timeRange": "4:30 pm - 7:00 pm",
+        "days": "TRS",
+        "location": "Off-Campus Site",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Ind Study/Dir Reading/Thesis",
+        "instructor": "Darika Chappell (P), Miranda Sullivan"
+      }
+    ]
+  },
+  {
+    "title": "Aviation Instrumentation Lab I",
+    "crn": "30320",
+    "courseCode": "AV 211",
+    "section": "01",
+    "creditHours": 2,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "Off-Campus Site",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Internship/Practicum",
+        "instructor": "Darika Chappell (P), Miranda Sullivan"
+      }
+    ]
+  },
+  {
+    "title": "Aviation Instrumentation Lab I",
+    "crn": "30376",
+    "courseCode": "AV 211",
+    "section": "02",
+    "creditHours": 2,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Internship/Practicum",
+        "instructor": "Darika Chappell (P), Miranda Sullivan"
+      }
+    ]
+  },
+  {
+    "title": "Commercial Pilot Lab I",
+    "crn": "30362",
+    "courseCode": "AV 311",
+    "section": "01",
+    "creditHours": 1,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "Off-Campus Site",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Internship/Practicum",
+        "instructor": "Darika Chappell (P), Miranda Sullivan"
+      }
+    ]
+  },
+  {
+    "title": "Commercial Pilot Lab I",
+    "crn": "30377",
+    "courseCode": "AV 311",
+    "section": "02",
+    "creditHours": 1,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Internship/Practicum",
+        "instructor": "Darika Chappell (P), Miranda Sullivan"
+      }
+    ]
+  },
+  {
+    "title": "Commercial Pilot Lab II",
+    "crn": "30363",
+    "courseCode": "AV 312",
+    "section": "01",
+    "creditHours": 2,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "Off-Campus Site",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Internship/Practicum",
+        "instructor": "Darika Chappell (P), Miranda Sullivan"
+      }
+    ]
+  },
+  {
+    "title": "Commercial Pilot Lab II",
+    "crn": "30375",
+    "courseCode": "AV 312",
+    "section": "02",
+    "creditHours": 2,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Internship/Practicum",
+        "instructor": "Darika Chappell (P), Miranda Sullivan"
+      }
+    ]
+  },
+  {
+    "title": "Commercial Pilot Lab 3",
+    "crn": "30364",
+    "courseCode": "AV 313",
+    "section": "01",
+    "creditHours": 1,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "Off-Campus Site",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Internship/Practicum",
+        "instructor": "Darika Chappell (P), Miranda Sullivan"
+      }
+    ]
+  },
+  {
+    "title": "Commercial Pilot Lab 3",
+    "crn": "30390",
+    "courseCode": "AV 313",
+    "section": "02",
+    "creditHours": 1,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Internship/Practicum",
+        "instructor": "Darika Chappell (P), Miranda Sullivan"
+      }
+    ]
+  },
+  {
+    "title": "Flight Instructor Lab I",
+    "crn": "30282",
+    "courseCode": "AV 411",
+    "section": "01",
+    "creditHours": 2,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "Off-Campus Site",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Internship/Practicum",
+        "instructor": "Darika Chappell (P), Miranda Sullivan"
+      }
+    ]
+  },
+  {
+    "title": "Flight Instructor Lab I",
+    "crn": "30330",
+    "courseCode": "AV 411",
+    "section": "02",
+    "creditHours": 2,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Internship/Practicum",
+        "instructor": "Darika Chappell (P), Miranda Sullivan"
+      }
+    ]
+  },
+  {
+    "title": "Flight Instructor Lab II",
+    "crn": "30287",
+    "courseCode": "AV 412",
+    "section": "01",
+    "creditHours": 1,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "Off-Campus Site",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Internship/Practicum",
+        "instructor": "Darika Chappell (P), Miranda Sullivan"
+      }
+    ]
+  },
+  {
+    "title": "Flight Instructor Lab II",
+    "crn": "30384",
+    "courseCode": "AV 412",
+    "section": "02",
+    "creditHours": 1,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Internship/Practicum",
+        "instructor": "Darika Chappell (P), Miranda Sullivan"
+      }
+    ]
+  },
+  {
+    "title": "Multi-Engine Instructor Lab",
+    "crn": "30439",
+    "courseCode": "AV 441",
+    "section": "01",
+    "creditHours": 1,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "Off-Campus Site",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Internship/Practicum",
+        "instructor": "Darika Chappell (P), Miranda Sullivan"
+      }
+    ]
+  },
+  {
+    "title": "Multi-Engine Instructor Lab",
+    "crn": "30440",
+    "courseCode": "AV 441",
+    "section": "02",
+    "creditHours": 1,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Internship/Practicum",
+        "instructor": "Darika Chappell (P), Miranda Sullivan"
+      }
+    ]
+  },
+  {
+    "title": "The Business Universe",
+    "crn": "30408",
+    "courseCode": "BA 101",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Erin Rae Fluegge (P)"
+      }
+    ]
+  },
+  {
+    "title": "Business Communication",
+    "crn": "30335",
+    "courseCode": "BA 252",
+    "section": "740",
+    "creditHours": 2,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Scott Thorne (P)"
+      }
+    ]
+  },
+  {
+    "title": "Business Communication",
+    "crn": "30511",
+    "courseCode": "BA 252",
+    "section": "741",
+    "creditHours": 2,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Hasan Birinci (P)"
+      }
+    ]
+  },
+  {
+    "title": "Applied Ethical Leadership",
+    "crn": "30157",
+    "courseCode": "BA 400",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Christine A Cunningham Ladwig (P)"
+      }
+    ]
+  },
+  {
+    "title": "Professionalism",
+    "crn": "30055",
+    "courseCode": "BA 452",
+    "section": "740",
+    "creditHours": 1,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Scott Thorne (P)"
+      }
+    ]
+  },
+  {
+    "title": "Professionalism",
+    "crn": "30512",
+    "courseCode": "BA 452",
+    "section": "741",
+    "creditHours": 1,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Hasan Birinci (P)"
+      }
+    ]
+  },
+  {
+    "title": "Business Internship",
+    "crn": "30497",
+    "courseCode": "BA 473",
+    "section": "01",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Internship/Practicum",
+        "instructor": "Moutusi Maity (P)"
+      }
+    ]
+  },
+  {
+    "title": "Business Internship",
+    "crn": "30498",
+    "courseCode": "BA 473",
+    "section": "02",
+    "creditHours": 6,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Internship/Practicum",
+        "instructor": "Moutusi Maity (P)"
+      }
+    ]
+  },
+  {
+    "title": "Business Internship",
+    "crn": "30538",
+    "courseCode": "BA 473",
+    "section": "03",
+    "creditHours": 2,
+    "schedule": []
+  },
+  {
+    "title": "Business Internship",
+    "crn": "30700",
+    "courseCode": "BA 473",
+    "section": "04",
+    "creditHours": 9,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Internship/Practicum",
+        "instructor": "Moutusi Maity (P)"
+      }
+    ]
+  },
+  {
+    "title": "Business Internship",
+    "crn": "30583",
+    "courseCode": "BA 473",
+    "section": "42",
+    "creditHours": 2,
+    "schedule": []
+  },
+  {
+    "title": "Business Policy & Strategy",
+    "crn": "30322",
+    "courseCode": "BA 490",
+    "section": "23",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "TBA"
+      }
+    ]
+  },
+  {
+    "title": "Business Policy & Strategy",
+    "crn": "30134",
+    "courseCode": "BA 490",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Ismatillo T Mardanov (P)"
+      }
+    ]
+  },
+  {
+    "title": "Business Policy & Strategy",
+    "crn": "30273",
+    "courseCode": "BA 490",
+    "section": "741",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "James L Caldwell (P)"
+      }
+    ]
+  },
+  {
+    "title": "Topics in Int'l Business",
+    "crn": "30323",
+    "courseCode": "BA 560",
+    "section": "22",
+    "creditHours": 3,
+    "schedule": []
+  },
+  {
+    "title": "Topics in Int'l Business",
+    "crn": "30285",
+    "courseCode": "BA 560",
+    "section": "23",
+    "creditHours": 3,
+    "schedule": []
+  },
+  {
+    "title": "Org Behavior in Practice",
+    "crn": "30038",
+    "courseCode": "BA 600",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "James L Caldwell (P)"
+      }
+    ]
+  },
+  {
+    "title": "Business Statistics Essentials",
+    "crn": "30235",
+    "courseCode": "BA 601",
+    "section": "740",
+    "creditHours": 1,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Ind Study/Dir Reading/Thesis",
+        "instructor": "Gillian M Nicholls (P)"
+      }
+    ]
+  },
+  {
+    "title": "Business Accounting Essentials",
+    "crn": "30236",
+    "courseCode": "BA 602",
+    "section": "740",
+    "creditHours": 1,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Ind Study/Dir Reading/Thesis",
+        "instructor": "Gillian M Nicholls (P)"
+      }
+    ]
+  },
+  {
+    "title": "Business Microecon Essentials",
+    "crn": "30233",
+    "courseCode": "BA 603",
+    "section": "740",
+    "creditHours": 1,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Ind Study/Dir Reading/Thesis",
+        "instructor": "Gillian M Nicholls (P)"
+      }
+    ]
+  },
+  {
+    "title": "Business Finance Essentials",
+    "crn": "30234",
+    "courseCode": "BA 604",
+    "section": "740",
+    "creditHours": 1,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Ind Study/Dir Reading/Thesis",
+        "instructor": "Gillian M Nicholls (P)"
+      }
+    ]
+  },
+  {
+    "title": "Bus Info Systems Essentials",
+    "crn": "30237",
+    "courseCode": "BA 605",
+    "section": "740",
+    "creditHours": 1,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Ind Study/Dir Reading/Thesis",
+        "instructor": "Gillian M Nicholls (P)"
+      }
+    ]
+  },
+  {
+    "title": "Grad Business Mgmt Essentials",
+    "crn": "30502",
+    "courseCode": "BA 607",
+    "section": "740",
+    "creditHours": 1,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Ind Study/Dir Reading/Thesis",
+        "instructor": "Gillian M Nicholls (P)"
+      }
+    ]
+  },
+  {
+    "title": "Business Research Methods",
+    "crn": "30215",
+    "courseCode": "BA 620",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Gillian M Nicholls (P)"
+      }
+    ]
+  },
+  {
+    "title": "Int Dec Info System",
+    "crn": "30014",
+    "courseCode": "BA 630",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Dana Schwieger (P)"
+      }
+    ]
+  },
+  {
+    "title": "Strategic Dec Making",
+    "crn": "30496",
+    "courseCode": "BA 650",
+    "section": "741",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Moutusi Maity (P)"
+      }
+    ]
+  },
+  {
+    "title": "Strategic Marketing",
+    "crn": "30495",
+    "courseCode": "BA 651",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Siddhartha Kushwaha (P)"
+      }
+    ]
+  },
+  {
+    "title": "Business Internship",
+    "crn": "30499",
+    "courseCode": "BA 658",
+    "section": "01",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Internship/Practicum",
+        "instructor": "Moutusi Maity (P)"
+      }
+    ]
+  },
+  {
+    "title": "Accounting for Managers",
+    "crn": "30503",
+    "courseCode": "BA 660",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Christine A Cunningham Ladwig (P)"
+      }
+    ]
+  },
+  {
+    "title": "Managerial Finance",
+    "crn": "30404",
+    "courseCode": "BA 668",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Frederick A Adjei (P)"
+      }
+    ]
+  },
+  {
+    "title": "Business Law",
+    "crn": "30184",
+    "courseCode": "BL 255",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Pamela Gershuny (P)"
+      }
+    ]
+  },
+  {
+    "title": "International Business Law",
+    "crn": "30500",
+    "courseCode": "BL 560",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Christine A Cunningham Ladwig (P)"
+      }
+    ]
+  },
+  {
+    "title": "Intern In Bus Law",
+    "crn": "30187",
+    "courseCode": "BL 573",
+    "section": "01",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Internship/Practicum",
+        "instructor": "Moutusi Maity (P)"
+      }
+    ]
+  },
+  {
+    "title": "Anat & Phys I Lab",
+    "crn": "30149",
+    "courseCode": "BS 013",
+    "section": "01",
+    "creditHours": 0,
+    "schedule": [
+      {
+        "timeRange": "11:00 am - 12:50 pm",
+        "days": "MTWR",
+        "location": "Magill Hall Of Science 129",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lab/Clinical/Studio Course",
+        "instructor": "Dustin Siegel (P)"
+      },
+      {
+        "timeRange": "11:00 am - 12:50 pm",
+        "days": "MTWR",
+        "location": "Magill Hall Of Science 127",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lab/Clinical/Studio Course",
+        "instructor": "Dustin Siegel (P)"
+      }
+    ]
+  },
+  {
+    "title": "A & P II Lab",
+    "crn": "30151",
+    "courseCode": "BS 014",
+    "section": "01",
+    "creditHours": 0,
+    "schedule": [
+      {
+        "timeRange": "9:30 am - 11:20 am",
+        "days": "TR",
+        "location": "Magill Hall Of Science 129",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lab/Clinical/Studio Course",
+        "instructor": "Mary Shannon McNew (P)"
+      },
+      {
+        "timeRange": "9:30 am - 11:20 am",
+        "days": "TR",
+        "location": "Magill Hall Of Science 127",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lab/Clinical/Studio Course",
+        "instructor": "Mary Shannon McNew (P)"
+      }
+    ]
+  },
+  {
+    "title": "Micro & Human Hosts Lab",
+    "crn": "30643",
+    "courseCode": "BS 040",
+    "section": "01",
+    "creditHours": 0,
+    "schedule": [
+      {
+        "timeRange": "11:00 am - 12:50 pm",
+        "days": "MTWR",
+        "location": "Rhodes Hall Of Science 315",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lab/Clinical/Studio Course",
+        "instructor": "Mary Shannon McNew (P)"
+      }
+    ]
+  },
+  {
+    "title": "Human Biology",
+    "crn": "30214",
+    "courseCode": "BS 103",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Dawn E Roberts (P)"
+      }
+    ]
+  },
+  {
+    "title": "Biology For Living",
+    "crn": "30245",
+    "courseCode": "BS 108",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Jamila Baig (P)"
+      }
+    ]
+  },
+  {
+    "title": "Anatomy & Phys I",
+    "crn": "30022",
+    "courseCode": "BS 113",
+    "section": "01",
+    "creditHours": 4,
+    "schedule": [
+      {
+        "timeRange": "8:00 am - 10:50 am",
+        "days": "MTWR",
+        "location": "Rhodes Hall Of Science 121",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Dustin Siegel (P)"
+      }
+    ]
+  },
+  {
+    "title": "Anatomy & Phys II",
+    "crn": "30150",
+    "courseCode": "BS 114",
+    "section": "01",
+    "creditHours": 4,
+    "schedule": [
+      {
+        "timeRange": "8:00 am - 9:15 am",
+        "days": "MTWR",
+        "location": "Rhodes Hall Of Science 121",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Mary Shannon McNew (P)"
+      }
+    ]
+  },
+  {
+    "title": "Micro & Human Hosts",
+    "crn": "30644",
+    "courseCode": "BS 340",
+    "section": "01",
+    "creditHours": 4,
+    "schedule": [
+      {
+        "timeRange": "8:00 am - 10:50 am",
+        "days": "MTWR",
+        "location": "Rhodes Hall Of Science 223",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Mary Shannon McNew (P)"
+      }
+    ]
+  },
+  {
+    "title": "General Microbiology Lab",
+    "crn": "30530",
+    "courseCode": "BY 010",
+    "section": "01",
+    "creditHours": 0,
+    "schedule": [
+      {
+        "timeRange": "10:00 am - 11:50 am",
+        "days": "TR",
+        "location": "Rhodes Hall Of Science 315",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lab/Clinical/Studio Course",
+        "instructor": "Shariful Islam (P)"
+      }
+    ]
+  },
+  {
+    "title": "Evolution & Ecology Lab",
+    "crn": "30477",
+    "courseCode": "BY 063",
+    "section": "740",
+    "creditHours": 0,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lab/Clinical/Studio Course",
+        "instructor": "Jason S Henry (P)"
+      }
+    ]
+  },
+  {
+    "title": "Cell & Organismal Biology Lab",
+    "crn": "30479",
+    "courseCode": "BY 073",
+    "section": "01",
+    "creditHours": 0,
+    "schedule": [
+      {
+        "timeRange": "10:00 am - 1:50 pm",
+        "days": "TR",
+        "location": "Magill Hall Of Science 101",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lab/Clinical/Studio Course",
+        "instructor": "Lucas James Kirschman (P)"
+      }
+    ]
+  },
+  {
+    "title": "Genetics Lab",
+    "crn": "30481",
+    "courseCode": "BY 083",
+    "section": "01",
+    "creditHours": 0,
+    "schedule": [
+      {
+        "timeRange": "8:00 am - 9:50 am",
+        "days": "MW",
+        "location": "Magill Hall Of Science 101",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lab/Clinical/Studio Course",
+        "instructor": "Robert Paulson Ruggiero (P)"
+      },
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lab/Clinical/Studio Course",
+        "instructor": "Robert Paulson Ruggiero (P)"
+      }
+    ]
+  },
+  {
+    "title": "Evolution and Ecology",
+    "crn": "30476",
+    "courseCode": "BY 163",
+    "section": "740",
+    "creditHours": 4,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Jason S Henry (P)"
+      }
+    ]
+  },
+  {
+    "title": "Cell and Organismal Biology",
+    "crn": "30478",
+    "courseCode": "BY 173",
+    "section": "740",
+    "creditHours": 4,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Lucas James Kirschman (P)"
+      }
+    ]
+  },
+  {
+    "title": "Genetics",
+    "crn": "30480",
+    "courseCode": "BY 283",
+    "section": "740",
+    "creditHours": 4,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Robert Paulson Ruggiero (P)"
+      }
+    ]
+  },
+  {
+    "title": "General Microbiology",
+    "crn": "30529",
+    "courseCode": "BY 310",
+    "section": "BX1",
+    "creditHours": 4,
+    "schedule": [
+      {
+        "timeRange": "8:30 am - 9:45 am",
+        "days": "TR",
+        "location": "Webinar",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Shariful Islam (P)"
+      },
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Shariful Islam (P)"
+      }
+    ]
+  },
+  {
+    "title": "Vertebrate Physiology",
+    "crn": "30645",
+    "courseCode": "BY 311",
+    "section": "01",
+    "creditHours": 4,
+    "schedule": [
+      {
+        "timeRange": "8:00 am - 11:50 am",
+        "days": "TR",
+        "location": "Rhodes Hall Of Science 223",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Dustin Siegel (P)"
+      }
+    ]
+  },
+  {
+    "title": "General Ecology",
+    "crn": "30475",
+    "courseCode": "BY 330",
+    "section": "740",
+    "creditHours": 4,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture/Lab Course",
+        "instructor": "Fidelis Akunke Atuo (P)"
+      }
+    ]
+  },
+  {
+    "title": "Nature Journaling",
+    "crn": "30484",
+    "courseCode": "BY 429",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Kelley A Fritz (P)"
+      }
+    ]
+  },
+  {
+    "title": "Wildlife Disease",
+    "crn": "30486",
+    "courseCode": "BY 436",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Lucas James Kirschman (P)"
+      }
+    ]
+  },
+  {
+    "title": "Ethnobotany",
+    "crn": "30488",
+    "courseCode": "BY 460",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Jason S Henry (P)"
+      }
+    ]
+  },
+  {
+    "title": "Topics:  Biol Med Advances",
+    "crn": "30641",
+    "courseCode": "BY 485",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Robert Paulson Ruggiero (P)"
+      }
+    ]
+  },
+  {
+    "title": "Internship in Biology",
+    "crn": "30492",
+    "courseCode": "BY 582",
+    "section": "01",
+    "creditHours": 1,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Internship/Practicum",
+        "instructor": "Kelley A Fritz (P)"
+      }
+    ]
+  },
+  {
+    "title": "Internship in Biology",
+    "crn": "30493",
+    "courseCode": "BY 582",
+    "section": "02",
+    "creditHours": 2,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Internship/Practicum",
+        "instructor": "Kelley A Fritz (P)"
+      }
+    ]
+  },
+  {
+    "title": "Internship in Biology",
+    "crn": "30494",
+    "courseCode": "BY 582",
+    "section": "03",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Internship/Practicum",
+        "instructor": "Jamila Baig (P)"
+      }
+    ]
+  },
+  {
+    "title": "Biol Field Studies",
+    "crn": "30601",
+    "courseCode": "BY 585",
+    "section": "044",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "Off-Campus Site",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lec/Work/Fld Exp Course",
+        "instructor": "Nelish Pradhan (P)"
+      }
+    ]
+  },
+  {
+    "title": "Nature Journaling",
+    "crn": "30485",
+    "courseCode": "BY 629",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Kelley A Fritz (P)"
+      }
+    ]
+  },
+  {
+    "title": "Wildlife Disease",
+    "crn": "30487",
+    "courseCode": "BY 636",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Lucas James Kirschman (P)"
+      }
+    ]
+  },
+  {
+    "title": "Ethnobotany",
+    "crn": "30489",
+    "courseCode": "BY 660",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Jason S Henry (P)"
+      }
+    ]
+  },
+  {
+    "title": "Topics: Biol Med Advances",
+    "crn": "30642",
+    "courseCode": "BY 685",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Robert Paulson Ruggiero (P)"
+      }
+    ]
+  },
+  {
+    "title": "Language & Culture Deaf",
+    "crn": "30465",
+    "courseCode": "CD 110",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Susan Fulton (P)"
+      }
+    ]
+  },
+  {
+    "title": "Audiological Rehab",
+    "crn": "30111",
+    "courseCode": "CD 525",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Susan Fulton (P)"
+      }
+    ]
+  },
+  {
+    "title": "Adv CD Clinical Prac",
+    "crn": "30113",
+    "courseCode": "CD 603",
+    "section": "01",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lab/Clinical/Studio Course",
+        "instructor": "Amy C Herren (P)"
+      }
+    ]
+  },
+  {
+    "title": "Adv CD Clinical Prac",
+    "crn": "30114",
+    "courseCode": "CD 603",
+    "section": "02",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lab/Clinical/Studio Course",
+        "instructor": "TBA"
+      }
+    ]
+  },
+  {
+    "title": "Adv CD Clinical Prac",
+    "crn": "30115",
+    "courseCode": "CD 603",
+    "section": "03",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lab/Clinical/Studio Course",
+        "instructor": "TBA"
+      }
+    ]
+  },
+  {
+    "title": "Adv CD Clinical Prac",
+    "crn": "30116",
+    "courseCode": "CD 603",
+    "section": "04",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lab/Clinical/Studio Course",
+        "instructor": "TBA"
+      }
+    ]
+  },
+  {
+    "title": "Clinical Mthds in Sp-Lang Path",
+    "crn": "30222",
+    "courseCode": "CD 608",
+    "section": "740",
+    "creditHours": 2,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Sarah Sargent (P)"
+      }
+    ]
+  },
+  {
+    "title": "Research Methods Cd",
+    "crn": "30350",
+    "courseCode": "CD 625",
+    "section": "7R1",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "Webinar",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Susan Fulton (P)"
+      }
+    ]
+  },
+  {
+    "title": "Voice Disorders",
+    "crn": "30352",
+    "courseCode": "CD 641",
+    "section": "01",
+    "creditHours": 2,
+    "schedule": [
+      {
+        "timeRange": "1:00 pm - 3:30 pm",
+        "days": "TR",
+        "location": "Grauel Building 114",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Sarah Sargent (P)"
+      }
+    ]
+  },
+  {
+    "title": "Stuttering and Cluttering",
+    "crn": "30393",
+    "courseCode": "CD 642",
+    "section": "740",
+    "creditHours": 2,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Amy C Herren (P)"
+      }
+    ]
+  },
+  {
+    "title": "Neurogen Spch Disord",
+    "crn": "30305",
+    "courseCode": "CD 651",
+    "section": "740",
+    "creditHours": 2,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Misty Lynn Tilmon (P)"
+      }
+    ]
+  },
+  {
+    "title": "Ind St In Spch Path",
+    "crn": "30682",
+    "courseCode": "CD 661",
+    "section": "01",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Ind Study/Dir Reading/Thesis",
+        "instructor": "TBA"
+      }
+    ]
+  },
+  {
+    "title": "Externship in Comm Disorders",
+    "crn": "30112",
+    "courseCode": "CD 669",
+    "section": "01",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Lab/Clinical/Studio Course",
+        "instructor": "Emily Jo Obergoenner (P)"
+      }
+    ]
+  },
+  {
+    "title": "Fam/Sch Collab in Erly Child",
+    "crn": "30571",
+    "courseCode": "CE 340",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Laura Ann Hurley (P)"
+      }
+    ]
+  },
+  {
+    "title": "Curr/Methd/Mgmt in Early Chldh",
+    "crn": "30079",
+    "courseCode": "CE 610",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "TBA"
+      }
+    ]
+  },
+  {
+    "title": "Family/School Partnerships",
+    "crn": "30117",
+    "courseCode": "CE 614",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Cassindra Ann Borst (P)"
+      }
+    ]
+  },
+  {
+    "title": "Basic Prin Chemistry",
+    "crn": "30399",
+    "courseCode": "CH 181",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Sarah Elizabeth Shaner (P)"
+      }
+    ]
+  },
+  {
+    "title": "Basic Prin Chemistry",
+    "crn": "30400",
+    "courseCode": "CH 181",
+    "section": "741",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Garrett R Casey (P)"
+      }
+    ]
+  },
+  {
+    "title": "General Chemistry I Laboratory",
+    "crn": "30206",
+    "courseCode": "CH 184",
+    "section": "740",
+    "creditHours": 1,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lab/Clinical/Studio Course",
+        "instructor": "Sarah Elizabeth Shaner (P)"
+      }
+    ]
+  },
+  {
+    "title": "General Chemistry I Laboratory",
+    "crn": "30401",
+    "courseCode": "CH 184",
+    "section": "741",
+    "creditHours": 1,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lab/Clinical/Studio Course",
+        "instructor": "Garrett R Casey (P)"
+      }
+    ]
+  },
+  {
+    "title": "General Chemistry I",
+    "crn": "30205",
+    "courseCode": "CH 185",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Rachel A Morgan Theall (P)"
+      }
+    ]
+  },
+  {
+    "title": "General Chemistry II",
+    "crn": "30126",
+    "courseCode": "CH 186",
+    "section": "01",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "8:00 am - 9:45 am",
+        "days": "MTWR",
+        "location": "Magill Hall Of Science 218",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Nazmul Hosen (P)"
+      }
+    ]
+  },
+  {
+    "title": "General Chemistry II Lab",
+    "crn": "30227",
+    "courseCode": "CH 187",
+    "section": "01",
+    "creditHours": 1,
+    "schedule": [
+      {
+        "timeRange": "10:00 am - 1:40 pm",
+        "days": "TR",
+        "location": "Magill Hall Of Science 206",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lab/Clinical/Studio Course",
+        "instructor": "Rachel A Morgan Theall (P)"
+      }
+    ]
+  },
+  {
+    "title": "Found of Organic Chem",
+    "crn": "30224",
+    "courseCode": "CH 341",
+    "section": "740",
+    "creditHours": 4,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Sajan Silwal (P)"
+      }
+    ]
+  },
+  {
+    "title": "Organic Chem Lab I",
+    "crn": "30225",
+    "courseCode": "CH 342",
+    "section": "01",
+    "creditHours": 1,
+    "schedule": [
+      {
+        "timeRange": "8:00 am - 10:50 am",
+        "days": "MW",
+        "location": "Magill Hall Of Science 205",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lab/Clinical/Studio Course",
+        "instructor": "Sajan Silwal (P)"
+      }
+    ]
+  },
+  {
+    "title": "Foundations of Biochemistry",
+    "crn": "30183",
+    "courseCode": "CH 531",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Christina Marie Ragain (P)"
+      }
+    ]
+  },
+  {
+    "title": "Intro Criminal Justice",
+    "crn": "30651",
+    "courseCode": "CJ 100",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Joshua Todd Shadwick (P)"
+      }
+    ]
+  },
+  {
+    "title": "Criminal Investigation",
+    "crn": "30652",
+    "courseCode": "CJ 330",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Brian Wayne Donavant (P)"
+      }
+    ]
+  },
+  {
+    "title": "Juvenile Justice",
+    "crn": "30653",
+    "courseCode": "CJ 370",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Kristen Nicole Sobba (P)"
+      }
+    ]
+  },
+  {
+    "title": "Spec Topic: Crime Mapping",
+    "crn": "30657",
+    "courseCode": "CJ 651",
+    "section": "742",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Yichao Gao (P)"
+      }
+    ]
+  },
+  {
+    "title": "Special Topics Crim Justice",
+    "crn": "30658",
+    "courseCode": "CJ 651",
+    "section": "743",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Joshua Todd Shadwick (P)"
+      }
+    ]
+  },
+  {
+    "title": "Social & Cultural Counseling",
+    "crn": "30096",
+    "courseCode": "CP 613",
+    "section": "70",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "8:00 am - 5:00 pm",
+        "days": "S",
+        "location": "Scully Building 315",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Kirsten N LaMantia (P)"
+      }
+    ]
+  },
+  {
+    "title": "Career Counseling",
+    "crn": "30097",
+    "courseCode": "CP 615",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Andrew Wayne Siebert (P)"
+      }
+    ]
+  },
+  {
+    "title": "Group Counseling",
+    "crn": "30098",
+    "courseCode": "CP 616",
+    "section": "70",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "3:00 pm - 7:00 pm",
+        "days": "T",
+        "location": "TBA",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Janice E Ward (P)"
+      }
+    ]
+  },
+  {
+    "title": "Assessment In Counseling",
+    "crn": "30099",
+    "courseCode": "CP 617",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Andrew Wayne Siebert (P)"
+      }
+    ]
+  },
+  {
+    "title": "Found School Counseling",
+    "crn": "30020",
+    "courseCode": "CP 630",
+    "section": "70",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "5:00 pm - 9:00 pm",
+        "days": "F",
+        "location": "Scully Building 410",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Janice E Ward (P)"
+      },
+      {
+        "timeRange": "8:00 am - 5:00 pm",
+        "days": "S",
+        "location": "Scully Building 410",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Janice E Ward (P)"
+      }
+    ]
+  },
+  {
+    "title": "Appls of School Counseling",
+    "crn": "30269",
+    "courseCode": "CP 632",
+    "section": "70",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "4:00 pm - 7:00 pm",
+        "days": "R",
+        "location": "Scully Building 413",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Katherine May Knaup (P)"
+      }
+    ]
+  },
+  {
+    "title": "Psychodiagnostic Treatment",
+    "crn": "30696",
+    "courseCode": "CP 643",
+    "section": "70",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "5:00 pm - 10:00 pm",
+        "days": "F",
+        "location": "TBA",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Janice Leigh Ruesler (P)"
+      },
+      {
+        "timeRange": "8:00 am - 5:00 pm",
+        "days": "S",
+        "location": "TBA",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Janice Leigh Ruesler (P)"
+      }
+    ]
+  },
+  {
+    "title": "Introduction to Play Therapy",
+    "crn": "30705",
+    "courseCode": "CP 652",
+    "section": "70",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "5:00 pm - 9:00 pm",
+        "days": "F",
+        "location": "Scully Building 413",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "TBA"
+      },
+      {
+        "timeRange": "8:00 am - 5:00 pm",
+        "days": "S",
+        "location": "Scully Building 413",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "TBA"
+      }
+    ]
+  },
+  {
+    "title": "Introduction to Play Therapy",
+    "crn": "30083",
+    "courseCode": "CP 652",
+    "section": "71",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "5:00 pm - 9:00 pm",
+        "days": "F",
+        "location": "Scully Building 410",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Janice E Ward (P)"
+      },
+      {
+        "timeRange": "8:00 am - 5:00 pm",
+        "days": "S",
+        "location": "Scully Building 410",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Janice E Ward (P)"
+      }
+    ]
+  },
+  {
+    "title": "Computer Science I",
+    "crn": "30631",
+    "courseCode": "CS 155",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Waleed H Amer (P)"
+      }
+    ]
+  },
+  {
+    "title": "Computer Science II",
+    "crn": "30615",
+    "courseCode": "CS 265",
+    "section": "741",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Ziping Liu (P)"
+      }
+    ]
+  },
+  {
+    "title": "Computer Science III",
+    "crn": "30632",
+    "courseCode": "CS 300",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Ziping Liu (P)"
+      }
+    ]
+  },
+  {
+    "title": "Discrete Struct II",
+    "crn": "30702",
+    "courseCode": "CS 345",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Waldyr Dias Benits Junior (P)"
+      }
+    ]
+  },
+  {
+    "title": "Database",
+    "crn": "30613",
+    "courseCode": "CS 440",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Waldyr Dias Benits Junior (P)"
+      }
+    ]
+  },
+  {
+    "title": "Software Engineer I",
+    "crn": "30610",
+    "courseCode": "CS 445",
+    "section": "741",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Junaid Shuja (P)"
+      }
+    ]
+  },
+  {
+    "title": "Generative AI",
+    "crn": "30624",
+    "courseCode": "CS 483",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Junaid Shuja (P)"
+      }
+    ]
+  },
+  {
+    "title": "Data Mining",
+    "crn": "30626",
+    "courseCode": "CS 505",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Juefei Yuan (P)"
+      }
+    ]
+  },
+  {
+    "title": "Distributed Cloud Computing",
+    "crn": "30629",
+    "courseCode": "CS 506",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Reshmi Mitra (P)"
+      }
+    ]
+  },
+  {
+    "title": "Mobile Computing",
+    "crn": "30605",
+    "courseCode": "CS 533",
+    "section": "741",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Xiaoming Liu (P)"
+      }
+    ]
+  },
+  {
+    "title": "Adv Artificial Intelligence",
+    "crn": "30609",
+    "courseCode": "CS 591",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Juefei Yuan (P)"
+      }
+    ]
+  },
+  {
+    "title": "Research Methods",
+    "crn": "30611",
+    "courseCode": "CS 605",
+    "section": "741",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Mario Alberto Garcia (P)"
+      }
+    ]
+  },
+  {
+    "title": "Advanced Programming Languages",
+    "crn": "30608",
+    "courseCode": "CS 609",
+    "section": "741",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Indranil Roy (P)"
+      }
+    ]
+  },
+  {
+    "title": "Generative AI",
+    "crn": "30625",
+    "courseCode": "CS 653",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Junaid Shuja (P)"
+      }
+    ]
+  },
+  {
+    "title": "Intro to Cybersecurity & AI",
+    "crn": "30606",
+    "courseCode": "CY 201",
+    "section": "741",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Ethan S Chou (P)"
+      }
+    ]
+  },
+  {
+    "title": "Info Security & Assurance",
+    "crn": "30619",
+    "courseCode": "CY 310",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Xiaoming Liu (P)"
+      }
+    ]
+  },
+  {
+    "title": "Access Control",
+    "crn": "30621",
+    "courseCode": "CY 320",
+    "section": "741",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Zhouzhou Li (P)"
+      }
+    ]
+  },
+  {
+    "title": "Computer Forensics",
+    "crn": "30627",
+    "courseCode": "CY 420",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture/Lab Course",
+        "instructor": "Mario Alberto Garcia (P)"
+      }
+    ]
+  },
+  {
+    "title": "Cybersecurity Trends",
+    "crn": "30607",
+    "courseCode": "CY 453",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Zhouzhou Li (P)"
+      }
+    ]
+  },
+  {
+    "title": "Intro to Cybersecurity",
+    "crn": "30612",
+    "courseCode": "CY 501",
+    "section": "741",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Reshmi Mitra (P)"
+      }
+    ]
+  },
+  {
+    "title": "Info Security in Systems Admin",
+    "crn": "30622",
+    "courseCode": "CY 520",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Zhouzhou Li (P)"
+      }
+    ]
+  },
+  {
+    "title": "Comp Network Security & Def",
+    "crn": "30623",
+    "courseCode": "CY 530",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Indranil Roy (P)"
+      }
+    ]
+  },
+  {
+    "title": "Advanced Computer Forensics",
+    "crn": "30628",
+    "courseCode": "CY 620",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Mario Alberto Garcia (P)"
+      }
+    ]
+  },
+  {
+    "title": "Exploring Interior Design",
+    "crn": "30070",
+    "courseCode": "DS 104",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Reem Abdelhakeem Mahmoud (P)"
+      }
+    ]
+  },
+  {
+    "title": "Exploring Interior Design",
+    "crn": "30248",
+    "courseCode": "DS 104",
+    "section": "741",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Morgan Rose Schmid (P)"
+      }
+    ]
+  },
+  {
+    "title": "Exploring Interior Design",
+    "crn": "30381",
+    "courseCode": "DS 104",
+    "section": "742",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Wellabadage Ubhaya Upendra Perera (P)"
+      }
+    ]
+  },
+  {
+    "title": "Internship in Interior Design",
+    "crn": "30278",
+    "courseCode": "DS 440",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Internship/Practicum",
+        "instructor": "Morgan Rose Schmid (P)"
+      }
+    ]
+  },
+  {
+    "title": "School and Campus Safety",
+    "crn": "30343",
+    "courseCode": "EA 507",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "TBA"
+      }
+    ]
+  },
+  {
+    "title": "Diversity & Equity in Schools",
+    "crn": "30210",
+    "courseCode": "EA 610",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Keenan Don Kinder (P)"
+      }
+    ]
+  },
+  {
+    "title": "Found Of Ed Leadership",
+    "crn": "30662",
+    "courseCode": "EA 625",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "TBA"
+      }
+    ]
+  },
+  {
+    "title": "Intern Higher Education",
+    "crn": "30299",
+    "courseCode": "EA 629",
+    "section": "741",
+    "creditHours": 1,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Internship/Practicum",
+        "instructor": "Brooke Hildebrand Clubbs (P)"
+      }
+    ]
+  },
+  {
+    "title": "Intern Higher Education",
+    "crn": "30300",
+    "courseCode": "EA 629",
+    "section": "742",
+    "creditHours": 2,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Internship/Practicum",
+        "instructor": "Brooke Hildebrand Clubbs (P)"
+      }
+    ]
+  },
+  {
+    "title": "Intern Higher Education",
+    "crn": "30301",
+    "courseCode": "EA 629",
+    "section": "743",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Internship/Practicum",
+        "instructor": "Brooke Hildebrand Clubbs (P)"
+      }
+    ]
+  },
+  {
+    "title": "School Law",
+    "crn": "30536",
+    "courseCode": "EA 651",
+    "section": "741",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Keenan Don Kinder (P)"
+      }
+    ]
+  },
+  {
+    "title": "Lead for Effective School Op",
+    "crn": "30349",
+    "courseCode": "EA 655",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Lisa Ann Bertrand (P)"
+      }
+    ]
+  },
+  {
+    "title": "Internship I Special Ed Admin",
+    "crn": "30534",
+    "courseCode": "EA 661",
+    "section": "741",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Internship/Practicum",
+        "instructor": "TBA"
+      }
+    ]
+  },
+  {
+    "title": "Internship II Special Ed Admin",
+    "crn": "30535",
+    "courseCode": "EA 662",
+    "section": "741",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Internship/Practicum",
+        "instructor": "TBA"
+      }
+    ]
+  },
+  {
+    "title": "Intern I: Lead for Rsrch",
+    "crn": "30212",
+    "courseCode": "EA 663",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Internship/Practicum",
+        "instructor": "Lisa Ann Bertrand (P)"
+      }
+    ]
+  },
+  {
+    "title": "Intern II: Lead for Exp Learn",
+    "crn": "30448",
+    "courseCode": "EA 664",
+    "section": "741",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Internship/Practicum",
+        "instructor": "Lisa Ann Bertrand (P)"
+      }
+    ]
+  },
+  {
+    "title": "Internship Teach Lead I: Spec",
+    "crn": "30188",
+    "courseCode": "EA 730",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Ind Study/Dir Reading/Thesis",
+        "instructor": "TBA"
+      }
+    ]
+  },
+  {
+    "title": "Internship Teach Lead II: Spec",
+    "crn": "30171",
+    "courseCode": "EA 731",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Ind Study/Dir Reading/Thesis",
+        "instructor": "TBA"
+      }
+    ]
+  },
+  {
+    "title": "Ethics, Law, and Policy",
+    "crn": "30211",
+    "courseCode": "EA 755",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Samuel Dale Duncan (P)"
+      }
+    ]
+  },
+  {
+    "title": "Sch Plant Plan & Operation",
+    "crn": "30679",
+    "courseCode": "EA 785",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Samuel Dale Duncan (P)"
+      }
+    ]
+  },
+  {
+    "title": "Econ Problems Policy",
+    "crn": "30469",
+    "courseCode": "EC 101",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Paul D Melvin (P)"
+      }
+    ]
+  },
+  {
+    "title": "Econ Problems Policy",
+    "crn": "30470",
+    "courseCode": "EC 101",
+    "section": "779",
+    "creditHours": 3,
+    "schedule": []
+  },
+  {
+    "title": "Prin Of Microecon",
+    "crn": "30146",
+    "courseCode": "EC 215",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "David Yaskewich (P)"
+      }
+    ]
+  },
+  {
+    "title": "Prin Of Macroecon",
+    "crn": "30145",
+    "courseCode": "EC 225",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Chen Wu (P)"
+      }
+    ]
+  },
+  {
+    "title": "Economic Internship",
+    "crn": "30161",
+    "courseCode": "EC 381",
+    "section": "01",
+    "creditHours": 1,
+    "schedule": []
+  },
+  {
+    "title": "Economics Internship",
+    "crn": "30162",
+    "courseCode": "EC 383",
+    "section": "01",
+    "creditHours": 3,
+    "schedule": []
+  },
+  {
+    "title": "Intro to Ed as a Profession",
+    "crn": "30690",
+    "courseCode": "ED 280",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lec/Work/Fld Exp Course",
+        "instructor": "Cassindra Ann Borst (P)"
+      }
+    ]
+  },
+  {
+    "title": "Trauma Informed Professional",
+    "crn": "30190",
+    "courseCode": "ED 535",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lec/Work/Fld Exp Course",
+        "instructor": "Anthony J Faber (P)"
+      }
+    ]
+  },
+  {
+    "title": "Trauma Informed Professional",
+    "crn": "30281",
+    "courseCode": "ED 535",
+    "section": "741",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lec/Work/Fld Exp Course",
+        "instructor": "Laura Evelyn Emmons (P)"
+      }
+    ]
+  },
+  {
+    "title": "Diversity in America's Schools",
+    "crn": "30019",
+    "courseCode": "EL 274",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Shonta M Smith (P)"
+      }
+    ]
+  },
+  {
+    "title": "Diversity in America's Schools",
+    "crn": "30459",
+    "courseCode": "EL 274",
+    "section": "750",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Shonta M Smith (P)"
+      }
+    ]
+  },
+  {
+    "title": "Teach Elem School Mathematics",
+    "crn": "30219",
+    "courseCode": "EL 603",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Tahsin Khalid (P)"
+      }
+    ]
+  },
+  {
+    "title": "Tech Tch Sci/Math El",
+    "crn": "30279",
+    "courseCode": "EL 604",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Tahsin Khalid (P)"
+      }
+    ]
+  },
+  {
+    "title": "Diag & Corr Read Difficulties",
+    "crn": "30118",
+    "courseCode": "EL 647",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Jill Marie Wright (P)"
+      }
+    ]
+  },
+  {
+    "title": "Dyslexia & Reading Disabl",
+    "crn": "30221",
+    "courseCode": "EL 648",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Jill Marie Wright (P)"
+      }
+    ]
+  },
+  {
+    "title": "English Composition",
+    "crn": "30694",
+    "courseCode": "EN 100",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "TBA"
+      }
+    ]
+  },
+  {
+    "title": "Rhet & Crit Thinking",
+    "crn": "30695",
+    "courseCode": "EN 140",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "TBA"
+      }
+    ]
+  },
+  {
+    "title": "Readings Nano-Bio",
+    "crn": "30706",
+    "courseCode": "EP 495",
+    "section": "01",
+    "creditHours": 1,
+    "schedule": [
+      {
+        "timeRange": "4:00 pm - 6:00 pm",
+        "days": "MTWRF",
+        "location": "Rhodes Hall Of Science 126",
+        "dateRange": "May 17, 2027 - May 23, 2027",
+        "type": "Ind Study/Dir Reading/Thesis",
+        "instructor": "Santaneel Ghosh (P)"
+      },
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 24, 2027 - Jun 10, 2027",
+        "type": "Ind Study/Dir Reading/Thesis",
+        "instructor": "Santaneel Ghosh (P)"
+      }
+    ]
+  },
+  {
+    "title": "Readings Nano-Bio Engr",
+    "crn": "30707",
+    "courseCode": "EP 695",
+    "section": "01",
+    "creditHours": 1,
+    "schedule": [
+      {
+        "timeRange": "4:00 pm - 6:00 pm",
+        "days": "MTWRF",
+        "location": "Rhodes Hall Of Science 126",
+        "dateRange": "May 17, 2027 - May 23, 2027",
+        "type": "Ind Study/Dir Reading/Thesis",
+        "instructor": "Santaneel Ghosh (P)"
+      },
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 24, 2027 - Jun 10, 2027",
+        "type": "Ind Study/Dir Reading/Thesis",
+        "instructor": "Santaneel Ghosh (P)"
+      }
+    ]
+  },
+  {
+    "title": "Intro Nano-Sci & Bio",
+    "crn": "30708",
+    "courseCode": "EP 850",
+    "section": "01",
+    "creditHours": 2,
+    "schedule": [
+      {
+        "timeRange": "9:00 am - 11:50 am",
+        "days": "MTWRF",
+        "location": "Rhodes Hall Of Science 126",
+        "dateRange": "May 17, 2027 - May 23, 2027",
+        "type": "Lec/Work/Fld Exp Course",
+        "instructor": "Santaneel Ghosh (P)"
+      },
+      {
+        "timeRange": "1:00 pm - 3:59 pm",
+        "days": "MTWRF",
+        "location": "Rhodes Hall Of Science 126",
+        "dateRange": "May 17, 2027 - May 23, 2027",
+        "type": "Lec/Work/Fld Exp Course",
+        "instructor": "Santaneel Ghosh (P)"
+      },
+      {
+        "timeRange": "9:00 am - 2:00 pm",
+        "days": "S",
+        "location": "Rhodes Hall Of Science 126",
+        "dateRange": "May 17, 2027 - May 23, 2027",
+        "type": "Lec/Work/Fld Exp Course",
+        "instructor": "Santaneel Ghosh (P)"
+      },
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 24, 2027 - Jun 10, 2027",
+        "type": "Lec/Work/Fld Exp Course",
+        "instructor": "Santaneel Ghosh (P)"
+      }
+    ]
+  },
+  {
+    "title": "Environmental Biology",
+    "crn": "30395",
+    "courseCode": "EV 105",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Seong Nam Hwang (P)"
+      }
+    ]
+  },
+  {
+    "title": "Environmental Biology Lab",
+    "crn": "30396",
+    "courseCode": "EV 106",
+    "section": "740",
+    "creditHours": 1,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lab/Clinical/Studio Course",
+        "instructor": "Seong Nam Hwang (P)"
+      }
+    ]
+  },
+  {
+    "title": "Internship: Env Science",
+    "crn": "30595",
+    "courseCode": "EV 481",
+    "section": "01",
+    "creditHours": 1,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Internship/Practicum",
+        "instructor": "Jamila Baig (P)"
+      }
+    ]
+  },
+  {
+    "title": "Internship: Env Science",
+    "crn": "30596",
+    "courseCode": "EV 481",
+    "section": "02",
+    "creditHours": 2,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Internship/Practicum",
+        "instructor": "Jamila Baig (P)"
+      }
+    ]
+  },
+  {
+    "title": "Internship: Env Science",
+    "crn": "30597",
+    "courseCode": "EV 481",
+    "section": "03",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Internship/Practicum",
+        "instructor": "Jamila Baig (P)"
+      }
+    ]
+  },
+  {
+    "title": "Haz Matl Assesssment",
+    "crn": "30186",
+    "courseCode": "EV 551",
+    "section": "01",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "8:00 am - 10:50 am",
+        "days": "MTWR",
+        "location": "Magill Hall Of Science 115",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "John C Kraemer (P)"
+      }
+    ]
+  },
+  {
+    "title": "Environmental Science Intern",
+    "crn": "30598",
+    "courseCode": "EV 681",
+    "section": "01",
+    "creditHours": 1,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Internship/Practicum",
+        "instructor": "Jamila Baig (P)"
+      }
+    ]
+  },
+  {
+    "title": "Environmental Science Intern",
+    "crn": "30599",
+    "courseCode": "EV 681",
+    "section": "02",
+    "creditHours": 2,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Internship/Practicum",
+        "instructor": "Jamila Baig (P)"
+      }
+    ]
+  },
+  {
+    "title": "Environmental Science Intern",
+    "crn": "30600",
+    "courseCode": "EV 681",
+    "section": "03",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Internship/Practicum",
+        "instructor": "Jamila Baig (P)"
+      }
+    ]
+  },
+  {
+    "title": "Environmental Science Research",
+    "crn": "30701",
+    "courseCode": "EV 691",
+    "section": "077",
+    "creditHours": 5,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Ind Study/Dir Reading/Thesis",
+        "instructor": "John C Kraemer (P)"
+      }
+    ]
+  },
+  {
+    "title": "Assess & Tech Ex Ch",
+    "crn": "30697",
+    "courseCode": "EX 317",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Linda S Schaffner (P)"
+      }
+    ]
+  },
+  {
+    "title": "Psy & Ed of Child with Except",
+    "crn": "30016",
+    "courseCode": "EX 390",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "TBA"
+      }
+    ]
+  },
+  {
+    "title": "Fam & Child w/Exceptionalities",
+    "crn": "30417",
+    "courseCode": "EX 507",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "TBA"
+      }
+    ]
+  },
+  {
+    "title": "Intro Autism Spectrum Disorder",
+    "crn": "30028",
+    "courseCode": "EX 555",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "TBA"
+      }
+    ]
+  },
+  {
+    "title": "Comm Interv & Strat",
+    "crn": "30029",
+    "courseCode": "EX 556",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "TBA"
+      }
+    ]
+  },
+  {
+    "title": "Behav Mgmt & Interventions",
+    "crn": "30049",
+    "courseCode": "EX 557",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Dixie G McCollum (P)"
+      }
+    ]
+  },
+  {
+    "title": "Educ Asses Tech",
+    "crn": "30120",
+    "courseCode": "EX 601",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Linda S Schaffner (P)"
+      }
+    ]
+  },
+  {
+    "title": "Lang Acquisit Child with Excpt",
+    "crn": "30062",
+    "courseCode": "EX 602",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Dixie G McCollum (P)"
+      }
+    ]
+  },
+  {
+    "title": "Sp Ed & The Law",
+    "crn": "30121",
+    "courseCode": "EX 693",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Linda S Schaffner (P)"
+      }
+    ]
+  },
+  {
+    "title": "Retail Buying",
+    "crn": "30425",
+    "courseCode": "FA 315",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Claire Cho (P)"
+      }
+    ]
+  },
+  {
+    "title": "Fashion Industry Internship",
+    "crn": "30166",
+    "courseCode": "FA 530",
+    "section": "01",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Internship/Practicum",
+        "instructor": "Moutusi Maity (P)"
+      }
+    ]
+  },
+  {
+    "title": "Financial Mgmt",
+    "crn": "30148",
+    "courseCode": "FI 361",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Mark Phillip Farley (P)"
+      }
+    ]
+  },
+  {
+    "title": "Internship Finance",
+    "crn": "30163",
+    "courseCode": "FI 473",
+    "section": "01",
+    "creditHours": 3,
+    "schedule": []
+  },
+  {
+    "title": "Ind Study In Finance",
+    "crn": "30382",
+    "courseCode": "FI 492",
+    "section": "01",
+    "creditHours": 2,
+    "schedule": []
+  },
+  {
+    "title": "International Finance",
+    "crn": "30147",
+    "courseCode": "FI 540",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Benjamin L Dow (P)"
+      }
+    ]
+  },
+  {
+    "title": "Nutrition For Health",
+    "crn": "30067",
+    "courseCode": "FN 235",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Amy Renea Moore (P)"
+      }
+    ]
+  },
+  {
+    "title": "Nutrition For Health",
+    "crn": "30047",
+    "courseCode": "FN 235",
+    "section": "741",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Angela Kaye Stiegemeyer (P)"
+      }
+    ]
+  },
+  {
+    "title": "Nutrition For Health",
+    "crn": "30048",
+    "courseCode": "FN 235",
+    "section": "742",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Lea Anne Lambert (P)"
+      }
+    ]
+  },
+  {
+    "title": "Food and Culture",
+    "crn": "30068",
+    "courseCode": "FN 310",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Angela Kaye Stiegemeyer (P)"
+      }
+    ]
+  },
+  {
+    "title": "Food Science & Technology",
+    "crn": "30339",
+    "courseCode": "FN 607",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Charlotte Ann Cervantes (P)"
+      }
+    ]
+  },
+  {
+    "title": "Foundations in Dietetics Pract",
+    "crn": "30201",
+    "courseCode": "FN 611",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Joel S Ramdial (P)"
+      }
+    ]
+  },
+  {
+    "title": "Community Nutr Programming",
+    "crn": "30340",
+    "courseCode": "FN 620",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Lea Anne Lambert (P)"
+      }
+    ]
+  },
+  {
+    "title": "Capstone Project Applied Nutr",
+    "crn": "30276",
+    "courseCode": "FN 645",
+    "section": "740",
+    "creditHours": 1,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Joel S Ramdial (P)"
+      }
+    ]
+  },
+  {
+    "title": "Prof Skills & Trends Dietetics",
+    "crn": "30275",
+    "courseCode": "FN 650",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Joel S Ramdial (P)"
+      }
+    ]
+  },
+  {
+    "title": "Laboratory For GO150",
+    "crn": "30130",
+    "courseCode": "GO 050",
+    "section": "740",
+    "creditHours": 0,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lab/Clinical/Studio Course",
+        "instructor": "Pamela A Mills (P)"
+      }
+    ]
+  },
+  {
+    "title": "Earth Sci Environ Hazard",
+    "crn": "30129",
+    "courseCode": "GO 150",
+    "section": "740",
+    "creditHours": 4,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Pamela A Mills (P)"
+      }
+    ]
+  },
+  {
+    "title": "Meteorology",
+    "crn": "30378",
+    "courseCode": "GO 418",
+    "section": "01",
+    "creditHours": 4,
+    "schedule": [
+      {
+        "timeRange": "9:00 am - 11:50 am",
+        "days": "W",
+        "location": "Magill Hall Of Science 112",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Pamela A Mills (P)"
+      }
+    ]
+  },
+  {
+    "title": "Grad Thesis/Creative Proj Dev",
+    "crn": "30056",
+    "courseCode": "GR 609",
+    "section": "01",
+    "creditHours": 0,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Ind Study/Dir Reading/Thesis",
+        "instructor": "Jason Daniel Wagganer (P)"
+      }
+    ]
+  },
+  {
+    "title": "Grad Thesis/Creative Proj Dev",
+    "crn": "30466",
+    "courseCode": "GR 609",
+    "section": "02",
+    "creditHours": 0,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Ind Study/Dir Reading/Thesis",
+        "instructor": "TBA"
+      }
+    ]
+  },
+  {
+    "title": "Grad Thesis/Creative Proj Dev",
+    "crn": "30548",
+    "courseCode": "GR 609",
+    "section": "03",
+    "creditHours": 0,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Ind Study/Dir Reading/Thesis",
+        "instructor": "TBA"
+      }
+    ]
+  },
+  {
+    "title": "Methods Of Research",
+    "crn": "30039",
+    "courseCode": "GR 691",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Robin L Smith (P)"
+      }
+    ]
+  },
+  {
+    "title": "Independent Study",
+    "crn": "30001",
+    "courseCode": "GR 693",
+    "section": "01",
+    "creditHours": 1,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Ind Study/Dir Reading/Thesis",
+        "instructor": "TBA"
+      }
+    ]
+  },
+  {
+    "title": "Independent Study",
+    "crn": "30450",
+    "courseCode": "GR 693",
+    "section": "02",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Ind Study/Dir Reading/Thesis",
+        "instructor": "TBA"
+      }
+    ]
+  },
+  {
+    "title": "Master's Final Comp Exam",
+    "crn": "30002",
+    "courseCode": "GR 698",
+    "section": "01",
+    "creditHours": 0,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Proficiency Assessment",
+        "instructor": "Jason Daniel Wagganer (P)"
+      }
+    ]
+  },
+  {
+    "title": "Master's Final Comp Exam",
+    "crn": "30646",
+    "courseCode": "GR 698",
+    "section": "02",
+    "creditHours": 0,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Proficiency Assessment",
+        "instructor": "John C Kraemer (P)"
+      }
+    ]
+  },
+  {
+    "title": "Master's Final Comp Exam",
+    "crn": "30191",
+    "courseCode": "GR 698",
+    "section": "04",
+    "creditHours": 0,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Proficiency Assessment",
+        "instructor": "Shonta M Smith (P)"
+      }
+    ]
+  },
+  {
+    "title": "Masters Final Comp Exam",
+    "crn": "30009",
+    "courseCode": "GR 698",
+    "section": "740",
+    "creditHours": 0,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Proficiency Assessment",
+        "instructor": "Sarah E Dietrich (P)"
+      }
+    ]
+  },
+  {
+    "title": "Master's Final Comp Exam",
+    "crn": "30153",
+    "courseCode": "GR 698",
+    "section": "741",
+    "creditHours": 0,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Proficiency Assessment",
+        "instructor": "Lisa Ann Bertrand (P)"
+      }
+    ]
+  },
+  {
+    "title": "Master's Final Comp Exam",
+    "crn": "30698",
+    "courseCode": "GR 698",
+    "section": "742",
+    "creditHours": 0,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Proficiency Assessment",
+        "instructor": "Brian Wayne Donavant (P)"
+      }
+    ]
+  },
+  {
+    "title": "Master's Final Comp Exam",
+    "crn": "30569",
+    "courseCode": "GR 698",
+    "section": "745",
+    "creditHours": 0,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Proficiency Assessment",
+        "instructor": "Shannon M Clapsaddle (P)"
+      }
+    ]
+  },
+  {
+    "title": "Master's Oral Exam",
+    "crn": "30003",
+    "courseCode": "GR 699",
+    "section": "01",
+    "creditHours": 0,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Proficiency Assessment",
+        "instructor": "Jason Daniel Wagganer (P)"
+      }
+    ]
+  },
+  {
+    "title": "Master's Oral Exam",
+    "crn": "30555",
+    "courseCode": "GR 699",
+    "section": "02",
+    "creditHours": 0,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Proficiency Assessment",
+        "instructor": "Kelley A Fritz (P)"
+      }
+    ]
+  },
+  {
+    "title": "Educ Spec Oral Exam",
+    "crn": "30004",
+    "courseCode": "GR 799",
+    "section": "01",
+    "creditHours": 0,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Proficiency Assessment",
+        "instructor": "Jason Daniel Wagganer (P)"
+      }
+    ]
+  },
+  {
+    "title": "Intro to Geo Info Science I",
+    "crn": "30397",
+    "courseCode": "GT 101",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Seong Nam Hwang (P)"
+      }
+    ]
+  },
+  {
+    "title": "Internship in Healthcare",
+    "crn": "30647",
+    "courseCode": "HA 473",
+    "section": "01",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Internship/Practicum",
+        "instructor": "Yvonne Michelle Randolph (P)"
+      }
+    ]
+  },
+  {
+    "title": "Healthcare Quality & Value",
+    "crn": "30409",
+    "courseCode": "HA 520",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Allen V Halterman (P)"
+      }
+    ]
+  },
+  {
+    "title": "Grad Internship in Healthcare",
+    "crn": "30648",
+    "courseCode": "HA 658",
+    "section": "01",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Internship/Practicum",
+        "instructor": "Yvonne Michelle Randolph (P)"
+      }
+    ]
+  },
+  {
+    "title": "Ind Study In Human Enviro Stud",
+    "crn": "30551",
+    "courseCode": "HE 312",
+    "section": "742",
+    "creditHours": 3,
+    "schedule": []
+  },
+  {
+    "title": "Relationships in 21st Century",
+    "crn": "30663",
+    "courseCode": "HF 102",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Miranda L Bejda (P)"
+      }
+    ]
+  },
+  {
+    "title": "Found of Child Development",
+    "crn": "30664",
+    "courseCode": "HF 120",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Zhenqiao Yang (P)"
+      }
+    ]
+  },
+  {
+    "title": "Child Hlth Sfty Nutr",
+    "crn": "30665",
+    "courseCode": "HF 124",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Sara Lynne Garner (P)"
+      }
+    ]
+  },
+  {
+    "title": "Creat Thought/Express in Child",
+    "crn": "30709",
+    "courseCode": "HF 233",
+    "section": "019",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "8:30 am - 9:50 am",
+        "days": "T",
+        "location": "Scully Building 111",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "TBA"
+      }
+    ]
+  },
+  {
+    "title": "Creat Thought/Express in Child",
+    "crn": "30666",
+    "courseCode": "HF 233",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Tammy Davis (P)"
+      }
+    ]
+  },
+  {
+    "title": "Creat Thought/Express in Child",
+    "crn": "30668",
+    "courseCode": "HF 233",
+    "section": "741",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Sheila Faye Long (P)"
+      }
+    ]
+  },
+  {
+    "title": "Creat Thought/Express in Child",
+    "crn": "30710",
+    "courseCode": "HF 233",
+    "section": "759",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "8:30 am - 9:50 am",
+        "days": "T",
+        "location": "TBA",
+        "dateRange": "Jun 14, 2027 - Jul 09, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "TBA"
+      }
+    ]
+  },
+  {
+    "title": "Creat Thought/Express in Child",
+    "crn": "30711",
+    "courseCode": "HF 233",
+    "section": "779",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "8:30 am - 9:50 am",
+        "days": "T",
+        "location": "TBA",
+        "dateRange": "Jun 14, 2027 - Jul 09, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "TBA"
+      }
+    ]
+  },
+  {
+    "title": "Mid Childhd & Youth Issues",
+    "crn": "30667",
+    "courseCode": "HF 330",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Lec/Work/Fld Exp Course",
+        "instructor": "Tammy Davis (P)"
+      }
+    ]
+  },
+  {
+    "title": "Relationships of Commitment",
+    "crn": "30669",
+    "courseCode": "HF 402",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Sarah A Kuborn (P)"
+      }
+    ]
+  },
+  {
+    "title": "Parent Child Interactions",
+    "crn": "30670",
+    "courseCode": "HF 430",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Hayley Nicole Love (P)"
+      }
+    ]
+  },
+  {
+    "title": "Prof Cap & Int in HDFS",
+    "crn": "30704",
+    "courseCode": "HF 480",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Lec/Work/Fld Exp Course",
+        "instructor": "TBA"
+      }
+    ]
+  },
+  {
+    "title": "Rspd to Survivor Child Abuse",
+    "crn": "30671",
+    "courseCode": "HF 555",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Victor R Wilburn (P)"
+      }
+    ]
+  },
+  {
+    "title": "Medical Terminology",
+    "crn": "30125",
+    "courseCode": "HL 113",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Monica Kearney (P)"
+      }
+    ]
+  },
+  {
+    "title": "Health Perspectives",
+    "crn": "30122",
+    "courseCode": "HL 120",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Kurt Wesley McDowell (P)"
+      }
+    ]
+  },
+  {
+    "title": "Field Experience",
+    "crn": "30518",
+    "courseCode": "HL 498",
+    "section": "01",
+    "creditHours": 9,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Internship/Practicum",
+        "instructor": "Kurt Wesley McDowell (P)"
+      }
+    ]
+  },
+  {
+    "title": "Thesis I",
+    "crn": "30316",
+    "courseCode": "HL 694",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Ind Study/Dir Reading/Thesis",
+        "instructor": "Charlotte Ann Cervantes (P)"
+      }
+    ]
+  },
+  {
+    "title": "Thesis II",
+    "crn": "30315",
+    "courseCode": "HL 695",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Ind Study/Dir Reading/Thesis",
+        "instructor": "Charlotte Ann Cervantes (P)"
+      }
+    ]
+  },
+  {
+    "title": "NES Internship",
+    "crn": "30156",
+    "courseCode": "HL 699",
+    "section": "01",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Internship/Practicum",
+        "instructor": "Charlotte Ann Cervantes (P)"
+      }
+    ]
+  },
+  {
+    "title": "Indep Study in Hospitality Mgt",
+    "crn": "30516",
+    "courseCode": "HM 493",
+    "section": "01",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Ind Study/Dir Reading/Thesis",
+        "instructor": "Quantella Marie Noto (P)"
+      }
+    ]
+  },
+  {
+    "title": "Honors Research",
+    "crn": "30017",
+    "courseCode": "HN 499",
+    "section": "01H",
+    "creditHours": 0,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Research Course",
+        "instructor": "Scott R Brandhorst (P)"
+      }
+    ]
+  },
+  {
+    "title": "Hist Pres Intern I",
+    "crn": "30092",
+    "courseCode": "HP 500",
+    "section": "01",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Internship/Practicum",
+        "instructor": "Steven J Hoffman (P)"
+      }
+    ]
+  },
+  {
+    "title": "Hist Pres Intern II",
+    "crn": "30181",
+    "courseCode": "HP 501",
+    "section": "01",
+    "creditHours": 6,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Internship/Practicum",
+        "instructor": "Steven J Hoffman (P)"
+      }
+    ]
+  },
+  {
+    "title": "Hist Pres Intern III",
+    "crn": "30182",
+    "courseCode": "HP 502",
+    "section": "01",
+    "creditHours": 9,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Internship/Practicum",
+        "instructor": "Steven J Hoffman (P)"
+      }
+    ]
+  },
+  {
+    "title": "Field School",
+    "crn": "30250",
+    "courseCode": "HP 552",
+    "section": "01",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "Off-Campus Site",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lec/Work/Fld Exp Course",
+        "instructor": "Steven J Hoffman (P)"
+      }
+    ]
+  },
+  {
+    "title": "Historic Preservation Intern",
+    "crn": "30251",
+    "courseCode": "HP 640",
+    "section": "01",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Internship/Practicum",
+        "instructor": "Steven J Hoffman (P)"
+      }
+    ]
+  },
+  {
+    "title": "Advance Proj Ap Hist",
+    "crn": "30093",
+    "courseCode": "HP 645",
+    "section": "01",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Lab/Clinical/Studio Course",
+        "instructor": "Steven J Hoffman (P)"
+      }
+    ]
+  },
+  {
+    "title": "ESL Special Topics",
+    "crn": "30168",
+    "courseCode": "IL 041",
+    "section": "41",
+    "creditHours": 1.5,
+    "schedule": []
+  },
+  {
+    "title": "ESL Listen & Speak 1",
+    "crn": "30197",
+    "courseCode": "IL 051",
+    "section": "01",
+    "creditHours": 2,
+    "schedule": []
+  },
+  {
+    "title": "ESL Listen & Speak 2",
+    "crn": "30239",
+    "courseCode": "IL 052",
+    "section": "01",
+    "creditHours": 2,
+    "schedule": []
+  },
+  {
+    "title": "ESL Listen & Speak 3",
+    "crn": "30290",
+    "courseCode": "IL 053",
+    "section": "01",
+    "creditHours": 2,
+    "schedule": []
+  },
+  {
+    "title": "ESL Reading & Vocab 1",
+    "crn": "30198",
+    "courseCode": "IL 061",
+    "section": "01",
+    "creditHours": 2,
+    "schedule": []
+  },
+  {
+    "title": "ESL Reading & Vocab 2",
+    "crn": "30240",
+    "courseCode": "IL 062",
+    "section": "01",
+    "creditHours": 2,
+    "schedule": []
+  },
+  {
+    "title": "ESL Reading & Vocab 3",
+    "crn": "30291",
+    "courseCode": "IL 063",
+    "section": "01",
+    "creditHours": 2,
+    "schedule": []
+  },
+  {
+    "title": "ESL Writing & Grammar 1",
+    "crn": "30199",
+    "courseCode": "IL 071",
+    "section": "01",
+    "creditHours": 2,
+    "schedule": []
+  },
+  {
+    "title": "ESL Writing & Grammar 2",
+    "crn": "30241",
+    "courseCode": "IL 072",
+    "section": "01",
+    "creditHours": 2,
+    "schedule": []
+  },
+  {
+    "title": "ESL Writing & Grammar 3",
+    "crn": "30292",
+    "courseCode": "IL 073",
+    "section": "01",
+    "creditHours": 2,
+    "schedule": []
+  },
+  {
+    "title": "ESL Institute - Beg/Low",
+    "crn": "30033",
+    "courseCode": "IL 100",
+    "section": "01",
+    "creditHours": 1,
+    "schedule": []
+  },
+  {
+    "title": "ESL Institute - High/Adv",
+    "crn": "30040",
+    "courseCode": "IL 100",
+    "section": "02",
+    "creditHours": 1,
+    "schedule": []
+  },
+  {
+    "title": "Coop Ind Internship",
+    "crn": "30155",
+    "courseCode": "IM 317",
+    "section": "01",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Internship/Practicum",
+        "instructor": "John D Dudley (P)"
+      }
+    ]
+  },
+  {
+    "title": "Coop Ind Internship",
+    "crn": "30578",
+    "courseCode": "IM 317",
+    "section": "02",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Internship/Practicum",
+        "instructor": "Hannah N Kilburn (P)"
+      }
+    ]
+  },
+  {
+    "title": "Proj in Ind Eng Tech",
+    "crn": "30533",
+    "courseCode": "IM 506",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Belinda L McMurry (P)"
+      }
+    ]
+  },
+  {
+    "title": "Technology Mgmt Internship",
+    "crn": "30445",
+    "courseCode": "IM 597",
+    "section": "01",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Internship/Practicum",
+        "instructor": "Hannah N Kilburn (P)"
+      }
+    ]
+  },
+  {
+    "title": "Web Development & Security",
+    "crn": "30620",
+    "courseCode": "IS 245",
+    "section": "741",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Ethan S Chou (P)"
+      }
+    ]
+  },
+  {
+    "title": "Security in Data Protocols",
+    "crn": "30614",
+    "courseCode": "IS 299",
+    "section": "741",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Waleed H Amer (P)"
+      }
+    ]
+  },
+  {
+    "title": "Human Computer Interaction",
+    "crn": "30634",
+    "courseCode": "IS 420",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Suhair H Amer (P)"
+      }
+    ]
+  },
+  {
+    "title": "Ethics in the Cyber World",
+    "crn": "30617",
+    "courseCode": "IU 315",
+    "section": "741",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Suhair H Amer (P)"
+      }
+    ]
+  },
+  {
+    "title": "Children's Literature",
+    "crn": "30703",
+    "courseCode": "LI 243",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Jessica N Muckerman-Presson (P)"
+      }
+    ]
+  },
+  {
+    "title": "Math Reasoning & Modeling Lab",
+    "crn": "30252",
+    "courseCode": "MA 023",
+    "section": "740",
+    "creditHours": 1,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Activity Course",
+        "instructor": "Caroline K Thornburgh (P)"
+      }
+    ]
+  },
+  {
+    "title": "Statistical Reasoning Lab",
+    "crn": "30209",
+    "courseCode": "MA 055",
+    "section": "740",
+    "creditHours": 1,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Activity Course",
+        "instructor": "Natalya Kutsevalova (P)"
+      }
+    ]
+  },
+  {
+    "title": "Precalc A Integrated Review",
+    "crn": "30256",
+    "courseCode": "MA 115",
+    "section": "740",
+    "creditHours": 5,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Michael Paul Presho (P)"
+      }
+    ]
+  },
+  {
+    "title": "Precalculus A",
+    "crn": "30137",
+    "courseCode": "MA 116",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Natalya Kutsevalova (P)"
+      }
+    ]
+  },
+  {
+    "title": "Precalculus B",
+    "crn": "30254",
+    "courseCode": "MA 117",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Peter Oman (P)"
+      }
+    ]
+  },
+  {
+    "title": "Math Reasoning and Modeling",
+    "crn": "30253",
+    "courseCode": "MA 123",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Caroline K Thornburgh (P)"
+      }
+    ]
+  },
+  {
+    "title": "Analyt Geom & Calc I",
+    "crn": "30258",
+    "courseCode": "MA 140",
+    "section": "740",
+    "creditHours": 5,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Alan Michael Talmage (P)"
+      }
+    ]
+  },
+  {
+    "title": "Anlyt Geom & Calc II",
+    "crn": "30327",
+    "courseCode": "MA 145",
+    "section": "740",
+    "creditHours": 4,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Haohao Wang (P)"
+      }
+    ]
+  },
+  {
+    "title": "Statistical Reasoning",
+    "crn": "30138",
+    "courseCode": "MA 155",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Mohamed Abu Sheha (P)"
+      }
+    ]
+  },
+  {
+    "title": "Elem Prob Statistics",
+    "crn": "30255",
+    "courseCode": "MA 223",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Emmanuel Thompson (P)"
+      }
+    ]
+  },
+  {
+    "title": "Geom & Measure for Educators",
+    "crn": "30259",
+    "courseCode": "MA 228",
+    "section": "019",
+    "creditHours": 4,
+    "schedule": [
+      {
+        "timeRange": "10:00 am - 12:00 pm",
+        "days": "TR",
+        "location": "Johnson Hall 221",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Craig W Roberts (P)"
+      }
+    ]
+  },
+  {
+    "title": "Geom & Measure for Educators",
+    "crn": "30260",
+    "courseCode": "MA 228",
+    "section": "759",
+    "creditHours": 4,
+    "schedule": [
+      {
+        "timeRange": "10:00 am - 12:00 pm",
+        "days": "TR",
+        "location": "Southeast MO State U-Sikeston 116",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Craig W Roberts (P)"
+      }
+    ]
+  },
+  {
+    "title": "Geom & Measure for Educators",
+    "crn": "30410",
+    "courseCode": "MA 228",
+    "section": "779",
+    "creditHours": 4,
+    "schedule": [
+      {
+        "timeRange": "10:00 am - 12:00 pm",
+        "days": "TR",
+        "location": "Southeast MO State U-Kennett",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Craig W Roberts (P)"
+      }
+    ]
+  },
+  {
+    "title": "Linear Algebra",
+    "crn": "30257",
+    "courseCode": "MA 345",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Haohao Wang (P)"
+      }
+    ]
+  },
+  {
+    "title": "Media and Society",
+    "crn": "30471",
+    "courseCode": "MC 101",
+    "section": "01",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Emmanuel Chinezube Maduneme (P)"
+      }
+    ]
+  },
+  {
+    "title": "Digital Media Production",
+    "crn": "30472",
+    "courseCode": "MC 221",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Anthony Joseph Scherer (P)"
+      }
+    ]
+  },
+  {
+    "title": "Media Diversity",
+    "crn": "30473",
+    "courseCode": "MC 304",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Michael A Simmons (P)"
+      }
+    ]
+  },
+  {
+    "title": "Internship In Mass Comm",
+    "crn": "30089",
+    "courseCode": "MC 486",
+    "section": "01",
+    "creditHours": 1,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Experiential - Internship",
+        "instructor": "Tamara Zellars Buck (P)"
+      }
+    ]
+  },
+  {
+    "title": "Internship In Mass Comm",
+    "crn": "30061",
+    "courseCode": "MC 486",
+    "section": "03",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Experiential - Internship",
+        "instructor": "Tamara Zellars Buck (P)"
+      }
+    ]
+  },
+  {
+    "title": "Practicum In Mass Comm",
+    "crn": "30226",
+    "courseCode": "MC 496",
+    "section": "01",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Internship/Practicum",
+        "instructor": "Tamara Zellars Buck (P)"
+      }
+    ]
+  },
+  {
+    "title": "Prin of Management",
+    "crn": "30024",
+    "courseCode": "MG 301",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Yvonne Michelle Randolph (P)"
+      }
+    ]
+  },
+  {
+    "title": "Prin of Management",
+    "crn": "30026",
+    "courseCode": "MG 301",
+    "section": "741",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Yvonne Michelle Randolph (P)"
+      }
+    ]
+  },
+  {
+    "title": "Found of Human Resource Mgmt",
+    "crn": "30136",
+    "courseCode": "MG 356",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Heather S McMillan (P)"
+      }
+    ]
+  },
+  {
+    "title": "Management Skills",
+    "crn": "30135",
+    "courseCode": "MG 362",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Heather S McMillan (P)"
+      }
+    ]
+  },
+  {
+    "title": "Leadership In Mngt",
+    "crn": "30517",
+    "courseCode": "MG 470",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Erin Rae Fluegge (P)"
+      }
+    ]
+  },
+  {
+    "title": "International Mgmt",
+    "crn": "30082",
+    "courseCode": "MG 560",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Ismatillo T Mardanov (P)"
+      }
+    ]
+  },
+  {
+    "title": "Microsoft Excel Certification",
+    "crn": "30424",
+    "courseCode": "MI 001",
+    "section": "740",
+    "creditHours": 0,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Proficiency Assessment",
+        "instructor": "Lori Mueller (P)"
+      }
+    ]
+  },
+  {
+    "title": "Intro to Computer Applications",
+    "crn": "30418",
+    "courseCode": "MI 101",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Lori Mueller (P)"
+      }
+    ]
+  },
+  {
+    "title": "Mgmt Information Systems",
+    "crn": "30280",
+    "courseCode": "MI 375",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Dana Schwieger (P)"
+      }
+    ]
+  },
+  {
+    "title": "Princ Of Marketing",
+    "crn": "30025",
+    "courseCode": "MK 301",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Kenneth Heischmidt (P)"
+      }
+    ]
+  },
+  {
+    "title": "Princ Of Marketing",
+    "crn": "30051",
+    "courseCode": "MK 301",
+    "section": "741",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Claire Cho (P)"
+      }
+    ]
+  },
+  {
+    "title": "Public Relations",
+    "crn": "30185",
+    "courseCode": "MK 341",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Sandipan S Sen (P)"
+      }
+    ]
+  },
+  {
+    "title": "Integrated Marketing Comm",
+    "crn": "30141",
+    "courseCode": "MK 343",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Kenneth Heischmidt (P)"
+      }
+    ]
+  },
+  {
+    "title": "Consumer Behavior",
+    "crn": "30405",
+    "courseCode": "MK 344",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Siddhartha Kushwaha (P)"
+      }
+    ]
+  },
+  {
+    "title": "Brand Marketing",
+    "crn": "30501",
+    "courseCode": "MK 348",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Scott Thorne (P)"
+      }
+    ]
+  },
+  {
+    "title": "Marketing Internship",
+    "crn": "30437",
+    "courseCode": "MK 471",
+    "section": "01",
+    "creditHours": 1,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Internship/Practicum",
+        "instructor": "Moutusi Maity (P)"
+      }
+    ]
+  },
+  {
+    "title": "Marketing Internship",
+    "crn": "30143",
+    "courseCode": "MK 473",
+    "section": "01",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Internship/Practicum",
+        "instructor": "Moutusi Maity (P)"
+      }
+    ]
+  },
+  {
+    "title": "Digital Marketing Strategies",
+    "crn": "30261",
+    "courseCode": "MK 555",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Sandipan S Sen (P)"
+      }
+    ]
+  },
+  {
+    "title": "Hematology/Coagulati",
+    "crn": "30160",
+    "courseCode": "MT 302",
+    "section": "01",
+    "creditHours": 6,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture/Lab Course",
+        "instructor": "Sarah Elizabeth Shaner (P)"
+      }
+    ]
+  },
+  {
+    "title": "Music Artist Express",
+    "crn": "30267",
+    "courseCode": "MU 182",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Patrick G Hopkins (P)"
+      }
+    ]
+  },
+  {
+    "title": "Music Artist Express",
+    "crn": "30403",
+    "courseCode": "MU 182",
+    "section": "741",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Patrick G Hopkins (P)"
+      }
+    ]
+  },
+  {
+    "title": "A History of Rock",
+    "crn": "30361",
+    "courseCode": "MU 184",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Robert P Rafferty (P)"
+      }
+    ]
+  },
+  {
+    "title": "A History of Rock",
+    "crn": "30586",
+    "courseCode": "MU 184",
+    "section": "741",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Robert P Rafferty (P)"
+      }
+    ]
+  },
+  {
+    "title": "RN-BSN Education Assessment",
+    "crn": "30366",
+    "courseCode": "NS 011",
+    "section": "740",
+    "creditHours": 0,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Proficiency Assessment",
+        "instructor": "TBA"
+      }
+    ]
+  },
+  {
+    "title": "Plcy Pltcs & Advc Adv Prct Nrs",
+    "crn": "30649",
+    "courseCode": "NS 610",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "TBA"
+      }
+    ]
+  },
+  {
+    "title": "Role of the APRN",
+    "crn": "30650",
+    "courseCode": "NS 646",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": []
+  },
+  {
+    "title": "Sport & Society",
+    "crn": "30123",
+    "courseCode": "PE 201",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Adolfo Ramos (P)"
+      }
+    ]
+  },
+  {
+    "title": "Intro Physics I Lab",
+    "crn": "30091",
+    "courseCode": "PH 020",
+    "section": "740",
+    "creditHours": 0,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lab/Clinical/Studio Course",
+        "instructor": "Joseph R Murphy (P)"
+      }
+    ]
+  },
+  {
+    "title": "Intro Physics II Lab",
+    "crn": "30208",
+    "courseCode": "PH 021",
+    "section": "740",
+    "creditHours": 0,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lab/Clinical/Studio Course",
+        "instructor": "Marcus R Bond (P)"
+      }
+    ]
+  },
+  {
+    "title": "Physical Concepts",
+    "crn": "30294",
+    "courseCode": "PH 106",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Christina Marie Ragain (P)"
+      }
+    ]
+  },
+  {
+    "title": "Physical Concepts Lab",
+    "crn": "30295",
+    "courseCode": "PH 107",
+    "section": "740",
+    "creditHours": 1,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lab/Clinical/Studio Course",
+        "instructor": "Christina Marie Ragain (P)"
+      }
+    ]
+  },
+  {
+    "title": "Intro Physics I",
+    "crn": "30090",
+    "courseCode": "PH 120",
+    "section": "740",
+    "creditHours": 5,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Joseph R Murphy (P)"
+      }
+    ]
+  },
+  {
+    "title": "Introductory Physics II",
+    "crn": "30207",
+    "courseCode": "PH 121",
+    "section": "740",
+    "creditHours": 5,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Marcus R Bond (P)"
+      }
+    ]
+  },
+  {
+    "title": "Introduction to Astronomy",
+    "crn": "30296",
+    "courseCode": "PH 128",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Christina Lea Adair (P)"
+      }
+    ]
+  },
+  {
+    "title": "Introduction to Astronomy Lab",
+    "crn": "30297",
+    "courseCode": "PH 129",
+    "section": "740",
+    "creditHours": 1,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lab/Clinical/Studio Course",
+        "instructor": "Christina Lea Adair (P)"
+      }
+    ]
+  },
+  {
+    "title": "Senior Assessment",
+    "crn": "30139",
+    "courseCode": "PS 001",
+    "section": "01",
+    "creditHours": 0,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Proficiency Assessment",
+        "instructor": "Yiqun Shen (P)"
+      }
+    ]
+  },
+  {
+    "title": "U S Political System",
+    "crn": "30023",
+    "courseCode": "PS 103",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Yiqun Shen (P)"
+      }
+    ]
+  },
+  {
+    "title": "U S Political System",
+    "crn": "30589",
+    "courseCode": "PS 103",
+    "section": "741",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Kevin Paul Sexton (P)"
+      }
+    ]
+  },
+  {
+    "title": "Pol Scien Internship",
+    "crn": "30374",
+    "courseCode": "PS 384",
+    "section": "01",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Internship/Practicum",
+        "instructor": "Laura Hatcher (P)"
+      }
+    ]
+  },
+  {
+    "title": "Ind Study Pol Scienc",
+    "crn": "30590",
+    "courseCode": "PS 389",
+    "section": "01",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Ind Study/Dir Reading/Thesis",
+        "instructor": "Laura Hatcher (P)"
+      }
+    ]
+  },
+  {
+    "title": "Local Governance:quality of li",
+    "crn": "30591",
+    "courseCode": "PS 491",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Jason C Sides (P)"
+      }
+    ]
+  },
+  {
+    "title": "Federalism",
+    "crn": "30592",
+    "courseCode": "PS 655",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Jeremy Walling (P)"
+      }
+    ]
+  },
+  {
+    "title": "Ind Study-Pol Scienc",
+    "crn": "30594",
+    "courseCode": "PS 689",
+    "section": "01",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Ind Study/Dir Reading/Thesis",
+        "instructor": "Jeremy Walling (P)"
+      }
+    ]
+  },
+  {
+    "title": "Ind Study-Pol Scienc",
+    "crn": "30691",
+    "courseCode": "PS 689",
+    "section": "02",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Ind Study/Dir Reading/Thesis",
+        "instructor": "Yiqun Shen (P)"
+      }
+    ]
+  },
+  {
+    "title": "Local Governance:quality of li",
+    "crn": "30593",
+    "courseCode": "PS 691",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Jason C Sides (P)"
+      }
+    ]
+  },
+  {
+    "title": "Public Admin Intern",
+    "crn": "30140",
+    "courseCode": "PS 697",
+    "section": "01",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Internship/Practicum",
+        "instructor": "James Newman (P)"
+      }
+    ]
+  },
+  {
+    "title": "Public Admin Intern",
+    "crn": "30331",
+    "courseCode": "PS 697",
+    "section": "02",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Internship/Practicum",
+        "instructor": "Yiqun Shen (P)"
+      }
+    ]
+  },
+  {
+    "title": "Public Admin Intern",
+    "crn": "30332",
+    "courseCode": "PS 697",
+    "section": "03",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Internship/Practicum",
+        "instructor": "Jason C Sides (P)"
+      }
+    ]
+  },
+  {
+    "title": "Public Admin Intern",
+    "crn": "30333",
+    "courseCode": "PS 697",
+    "section": "04",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Internship/Practicum",
+        "instructor": "Jeremy Walling (P)"
+      }
+    ]
+  },
+  {
+    "title": "Experient'l Learn Port: Podium",
+    "crn": "30684",
+    "courseCode": "PX 490",
+    "section": "740",
+    "creditHours": 6,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Proficiency Assessment",
+        "instructor": "TBA"
+      }
+    ]
+  },
+  {
+    "title": "College to Career",
+    "crn": "30659",
+    "courseCode": "PX 499",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Activity Course",
+        "instructor": "Debra J Holzhauer (P)"
+      }
+    ]
+  },
+  {
+    "title": "Introduction to Psychology",
+    "crn": "30037",
+    "courseCode": "PY 101",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Kelly L McEnerney (P)"
+      }
+    ]
+  },
+  {
+    "title": "Introduction to Psychology",
+    "crn": "30195",
+    "courseCode": "PY 101",
+    "section": "741",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "McKenna Kathryn Lee (P)"
+      }
+    ]
+  },
+  {
+    "title": "Psy Dev Acrs Lf Span",
+    "crn": "30202",
+    "courseCode": "PY 220",
+    "section": "019",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "2:00 pm - 3:20 pm",
+        "days": "M",
+        "location": "Dempster Hall 025",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Jennifer Marie Gadberry (P)"
+      }
+    ]
+  },
+  {
+    "title": "Psy Dev Acrs Lf Span",
+    "crn": "30232",
+    "courseCode": "PY 220",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Jessica Elise Bishop (P)"
+      }
+    ]
+  },
+  {
+    "title": "Psy Dev Acrs Lf Span",
+    "crn": "30203",
+    "courseCode": "PY 220",
+    "section": "759",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "2:00 pm - 3:20 pm",
+        "days": "M",
+        "location": "Southeast MO State U-Sikeston 117",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Jennifer Marie Gadberry (P)"
+      }
+    ]
+  },
+  {
+    "title": "Psy Dev Acrs Lf Span",
+    "crn": "30204",
+    "courseCode": "PY 220",
+    "section": "779",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "2:00 pm - 3:20 pm",
+        "days": "M",
+        "location": "TBA",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Jennifer Marie Gadberry (P)"
+      }
+    ]
+  },
+  {
+    "title": "Psych Dev in Adolescence",
+    "crn": "30101",
+    "courseCode": "PY 222",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Scott R Brandhorst (P)"
+      }
+    ]
+  },
+  {
+    "title": "Ethics & Diversity in Psych",
+    "crn": "30618",
+    "courseCode": "PY 230",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Shawn Forrest Guiling (P)"
+      }
+    ]
+  },
+  {
+    "title": "Psychological Research I",
+    "crn": "30231",
+    "courseCode": "PY 271",
+    "section": "741",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Paige E Northern (P)"
+      }
+    ]
+  },
+  {
+    "title": "Social Psychology",
+    "crn": "30313",
+    "courseCode": "PY 358",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Jeremy D Heider (P)"
+      }
+    ]
+  },
+  {
+    "title": "Psychopathology",
+    "crn": "30104",
+    "courseCode": "PY 440",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "D'Arcy J Reynolds (P)"
+      }
+    ]
+  },
+  {
+    "title": "Psychotherapy",
+    "crn": "30351",
+    "courseCode": "PY 442",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Jennifer Marie Gadberry (P)"
+      }
+    ]
+  },
+  {
+    "title": "Internship in I-O Psychology",
+    "crn": "30402",
+    "courseCode": "PY 699",
+    "section": "740",
+    "creditHours": 6,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Internship/Practicum",
+        "instructor": "George B Yancey (P)"
+      }
+    ]
+  },
+  {
+    "title": "Operations Management",
+    "crn": "30360",
+    "courseCode": "QM 358",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Gangaraju Vanteddu (P)"
+      }
+    ]
+  },
+  {
+    "title": "Outdoor Adventure Education",
+    "crn": "30520",
+    "courseCode": "RC 350",
+    "section": "01",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Jul 31, 2027 - Aug 11, 2027",
+        "type": "Lec/Work/Fld Exp Course",
+        "instructor": "Thomas R Holman (P)"
+      }
+    ]
+  },
+  {
+    "title": "Lifestyle Enhancement",
+    "crn": "30341",
+    "courseCode": "RC 354",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Thomas R Holman (P)"
+      }
+    ]
+  },
+  {
+    "title": "Nature Literacy",
+    "crn": "30519",
+    "courseCode": "RC 359",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Thomas R Holman (P)"
+      }
+    ]
+  },
+  {
+    "title": "Adult Respiratory Disease II",
+    "crn": "30346",
+    "courseCode": "RT 302",
+    "section": "01",
+    "creditHours": 2,
+    "schedule": [
+      {
+        "timeRange": "12:00 pm - 2:00 pm",
+        "days": "RF",
+        "location": "Cape Career & Technology Ctr 309",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "TBA"
+      }
+    ]
+  },
+  {
+    "title": "Pulmon Diagn - Pulm Func Test",
+    "crn": "30347",
+    "courseCode": "RT 310",
+    "section": "01",
+    "creditHours": 1,
+    "schedule": [
+      {
+        "timeRange": "2:00 pm - 3:00 pm",
+        "days": "RF",
+        "location": "Cape Career & Technology Ctr 309",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "TBA"
+      }
+    ]
+  },
+  {
+    "title": "Clinical Practice II",
+    "crn": "30348",
+    "courseCode": "RT 314",
+    "section": "01",
+    "creditHours": 4,
+    "schedule": [
+      {
+        "timeRange": "8:00 am - 3:00 pm",
+        "days": "MTW",
+        "location": "TBA",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Lab/Clinical/Studio Course",
+        "instructor": "TBA"
+      }
+    ]
+  },
+  {
+    "title": "Mechanical Ventilation Theory",
+    "crn": "30345",
+    "courseCode": "RT 350",
+    "section": "01",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "8:00 am - 11:00 am",
+        "days": "RF",
+        "location": "Cape Career & Technology Ctr 309",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Kyle Richard Kern (P)"
+      }
+    ]
+  },
+  {
+    "title": "Exit Interview",
+    "crn": "30196",
+    "courseCode": "SC 001",
+    "section": "740",
+    "creditHours": 0,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Proficiency Assessment",
+        "instructor": "Lesli K Pace (P)"
+      }
+    ]
+  },
+  {
+    "title": "Fund Of Oral Comm",
+    "crn": "30189",
+    "courseCode": "SC 105",
+    "section": "019",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "12:30 pm - 2:50 pm",
+        "days": "TR",
+        "location": "Dempster Hall 025",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "TBA"
+      }
+    ]
+  },
+  {
+    "title": "Fund Of Oral Comm",
+    "crn": "30074",
+    "courseCode": "SC 105",
+    "section": "759",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "12:30 pm - 2:50 pm",
+        "days": "TR",
+        "location": "Southeast MO State U-Sikeston 116",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "TBA"
+      }
+    ]
+  },
+  {
+    "title": "Fund Of Oral Comm",
+    "crn": "30463",
+    "courseCode": "SC 105",
+    "section": "779",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "12:30 pm - 2:50 pm",
+        "days": "TR",
+        "location": "TBA",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "TBA"
+      }
+    ]
+  },
+  {
+    "title": "Online Oral Presentations",
+    "crn": "30334",
+    "courseCode": "SC 107",
+    "section": "WR1",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "TBA"
+      }
+    ]
+  },
+  {
+    "title": "Interpersonal Comm",
+    "crn": "30392",
+    "courseCode": "SC 155",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "TBA"
+      }
+    ]
+  },
+  {
+    "title": "Intern in Comm Studies",
+    "crn": "30142",
+    "courseCode": "SC 483",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Internship/Practicum",
+        "instructor": "Abram J Book (P)"
+      }
+    ]
+  },
+  {
+    "title": "AI in Ed: Theory/Pract/Innovat",
+    "crn": "30686",
+    "courseCode": "SE 501",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "TBA"
+      }
+    ]
+  },
+  {
+    "title": "Content Literacy Methods",
+    "crn": "30687",
+    "courseCode": "SE 502",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Shannon M Clapsaddle (P)"
+      }
+    ]
+  },
+  {
+    "title": "Effect Literacy Mid & Sec Lev",
+    "crn": "30676",
+    "courseCode": "SE 602",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Shannon M Clapsaddle (P)"
+      }
+    ]
+  },
+  {
+    "title": "Found Of Ed Tech",
+    "crn": "30677",
+    "courseCode": "SE 617",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Robin L Smith (P)"
+      }
+    ]
+  },
+  {
+    "title": "Teaching Multicultural Society",
+    "crn": "30673",
+    "courseCode": "SE 641",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Robin L Smith (P)"
+      }
+    ]
+  },
+  {
+    "title": "Intro Teaching Methods Mdl/Sec",
+    "crn": "30449",
+    "courseCode": "SE 650",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "TBA"
+      }
+    ]
+  },
+  {
+    "title": "Instrnl Dsgn & Tech",
+    "crn": "30674",
+    "courseCode": "SE 683",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Robin L Smith (P)"
+      }
+    ]
+  },
+  {
+    "title": "Intro Sport Management",
+    "crn": "30342",
+    "courseCode": "SM 220",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Alicia D Scott (P)"
+      }
+    ]
+  },
+  {
+    "title": "Sport Fan Behavior & Marketing",
+    "crn": "30306",
+    "courseCode": "SM 351",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Chan Wook Do (P)"
+      }
+    ]
+  },
+  {
+    "title": "Practicum Sport Mgmt",
+    "crn": "30522",
+    "courseCode": "SM 370",
+    "section": "01",
+    "creditHours": 2,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Internship/Practicum",
+        "instructor": "Alicia D Scott (P)"
+      }
+    ]
+  },
+  {
+    "title": "Prof Sem In Sp Mgmt",
+    "crn": "30523",
+    "courseCode": "SM 465",
+    "section": "740",
+    "creditHours": 1,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lec/Work/Fld Exp Course",
+        "instructor": "Alicia D Scott (P)"
+      }
+    ]
+  },
+  {
+    "title": "Internship in Sport Management",
+    "crn": "30124",
+    "courseCode": "SM 470",
+    "section": "01",
+    "creditHours": 12,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Internship/Practicum",
+        "instructor": "Thomas R Holman (P)"
+      }
+    ]
+  },
+  {
+    "title": "Sn Lang & Cult I",
+    "crn": "30152",
+    "courseCode": "SN 100",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Kimberly Kay Louie (P)"
+      }
+    ]
+  },
+  {
+    "title": "Stats For Soc Scntsts",
+    "crn": "30508",
+    "courseCode": "SO 242",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Yichao Gao (P)"
+      }
+    ]
+  },
+  {
+    "title": "Convergences of Crime",
+    "crn": "30246",
+    "courseCode": "SO 305",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Kristen Nicole Sobba (P)"
+      }
+    ]
+  },
+  {
+    "title": "Soc Just & Soc Welfare Policy",
+    "crn": "30504",
+    "courseCode": "SW 205",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Dana C Branson (P)"
+      }
+    ]
+  },
+  {
+    "title": "Understand Cul & Soc Diversity",
+    "crn": "30414",
+    "courseCode": "SW 207",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "TBA"
+      }
+    ]
+  },
+  {
+    "title": "Child Welfare Service",
+    "crn": "30655",
+    "courseCode": "SW 351",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Elizabeth Anne Derickson (P)"
+      }
+    ]
+  },
+  {
+    "title": "Theatre Appreciation",
+    "crn": "30680",
+    "courseCode": "TH 100",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Lisa A Fischel (P)"
+      }
+    ]
+  },
+  {
+    "title": "Theatre Appreciation",
+    "crn": "30474",
+    "courseCode": "TH 100",
+    "section": "741",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Christopher George Haug (P)"
+      }
+    ]
+  },
+  {
+    "title": "Period & Style",
+    "crn": "30419",
+    "courseCode": "TH 395",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Amber Marisa Cook (P)"
+      }
+    ]
+  },
+  {
+    "title": "Theatre History I",
+    "crn": "30587",
+    "courseCode": "TH 490",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Philip K Nacy (P)"
+      }
+    ]
+  },
+  {
+    "title": "BFA Project",
+    "crn": "30681",
+    "courseCode": "TH 498",
+    "section": "01",
+    "creditHours": 2,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Ind Study/Dir Reading/Thesis",
+        "instructor": "Christie L Rotarius (P), Bartholomew P Williams"
+      }
+    ]
+  },
+  {
+    "title": "Internship",
+    "crn": "30128",
+    "courseCode": "TH 499",
+    "section": "01",
+    "creditHours": 2,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "TBA",
+        "dateRange": "May 17, 2027 - Aug 05, 2027",
+        "type": "Internship/Practicum",
+        "instructor": "Amber Marisa Cook (P)"
+      }
+    ]
+  },
+  {
+    "title": "Firewall Management",
+    "crn": "30616",
+    "courseCode": "TN 295",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture/Lab Course",
+        "instructor": "David Bruce Miller (P)"
+      }
+    ]
+  },
+  {
+    "title": "Principles of Injury Preventio",
+    "crn": "30312",
+    "courseCode": "TX 535",
+    "section": "01",
+    "creditHours": 1,
+    "schedule": []
+  },
+  {
+    "title": "Principles of Emergency Care",
+    "crn": "30310",
+    "courseCode": "TX 550",
+    "section": "01",
+    "creditHours": 2,
+    "schedule": []
+  },
+  {
+    "title": "Admin & Lead in Ath Train",
+    "crn": "30337",
+    "courseCode": "TX 660",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": []
+  },
+  {
+    "title": "Immersive Clinical Athl Train",
+    "crn": "30338",
+    "courseCode": "TX 681",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": []
+  },
+  {
+    "title": "First Year Seminar",
+    "crn": "30063",
+    "courseCode": "UI 100",
+    "section": "01",
+    "creditHours": 1,
+    "schedule": [
+      {
+        "timeRange": "11:00 am - 12:15 pm",
+        "days": "MW",
+        "location": "Carnahan Hall 102",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Adam J Criblez (P)"
+      },
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Adam J Criblez (P)"
+      }
+    ]
+  },
+  {
+    "title": "First Year Seminar",
+    "crn": "30692",
+    "courseCode": "UI 100",
+    "section": "03",
+    "creditHours": 1,
+    "schedule": [
+      {
+        "timeRange": "1:00 pm - 1:50 pm",
+        "days": "MTWR",
+        "location": "Magill Hall Of Science 218",
+        "dateRange": "Jul 12, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Valdis R Zalite (P)"
+      }
+    ]
+  },
+  {
+    "title": "Student Success Strategies",
+    "crn": "30268",
+    "courseCode": "UI 101",
+    "section": "01",
+    "creditHours": 2,
+    "schedule": [
+      {
+        "timeRange": "11:00 am - 12:15 pm",
+        "days": "MW",
+        "location": "Carnahan Hall 102",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Adam J Criblez (P)"
+      },
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Adam J Criblez (P)"
+      }
+    ]
+  },
+  {
+    "title": "Student Success Strategies",
+    "crn": "30693",
+    "courseCode": "UI 101",
+    "section": "03",
+    "creditHours": 2,
+    "schedule": [
+      {
+        "timeRange": "2:00 pm - 3:40 pm",
+        "days": "MTWR",
+        "location": "Magill Hall Of Science 218",
+        "dateRange": "Jul 12, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Valdis R Zalite (P)"
+      }
+    ]
+  },
+  {
+    "title": "Drugs & Behavior",
+    "crn": "30654",
+    "courseCode": "UI 300",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Michelle Ann Kilburn (P)"
+      }
+    ]
+  },
+  {
+    "title": "Drugs & Behavior",
+    "crn": "30180",
+    "courseCode": "UI 300",
+    "section": "741",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Emilie Kay Beltzer (P)"
+      }
+    ]
+  },
+  {
+    "title": "Cult & Phys Landscap",
+    "crn": "30012",
+    "courseCode": "UI 308",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture/Lab Course",
+        "instructor": "Kathryn Beth Adkins (P)"
+      }
+    ]
+  },
+  {
+    "title": "Crime/Human Behavior",
+    "crn": "30656",
+    "courseCode": "UI 309",
+    "section": "742",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Michelle Ann Kilburn (P)"
+      }
+    ]
+  },
+  {
+    "title": "Transcultural Experience",
+    "crn": "30284",
+    "courseCode": "UI 343",
+    "section": "22",
+    "creditHours": 3,
+    "schedule": []
+  },
+  {
+    "title": "Transcultural Experience",
+    "crn": "30370",
+    "courseCode": "UI 343",
+    "section": "23",
+    "creditHours": 3,
+    "schedule": []
+  },
+  {
+    "title": "American Health Care System",
+    "crn": "30272",
+    "courseCode": "UI 412",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "TBA"
+      }
+    ]
+  },
+  {
+    "title": "Service & Community",
+    "crn": "30505",
+    "courseCode": "UI 427",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": []
+  },
+  {
+    "title": "American History I",
+    "crn": "30637",
+    "courseCode": "US 105",
+    "section": "019",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "12:00 pm - 1:20 pm",
+        "days": "W",
+        "location": "Dempster Hall 025",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Kimberly Ann Anello (P)"
+      },
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Kimberly Ann Anello (P)"
+      }
+    ]
+  },
+  {
+    "title": "American History I",
+    "crn": "30683",
+    "courseCode": "US 105",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Courtney Kisat (P)"
+      }
+    ]
+  },
+  {
+    "title": "American History I",
+    "crn": "30638",
+    "courseCode": "US 105",
+    "section": "759",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "12:00 pm - 1:20 pm",
+        "days": "W",
+        "location": "Southeast MO State U-Sikeston 117",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Kimberly Ann Anello (P)"
+      },
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Kimberly Ann Anello (P)"
+      }
+    ]
+  },
+  {
+    "title": "American History I",
+    "crn": "30639",
+    "courseCode": "US 105",
+    "section": "779",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "12:00 pm - 1:20 pm",
+        "days": "W",
+        "location": "TBA",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Kimberly Ann Anello (P)"
+      },
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Kimberly Ann Anello (P)"
+      }
+    ]
+  },
+  {
+    "title": "American History II",
+    "crn": "30636",
+    "courseCode": "US 107",
+    "section": "01",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "11:00 am - 12:15 pm",
+        "days": "TR",
+        "location": "Carnahan Hall 102",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Adam J Criblez (P)"
+      }
+    ]
+  },
+  {
+    "title": "American History II",
+    "crn": "30216",
+    "courseCode": "US 107",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "May 17, 2027 - Jun 10, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Dustin Malone Gann (P)"
+      }
+    ]
+  },
+  {
+    "title": "African Civilization",
+    "crn": "30685",
+    "courseCode": "WH 100",
+    "section": "740",
+    "creditHours": 3,
+    "schedule": [
+      {
+        "timeRange": "TBA",
+        "days": "",
+        "location": "WEB",
+        "dateRange": "Jun 14, 2027 - Aug 05, 2027",
+        "type": "Lecture Only Course",
+        "instructor": "Joseph M Snyder (P)"
+      }
+    ]
+  }
+]

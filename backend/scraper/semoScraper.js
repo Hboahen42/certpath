@@ -10,30 +10,34 @@ function randomDelay(min = 2000, max = 5000) {
     return new Promise(resolve => setTimeout(resolve, ms));
 }
 
-async function getSemoSchedule(page, termCode = '202720', subject = 'CS') {
-    console.log(`Fetching ${subject} for term: ${termCode}...`);
+async function getSemoSchedule(page, termCode = '202720') {
+    console.log(`Fetching all subjects for term: ${termCode}...`);
 
-    try {
-        await page.goto('https://banssb.semo.edu/prod/bwckschd.p_disp_dyn_sched');
-        await randomDelay();
-        await page.getByRole('combobox').selectOption(termCode);
-        await page.getByRole('button', { name: 'Submit' }).click();
-        await page.waitForLoadState('networkidle');
+    await page.goto('https://banssb.semo.edu/prod/bwckschd.p_disp_dyn_sched');
+    await randomDelay();
+    await page.getByRole('combobox').selectOption(termCode);
+    await page.getByRole('button', { name: 'Submit' }).click();
+    await page.waitForLoadState('networkidle');
 
-        await randomDelay();
-        await page.getByLabel('Subject:').selectOption(subject);
-        await page.getByRole('button', { name: 'Class Search' }).click();
-        await page.waitForLoadState('networkidle');
+    await randomDelay();
+    const subjectSelect = page.getByLabel('Subject:');
+    const subjects = await subjectSelect.locator('option').evaluateAll(options =>
+        options.map(option => option.value).filter(Boolean)
+    );
 
-        const html = await page.content();
-        return parseBannerHtml(html);
-
-    } catch (error) {
-        console.error(`Error fetching ${subject} for term ${termCode}:`, error);
+    if (subjects.length === 0) {
+        throw new Error(`No subjects found for term ${termCode}.`);
     }
+
+    await subjectSelect.selectOption(subjects);
+    await page.getByRole('button', { name: 'Class Search' }).click();
+    await page.waitForLoadState('networkidle');
+
+    const html = await page.content();
+    return parseBannerHtml(html);
 }
 
-async function scrapeSubjects(termCode, subjects) {
+async function scrapeSchedule(termCode) {
     console.log('Launching browser...');
     const browser = await chromium.launch();
     const context = await browser.newContext();
@@ -47,22 +51,11 @@ async function scrapeSubjects(termCode, subjects) {
     }
 
     try {
-        // Scrape one subject at a time, pausing between each
-        for (let i = 0; i < subjects.length; i++) {
-            const subject = subjects[i];
-            const data = await getSemoSchedule(page, termCode, subject);
-
-            if (data) {
-                console.log(`Successfully scraped ${data.length} classes for subject ${subject}.`);
-                const outputFile = path.join(dataFolder, `semo_schedule_${termCode}_${subject}.json`);
-                fs.writeFileSync(outputFile, JSON.stringify(data, null, 2));
-                console.log(`Saved data to ${outputFile}`);
-            }
-
-            if (i < subjects.length - 1) {
-                await randomDelay(5000, 10000);
-            }
-        }
+        const data = await getSemoSchedule(page, termCode);
+        console.log(`Successfully scraped ${data.length} classes across all subjects.`);
+        const outputFile = path.join(dataFolder, `semo_schedule_${termCode}_ALL.json`);
+        fs.writeFileSync(outputFile, JSON.stringify(data, null, 2));
+        console.log(`Saved data to ${outputFile}`);
     } finally {
         await context.close();
         await browser.close();
@@ -76,14 +69,15 @@ function parseBannerHtml(html) {
     $('th.ddtitle').each((index, element) => {
         const titleText = $(element).text().trim();
 
-        const titleParts = titleText.split(' - ');
-        if (titleParts.length < 4) return;
+        const titleParts = titleText.split(' - ').map(part => part.trim());
+        const crnIndex = titleParts.findIndex(part => /^\d{5}$/.test(part));
+        if (crnIndex < 1 || titleParts.length < crnIndex + 3) return;
 
         const courseInfo = {
-            title: titleParts[0],
-            crn: titleParts[1],
-            courseCode: titleParts[2],
-            section: titleParts[3],
+            title: titleParts.slice(0, crnIndex).join(' - '),
+            crn: titleParts[crnIndex],
+            courseCode: titleParts[crnIndex + 1],
+            section: titleParts[crnIndex + 2],
             creditHours: null,
             schedule: []
         };
@@ -124,9 +118,8 @@ function parseBannerHtml(html) {
 
 
 if (require.main === module) {
-    const termCode = '202720';
-    const subjects = ['CS', 'CY', 'BA', 'CH'];
-    scrapeSubjects(termCode, subjects)
+    const termCode = '202710';
+    scrapeSchedule(termCode)
     .then(() => console.log('Done.'))
     .catch(error => {
         console.error(error);
@@ -137,6 +130,6 @@ if (require.main === module) {
 module.exports = {
     parseBannerHtml,
     getSemoSchedule,
-    scrapeSubjects
+    scrapeSchedule
 };
 

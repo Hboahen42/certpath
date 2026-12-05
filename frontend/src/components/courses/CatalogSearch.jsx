@@ -146,6 +146,10 @@ function SearchPanel({ semester, courses, onAddSection, focusOnMount = false }) 
   const plannedCodes = new Set(courses.map(course => course.courseCode))
   const cards = flattenSections(results)
 
+  useEffect(() => {
+    if (status === 'ready' && scrollRef.current) scrollRef.current.scrollTop = 0
+  }, [query, status])
+
   // Load the next page once the end of the list is near (400px early, so scrolling rarely waits).
   useEffect(() => {
     loadMoreRef.current = loadMore

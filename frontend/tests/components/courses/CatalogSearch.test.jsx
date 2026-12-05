@@ -109,7 +109,7 @@ describe('CatalogSearch: linking a semester to a SEMO term', () => {
     expect(onLinkTerm).toHaveBeenCalledWith('202720')
   })
 
-  it('edge case: offers no term when SEMO has none for the semester', async () => {
+  it('AC-5.7 edge case: offers no term when SEMO has none for the semester', async () => {
     renderSearch({ semester: fall })
     expect(await screen.findByText(/doesn't include Fall 2026 yet \(available: Spring 2027\)/)).toBeInTheDocument()
     expect(screen.queryByRole('button', { name: 'Link term' })).not.toBeInTheDocument()
@@ -137,7 +137,7 @@ describe('CatalogSearch: linking a semester to a SEMO term', () => {
 })
 
 describe('CatalogSearch: browsing the term without typing', () => {
-  it('lists the first page of sections as soon as it opens, one card per section', async () => {
+  it('AC-5.1 lists the first page of sections as soon as it opens, one card per section', async () => {
     renderSearch()
     expect(screen.getByTestId('catalog-status')).toHaveTextContent('Loading Spring 2027 classes…')
 
@@ -170,6 +170,39 @@ describe('CatalogSearch: browsing the term without typing', () => {
     expect(card(1).getByText(/Jan 19/)).toBeVisible()
   })
 
+  it('labels WEB-only locations Online and keeps physical rooms for flex sections', async () => {
+    const onlineCourse = {
+      courseCode: 'OL101',
+      title: 'Online course',
+      sections: [{
+        sectionId: 10, crn: '30010', section: '01', credits: 3,
+        meetings: [meeting('online', '', null, null, { location: 'web', startDate: null, endDate: null })],
+      }],
+    }
+    const flexCourse = {
+      courseCode: 'HY101',
+      title: 'Flex course',
+      sections: [{
+        sectionId: 11, crn: '30011', section: '01', credits: 3,
+        meetings: [
+          meeting('classroom', '1', '09:00', '09:50', { location: 'Dempster Hall 101' }),
+          meeting('online', '', null, null, { location: 'WEB', startDate: null, endDate: null }),
+        ],
+      }],
+    }
+    fetchCatalogPage.mockResolvedValue(pageOf([onlineCourse, flexCourse], false))
+    const { user } = renderSearch()
+    await screen.findByRole('heading', { name: 'OL 101 01' })
+
+    await user.click(card(10).getByRole('button', { name: 'Details for OL 101 section 01' }))
+    expect(card(10).getByText('Online')).toBeVisible()
+    expect(card(10).queryByText('Not listed')).not.toBeInTheDocument()
+
+    await user.click(card(11).getByRole('button', { name: 'Details for HY 101 section 01' }))
+    expect(card(11).getByText('Dempster Hall 101')).toBeVisible()
+    expect(card(11).queryByText('Online')).not.toBeInTheDocument()
+  })
+
   it('loads the next page with "Show more classes" until there is none', async () => {
     const { user } = renderSearch()
     await classList()
@@ -183,7 +216,7 @@ describe('CatalogSearch: browsing the term without typing', () => {
     expect(cardCount()).toBe(4)
   })
 
-  it('loads the next page by itself when the end of the list scrolls into view', async () => {
+  it('AC-5.2 loads the next page by itself when the end of the list scrolls into view', async () => {
     // jsdom has no IntersectionObserver; this one reports the end of the list as visible right away.
     globalThis.IntersectionObserver = class {
       constructor(callback) { this.callback = callback }
@@ -210,7 +243,7 @@ describe('CatalogSearch: browsing the term without typing', () => {
     expect(await classList()).toBeInTheDocument()
   })
 
-  it('failure case: a page that fails to load keeps the list and offers Try again', async () => {
+  it('AC-5.6 failure case: a page that fails to load keeps the list and offers Try again', async () => {
     const { user } = renderSearch()
     await classList()
     fetchCatalogPage.mockResolvedValueOnce({ data: null, error: new Error('offline') })
@@ -224,7 +257,18 @@ describe('CatalogSearch: browsing the term without typing', () => {
 })
 
 describe('CatalogSearch: searching', () => {
-  it('searches after two characters and goes back to the full list when cleared', async () => {
+  it('resets the results list to the top when search results load', async () => {
+    const { user } = renderSearch()
+    const list = await classList()
+    const scrollContainer = list.parentElement
+    scrollContainer.scrollTop = 420
+
+    await search(user, 'ch')
+
+    expect(scrollContainer.scrollTop).toBe(0)
+  })
+
+  it('AC-5.3 searches after two characters and goes back to the full list when cleared', async () => {
     const { user } = renderSearch()
     await classList()
 
@@ -269,14 +313,14 @@ describe('CatalogSearch: adding sections', () => {
     expect(card(3).getByText('Added')).toBeInTheDocument()
   })
 
-  it('edge case: a course already planned shows "In plan" instead of Add', async () => {
+  it('AC-5.5 edge case: a course already planned shows "In plan" instead of Add', async () => {
     renderSearch({ courses: [{ id: 'p', courseCode: 'CS155', credits: 3, meetings: [] }] })
     await classList()
     expect(card(1).getByText('In plan')).toBeInTheDocument()
     expect(screen.queryByRole('button', { name: /^Add CS 155/ })).not.toBeInTheDocument()
   })
 
-  it('edge case: warns about an overlapping class and offers "Add anyway"', async () => {
+  it('AC-9.5 edge case: warns about an overlapping class and offers "Add anyway"', async () => {
     const planned = { id: 'p', courseCode: 'MA101', credits: 3, meetings: [{ id: 'x', days: '1', startTime: '09:30', endTime: '10:20', location: null, startDate: null, endDate: null }] }
     renderSearch({ courses: [planned] })
     await classList()
@@ -303,7 +347,7 @@ describe('CatalogSearch: SEMO credit-hour limits (REQ-4)', () => {
     )).toBeInTheDocument()
   })
 
-  it('refuses a section that takes the load past 20, without calling onAddSection', async () => {
+  it('AC-8.6 refuses a section that takes the load past 20, without calling onAddSection', async () => {
     const { user, onAddSection } = renderSearch({ courses: coursesWorth(18) })
     await classList()
     await user.click(screen.getByRole('button', { name: 'Add CS 155 section 01' }))

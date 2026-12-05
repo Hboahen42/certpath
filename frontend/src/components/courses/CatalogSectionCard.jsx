@@ -26,7 +26,10 @@ export default function CatalogSectionCard({ course, section, semester, courses,
   const instructors = getInstructors(candidate)
   const load = creditLoad(semester, courses, section.credits)
   const needsApproval = load.status === 'approval' && Number(section.credits) > 0
-  const rooms = [...new Set(section.meetings.map(meeting => meeting.location).filter(location => location && location !== 'WEB'))]
+  const locations = [...new Set(section.meetings.map(meeting => meeting.location?.trim()).filter(Boolean))]
+  const rooms = locations.filter(location => location.toUpperCase() !== 'WEB')
+  const hasOnlineLocation = locations.some(location => location.toUpperCase() === 'WEB')
+  const roomLabel = rooms.join(', ') || (hasOnlineLocation ? 'Online' : 'Not listed')
   const datedMeeting = getDisplayMeetings(section).find(meeting => meeting.startDate)
 
   return (
@@ -72,7 +75,7 @@ export default function CatalogSectionCard({ course, section, semester, courses,
             <dt className="text-ink-muted">Credits</dt>
             <dd className="text-ink">{section.credits ?? '—'}</dd>
             <dt className="text-ink-muted">Room</dt>
-            <dd className="min-w-0 break-words text-ink">{rooms.length > 0 ? rooms.join(', ') : 'Not listed'}</dd>
+            <dd className="min-w-0 break-words text-ink">{roomLabel}</dd>
             {datedMeeting && (
               <>
                 <dt className="text-ink-muted">Dates</dt>

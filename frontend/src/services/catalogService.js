@@ -8,12 +8,12 @@ export const MIN_QUERY_LENGTH = 2
 export const CATALOG_PAGE_SIZE = 25
 
 // Courses with their sections (only the term's, via the inner join) and each section's meetings.
-const CATALOG_SELECT = `course_code, title, course_sections!inner(id, crn, section, credit_hours, term_code,
+const CATALOG_SELECT = `id, course_code, title, course_sections!inner(id, crn, section, credit_hours, term_code,
   section_meetings(id, meeting_order, location, meeting_type, instructor, day_numbers, start_time, end_time, start_date, end_date))`
 
 /**
- * One page of a term's SEMO catalog, by course code. With a query (2+ characters after sanitizing) only
- * courses whose code or title match; without one, every course in the term (for scrolling before typing).
+ * One page of a term's SEMO catalog. Search results prioritize course-code matches over title-only matches;
+ * without a query, every course in the term is listed by code.
  * Resolves to { data: { courses, hasMore }, error } where courses is [{ courseCode, title, sections: [...] }]
  * (see catalogResultsFromRows) and hasMore says whether another page exists. Pages count courses, not
  * sections. Catalog rows are readable by signed-in students only.
@@ -25,24 +25,31 @@ export async function fetchCatalogPage({ termCode, query = '', offset = 0, limit
   const isSearch = safe.length >= MIN_QUERY_LENGTH
 
   try {
-    let request = supabase
+    const { data: ranked, error: rankError } = await supabase.rpc('search_catalog_course_ids', {
+      p_term_code: termCode,
+      p_query: isSearch ? safe : '',
+      p_offset: offset,
+      p_limit: limit + 1,
+    })
+    if (rankError) return { data: null, error: rankError }
+
+    const rankedIds = (Array.isArray(ranked) ? [...ranked] : [])
+      .sort((left, right) => Number(left.search_position) - Number(right.search_position))
+      .map(row => row.course_id)
+    const hasMore = rankedIds.length > limit
+    const pageIds = rankedIds.slice(0, limit)
+    if (pageIds.length === 0) return { data: { courses: [], hasMore: false }, error: null }
+
+    const { data: rows, error } = await supabase
       .from('courses')
       .select(CATALOG_SELECT)
       .eq('course_sections.term_code', termCode)
-    if (isSearch) {
-      // Codes are stored without spaces ("CS155"), so "cs 155" should match too.
-      const compactCode = safe.replace(/[\s-]/g, '').toUpperCase()
-      const filters = [`title.ilike.*${safe}*`]
-      if (compactCode) filters.unshift(`course_code.ilike.*${compactCode}*`)
-      request = request.or(filters.join(','))
-    }
-    // One extra row tells whether there is a next page.
-    const { data, error } = await request
-      .order('course_code', { ascending: true })
-      .range(offset, offset + limit)
+      .in('id', pageIds)
     if (error) return { data: null, error }
-    const rows = Array.isArray(data) ? data : []
-    return { data: { courses: catalogResultsFromRows(rows.slice(0, limit)), hasMore: rows.length > limit }, error: null }
+
+    const rowsById = new Map((Array.isArray(rows) ? rows : []).map(row => [row.id, row]))
+    const orderedRows = pageIds.map(id => rowsById.get(id)).filter(Boolean)
+    return { data: { courses: catalogResultsFromRows(orderedRows), hasMore }, error: null }
   } catch (error) {
     return { data: null, error }
   }

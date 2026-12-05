@@ -8,6 +8,7 @@ The scraper exports meetings as display text:
 These functions turn that into values the database can check and the app can lay out: 24-hour
 "HH:MM" times, weekday numbers (Sunday = 0, as in JavaScript's Date.getDay), and ISO dates.
 Malformed input raises ValueError naming the offending value; nothing is guessed.
+Partial day/time pairs are retained as parsed but remain unscheduled in the application.
 """
 from __future__ import annotations
 
@@ -111,18 +112,13 @@ def parse_meeting(raw: dict[str, Any]) -> dict[str, Any]:
     """Adds start_time, end_time, day_numbers, start_date and end_date (ISO strings) to a meeting.
 
     `raw` uses the importer's keys (time_range, days, location, date_range, meeting_type, instructor,
-    meeting_order); those are returned unchanged for traceability. Times and days must come together:
-    a meeting is either scheduled (both) or has no set time (neither).
+    meeting_order); those are returned unchanged for traceability. Times and days are parsed
+    independently; the app considers a meeting scheduled only when both are present.
     """
     if not isinstance(raw, dict):
         raise ValueError(f"Meeting must be an object, got {raw!r}")
     start_time, end_time = parse_time_range(raw.get("time_range"))
     day_numbers = parse_days(raw.get("days"))
-    if (start_time is None) != (not day_numbers):
-        raise ValueError(
-            f"Meeting has {'days but no times' if day_numbers else 'times but no days'}: "
-            f"time_range={raw.get('time_range')!r}, days={raw.get('days')!r}"
-        )
     start_date, end_date = parse_date_range(raw.get("date_range"))
     return {
         **raw,

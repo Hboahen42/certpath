@@ -47,7 +47,7 @@ describe('formatCompactTime', () => {
 })
 
 describe('formatCatalogMeeting and catalogMeetingLines', () => {
-  it('reads like "MW, 12:30pm - 1:45pm"', () => {
+  it('AC-5.4 reads like "MW, 12:30pm - 1:45pm"', () => {
     expect(formatCatalogMeeting(scheduled('13', '12:30', '13:45'))).toBe('MW, 12:30pm - 1:45pm')
   })
 
@@ -62,6 +62,13 @@ describe('formatCatalogMeeting and catalogMeetingLines', () => {
     expect(catalogMeetingLines({ meetings: [online] })).toEqual(['TBA'])
     expect(catalogMeetingLines({ meetings: [] })).toEqual(['TBA'])
     expect(formatCatalogMeeting(null)).toBe('TBA')
+  })
+
+  it('does not display partial day/time values as a scheduled meeting', () => {
+    const partial = { days: '', startTime: '08:00', endTime: '15:00', location: null }
+    expect(catalogMeetingLines({ meetings: [partial] })).toEqual(['TBA'])
+    expect(catalogMeetingLines({ meetings: [scheduled('2', '09:00', '09:50'), partial] }))
+      .toEqual(['Tu, 9:00am - 9:50am'])
   })
 })
 

@@ -18,7 +18,7 @@ from app.services.meeting_parser import parse_date_range, parse_days, parse_meet
     ("12:00 pm - 1:00 pm", ("12:00", "13:00")),
     ("  9:30 AM-10:45 AM ", ("09:30", "10:45")),
 ])
-def test_time_range_formats(text, expected):
+def test_ac_5_8_time_range_formats(text, expected):
     assert parse_time_range(text) == expected
 
 
@@ -35,7 +35,7 @@ def test_time_range_tba_is_no_set_time(text):
     "0:30 am - 1:00 am",     # hour 0 isn't valid on a 12-hour clock
     "noon",
 ])
-def test_time_range_malformed_raises(text):
+def test_ac_5_9_time_range_malformed_raises(text):
     with pytest.raises(ValueError, match="time"):
         parse_time_range(text)
 
@@ -130,18 +130,34 @@ def test_meeting_online_tba():
     assert parsed["start_date"] == "2027-01-19"
 
 
+def test_meeting_with_times_but_no_days_is_preserved_as_unscheduled():
+    raw = {**LECTURE, "days": ""}
+    parsed = parse_meeting(raw)
+
+    assert (parsed["start_time"], parsed["end_time"], parsed["day_numbers"]) == ("09:30", "10:45", [])
+    assert parsed["time_range"] == raw["time_range"]
+    assert parsed["days"] == ""
+
+
+def test_meeting_with_days_but_no_times_is_preserved_as_unscheduled():
+    raw = {**LECTURE, "time_range": "TBA"}
+    parsed = parse_meeting(raw)
+
+    assert (parsed["start_time"], parsed["end_time"], parsed["day_numbers"]) == (None, None, [4])
+    assert parsed["time_range"] == "TBA"
+    assert parsed["days"] == "R"
+
+
 def test_meeting_without_dates():
     parsed = parse_meeting({**LECTURE, "date_range": None})
     assert (parsed["start_date"], parsed["end_date"]) == (None, None)
 
 
 @pytest.mark.parametrize("changes, message", [
-    ({"days": ""}, "times but no days"),
-    ({"time_range": "TBA"}, "days but no times"),
     ({"time_range": "whenever"}, "Unrecognised time range"),
     ({"days": "MZ"}, "Unknown day letter"),
 ])
-def test_meeting_inconsistent_or_malformed_raises(changes, message):
+def test_meeting_malformed_values_raise(changes, message):
     with pytest.raises(ValueError, match=message):
         parse_meeting({**LECTURE, **changes})
 

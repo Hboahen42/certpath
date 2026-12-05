@@ -2,9 +2,8 @@ const fs = require('fs');
 const path = require('path');
 const { expect } = require('playwright/test');
 
-const subject = 'CY';
-
-const filePath = path.join(__dirname, `../../data/semo_schedule_202720_${subject}.json`);
+// The scraper now exports a whole term (every subject) per file.
+const filePath = path.join(__dirname, '../../data/semo_schedule_202720_ALL.json');
 
 
 const courses = JSON.parse(fs.readFileSync(filePath, 'utf-8'));
@@ -21,8 +20,8 @@ describe('Semo Scraper Data Validation', () =>{
             expect(course.crn).toMatch(/^\d{5}$/);
             expect(course.courseCode).toMatch(/^[A-Z]{2} \d{3}$/);
             expect(course.section.trim()).not.toBe('');
+            // Some sections (internships, independent study) have no meetings at all.
             expect(Array.isArray(course.schedule)).toBe(true);
-            expect(course.schedule.length).toBeGreaterThan(0);
         })
     })
 
@@ -39,7 +38,7 @@ describe('Semo Scraper Data Validation', () =>{
                 expect(meeting.dateRange).toMatch(/^[A-Za-z]{3} \d{1,2}, \d{4} - [A-Za-z]{3} \d{1,2}, \d{4}$/);
                 expect(meeting.type.trim()).not.toBe('');
                 expect(meeting.instructor.trim()).not.toBe('');
-                expect(meeting.days).toMatch(/^[MTWRF]*$/);
+                expect(meeting.days).toMatch(/^[UMTWRFS]*$/); // U = Sunday, S = Saturday
             });
         });
     });
@@ -86,9 +85,14 @@ describe('Semo Scraper Data Validation', () =>{
         });
     });
 
-    test('all course records should belong to CS', () => {
-        courses.forEach(course => {
-            expect(course.courseCode.startsWith(`${subject} `)).toBe(true);
-        });
+    test('the term covers many subjects, CS among them', () => {
+        const subjects = new Set(courses.map(course => course.courseCode.split(' ')[0]));
+        expect(subjects.size).toBeGreaterThan(10);
+        expect(subjects.has('CS')).toBe(true);
+    });
+
+    test('most sections have at least one meeting', () => {
+        const withMeetings = courses.filter(course => course.schedule.length > 0).length;
+        expect(withMeetings / courses.length).toBeGreaterThan(0.95);
     });
 });
