@@ -5,6 +5,6 @@
   "description": "Project-root tools for CertPath: the Supabase CLI (npx supabase ...). The app lives in frontend/ and backend/.",
   "license": "MIT",
   "devDependencies": {
-    "supabase": "^2.122.0"
+    "supabase": "^3.5.0"
   }
 }
