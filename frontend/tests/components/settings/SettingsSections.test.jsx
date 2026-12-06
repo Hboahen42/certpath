@@ -26,7 +26,7 @@ const emailUser = { id: 'user-1', email: 'student@semo.edu', app_metadata: { pro
 const googleUser = { id: 'user-2', email: 'student@gmail.com', app_metadata: { providers: ['google'] } }
 // The app's profile shape (AuthProvider maps the database row to camelCase).
 const PROFILE = { firstName: 'Ada', school: 'Southeast Missouri State University', major: 'Computer Science', careerGoal: 'security' }
-const NEW_PASSWORD = 'a much longer password'
+const NEW_PASSWORD = 'A much longer password 7!'
 
 function Landing() {
   return <p>{useLocation().pathname} page</p>
@@ -115,6 +115,11 @@ describe('Account', () => {
     expect(password).toHaveAccessibleDescription('Use at least 8 characters.')
 
     await user.clear(password)
+    await user.type(password, 'longenough')
+    await user.click(screen.getByRole('button', { name: 'Update password' }))
+    expect(password).toHaveAccessibleDescription('Add an uppercase letter, a number and a symbol (like ! or #).')
+
+    await user.clear(password)
     await user.type(password, NEW_PASSWORD)
     await user.type(confirm, 'something else')
     await user.click(screen.getByRole('button', { name: 'Update password' }))
@@ -127,6 +132,24 @@ describe('Account', () => {
     expect(updatePassword).toHaveBeenCalledWith(NEW_PASSWORD)
     expect(await screen.findByRole('status')).toHaveTextContent('Password updated.')
     expect(password).toHaveValue('')
+  })
+
+  it('AC-1.8 each password box gets an eye button once something is typed', async () => {
+    const { user } = renderWithAuth(<AccountSettings />)
+    const password = screen.getByLabelText('New password')
+    expect(password).toHaveAccessibleDescription('At least 8 characters, with uppercase and lowercase letters, a number and a symbol (like ! or #).')
+    expect(screen.queryByRole('button', { name: 'Show password' })).not.toBeInTheDocument()
+
+    await user.type(password, NEW_PASSWORD)
+    const [toggle] = screen.getAllByRole('button', { name: 'Show password' })
+    expect(screen.getAllByRole('button', { name: 'Show password' })).toHaveLength(1) // confirm box is still empty
+    expect(toggle).toHaveAttribute('aria-controls', 'settings-password')
+    await user.click(toggle)
+    expect(password).toHaveAttribute('type', 'text')
+    expect(screen.getByLabelText('Confirm new password')).toHaveAttribute('type', 'password')
+
+    await user.type(screen.getByLabelText('Confirm new password'), 'a')
+    expect(screen.getAllByRole('button', { name: 'Show password' })).toHaveLength(2)
   })
 
   it('failure case: the server refusing the new password says why', async () => {

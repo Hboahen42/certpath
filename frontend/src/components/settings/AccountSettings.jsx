@@ -2,7 +2,9 @@ import { useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { Loader2, LogOut } from 'lucide-react'
 import FormAlert from '../auth/FormAlert'
-import { MIN_PASSWORD_LENGTH, validateNewPassword } from '../../features/auth/authForms'
+import PasswordRevealButton from '../ui/PasswordRevealButton'
+import { PASSWORD_RULE_HINT, validateNewPassword } from '../../features/auth/authForms'
+import { usePasswordReveal } from '../../hooks/usePasswordReveal'
 import { mapAuthError } from '../../features/auth/authErrors'
 import { signInMethods } from '../../features/settings/account'
 import { useAuth } from '../../hooks/useAuth'
@@ -93,31 +95,25 @@ function ChangePasswordForm() {
       <div className="grid gap-3 sm:grid-cols-2">
         <div>
           <label htmlFor="settings-password" className="app-label">New password</label>
-          <input
+          <PasswordInput
             id="settings-password"
-            type="password"
             value={form.password}
-            onChange={event => setField('password', event.target.value)}
-            autoComplete="new-password"
-            aria-invalid={Boolean(errors.password)}
-            aria-describedby={describedBy('password')}
-            className={FIELD}
+            onChange={value => setField('password', value)}
+            invalid={Boolean(errors.password)}
+            describedBy={describedBy('password')}
           />
           {errors.password
             ? <p id="settings-password-error" className="mt-1 text-footnote text-danger">{errors.password}</p>
-            : <p id="settings-password-hint" className="mt-1 text-footnote text-ink-muted">At least {MIN_PASSWORD_LENGTH} characters.</p>}
+            : <p id="settings-password-hint" className="mt-1 text-footnote text-ink-muted">{PASSWORD_RULE_HINT}</p>}
         </div>
         <div>
           <label htmlFor="settings-confirmPassword" className="app-label">Confirm new password</label>
-          <input
+          <PasswordInput
             id="settings-confirmPassword"
-            type="password"
             value={form.confirmPassword}
-            onChange={event => setField('confirmPassword', event.target.value)}
-            autoComplete="new-password"
-            aria-invalid={Boolean(errors.confirmPassword)}
-            aria-describedby={describedBy('confirmPassword')}
-            className={FIELD}
+            onChange={value => setField('confirmPassword', value)}
+            invalid={Boolean(errors.confirmPassword)}
+            describedBy={describedBy('confirmPassword')}
           />
           {errors.confirmPassword && <p id="settings-confirmPassword-error" className="mt-1 text-footnote text-danger">{errors.confirmPassword}</p>}
         </div>
@@ -129,5 +125,32 @@ function ChangePasswordForm() {
         Update password
       </button>
     </form>
+  )
+}
+
+/** A new-password input with the eye button (shown once something is typed) inside its right edge. */
+function PasswordInput({ id, value, onChange, invalid, describedBy }) {
+  const { hasValue, isRevealed, toggle } = usePasswordReveal(value)
+  return (
+    <div className="relative">
+      <input
+        id={id}
+        type={isRevealed ? 'text' : 'password'}
+        value={value}
+        onChange={event => onChange(event.target.value)}
+        autoComplete="new-password"
+        aria-invalid={invalid}
+        aria-describedby={describedBy}
+        className={`${FIELD} pr-11`}
+      />
+      {hasValue && (
+        <PasswordRevealButton
+          isRevealed={isRevealed}
+          onToggle={toggle}
+          controls={id}
+          className="absolute right-1 top-1/2 h-9 w-9 -translate-y-1/2"
+        />
+      )}
+    </div>
   )
 }

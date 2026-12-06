@@ -99,14 +99,24 @@ describe('SignInPage: expected use', () => {
     expect(signInWithPassword).not.toHaveBeenCalled()
   })
 
-  it('shows and hides the password', async () => {
+  it('AC-1.8 the eye button appears once I type, shows and hides the password, and goes away when emptied', async () => {
     const user = renderAt('/sign-in')
+    expect(screen.queryByRole('button', { name: 'Show password' })).not.toBeInTheDocument()
+
+    await user.type(password(), 'secret')
     const toggle = screen.getByRole('button', { name: 'Show password' })
     expect(password()).toHaveAttribute('type', 'password')
     await user.click(toggle)
     expect(password()).toHaveAttribute('type', 'text')
     expect(toggle).toHaveAttribute('aria-pressed', 'true')
     await user.click(toggle)
+    expect(password()).toHaveAttribute('type', 'password')
+
+    // Edge case: emptying the field hides the button, and the next password typed starts out masked.
+    await user.click(toggle)
+    await user.clear(password())
+    expect(screen.queryByRole('button', { name: 'Show password' })).not.toBeInTheDocument()
+    await user.type(password(), 'x')
     expect(password()).toHaveAttribute('type', 'password')
   })
 

@@ -10,7 +10,7 @@ export const NETWORK_ERROR = "Can't reach CertPath right now. Check your connect
 const MESSAGES = {
   invalid_credentials: 'Email or password is incorrect.',
   email_not_confirmed: 'Confirm your email first. Check your inbox for the link we sent.',
-  weak_password: 'Choose a stronger password: at least 8 characters, not a common one.',
+  weak_password: 'Choose a stronger password: at least 8 characters, with uppercase and lowercase letters, a number and a symbol.',
   same_password: 'Your new password must be different from the old one.',
   over_request_rate_limit: 'Too many attempts. Wait a minute and try again.',
   over_email_send_rate_limit: "We've sent a lot of emails to this address. Wait a few minutes and try again.",
