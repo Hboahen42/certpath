@@ -96,7 +96,7 @@ export default function ForgotPasswordPage() {
           inputMode="email"
           autoCapitalize="none"
           spellCheck={false}
-          placeholder="you@school.edu"
+          placeholder="example@email.com"
           disabled={isSubmitting}
         />
       </form>

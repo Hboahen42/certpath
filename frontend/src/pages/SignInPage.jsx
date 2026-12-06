@@ -108,7 +108,7 @@ export default function SignInPage() {
           inputMode="email"
           autoCapitalize="none"
           spellCheck={false}
-          placeholder="you@school.edu"
+          placeholder="example@email.com"
           disabled={isBusy}
         />
         <FlowField
