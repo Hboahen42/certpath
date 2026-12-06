@@ -214,6 +214,18 @@ Run: `cd frontend && npm test` · `cd backend && .venv/Scripts/python.exe -m pyt
 - Then it doesn't count as a drag, so the click goes through to the class
 - Test: `hooks/useDragToScroll.test.js`
 
+**AC-4.7 The pill leads back to my semester when I'm outside it**
+- Given Spring 2027 is my only semester and today is December 5, 2026
+- When I press Today (the calendar shows Nov 29 – Dec 5, and there are no semester buttons)
+- Then the floating pill reads "Spring 2027 →" and glides back to the semester; inside the semester it offers Today again. When today falls inside the semester, Today is offered instead (it leads back too)
+- Tests: `features/schedule/calendarShortcut.test.js`, `components/calendar/CalendarSemesterReturn.test.jsx`
+
+**AC-4.8 Picking the selected semester again takes me back to it**
+- Given Spring 2027 is selected and I scrolled or pressed Today away from it
+- When I pick Spring 2027 again in the semester menu
+- Then the calendar glides back to Spring 2027
+- Tests: `components/calendar/CalendarSemesterReturn.test.jsx`, `components/semesters/SemesterSelector.test.jsx`
+
 ---
 
 ## F5 SEMO catalog search

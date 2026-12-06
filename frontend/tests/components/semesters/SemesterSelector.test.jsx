@@ -56,6 +56,14 @@ describe('SemesterSelector: mouse use', () => {
     expect(trigger()).toHaveFocus()
   })
 
+  it('AC-4.8 picking the semester that is already selected still reports it (the page uses it to go back there)', async () => {
+    const { user, onSelectSemester } = renderSelector()
+    await user.click(trigger())
+    await user.click(item('Spring 2027'))
+    expect(onSelectSemester).toHaveBeenCalledWith('spring')
+    expect(screen.queryByRole('menu')).not.toBeInTheDocument()
+  })
+
   it('offers Add semester and Delete <selected semester>', async () => {
     const { user, onAddSemester, onDeleteSemester } = renderSelector()
     await user.click(trigger())

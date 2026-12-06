@@ -108,6 +108,10 @@ export default function SchedulePage() {
     rememberSelectedSemester(id)
   }, [])
 
+  // Picking the semester that's already selected from the menu takes the calendar back to it (for example after
+  // pressing Today moved the view outside that semester). Calendar watches this counter.
+  const [semesterReturnRequest, setSemesterReturnRequest] = useState(0)
+
   const openAddClass = () => {
     setEditingCourse(null)
     setAddClassKey(key => key + 1)
@@ -232,7 +236,7 @@ export default function SchedulePage() {
               semesters={semesters}
               selectedSemester={selectedSemester}
               semesterCreditsById={semesterCreditsById}
-              onSelectSemester={selectSemester}
+              onSelectSemester={(id) => (id === selectedSemester ? setSemesterReturnRequest(count => count + 1) : selectSemester(id))}
               onAddSemester={() => openSemesterSheet()}
               onDeleteSemester={askToDeleteSemester}
             />
@@ -268,6 +272,7 @@ export default function SchedulePage() {
               showConflictHighlights={showConflictHighlights}
               onToggleConflictHighlights={toggleConflictHighlights}
               showFullDay={showFullDay}
+              returnToSemesterRequest={semesterReturnRequest}
               selectedCourse={selectedCourse}
               onSelectCourse={setSelectedCourse}
               now={now}

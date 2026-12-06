@@ -366,6 +366,12 @@ five steps, one at a time:
 
 ## Discovered During Work
 
+- [x] Bug from a tester (2026-12-05): with only Spring 2027 planned, pressing Today (December) left no way back to
+  the semester: the toolbar only offers adjacent semesters, December belongs to no semester so the selection didn't
+  change, re-picking the same semester did nothing, and the upcoming-semester pill had been removed. Fix: the pill
+  offers the selected semester whenever the visible days are outside it (AC-4.7), and re-picking the selected semester
+  in the menu glides back to it (AC-4.8). The glide timeout moved into an effect so a glide can start while rendering.
+  Jest 534 passed, lint 0, build ok; browser check against the local stack at 1440 and 390 wide (test account deleted).
 - [x] GitHub link in Settings > About (2026-12-05, user request): "Open source" note (MIT; bug reports, pull requests,
   forks welcome) with "View CertPath on GitHub" opening the repo in a new tab (AC-12.13). Cloud migrations checked
   with `supabase migration list --linked`: all 12 already applied, no db push needed.

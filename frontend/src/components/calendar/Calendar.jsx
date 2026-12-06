@@ -49,6 +49,8 @@ function SemesterJumpButton({ semester, direction, onSelect, showName = false })
  * a semester (see glideToSemester) and select it through onAutoSelectSemester on arrival.
  * semesters / onAutoSelectSemester: scrolling past the selected semester's dates selects the semester
  * that covers the visible days (see findSemesterForRange); that switch doesn't move the calendar.
+ * returnToSemesterRequest: a number the page increases to bring the calendar back to the selected semester
+ * (the student picked the semester that was already selected from the semester menu).
  */
 export default function Calendar({
   courses = [],
@@ -62,6 +64,7 @@ export default function Calendar({
   showConflictHighlights = true,
   onToggleConflictHighlights,
   showFullDay = false,
+  returnToSemesterRequest = 0,
 }) {
   const {
     view,
@@ -81,13 +84,19 @@ export default function Calendar({
   )
   // Floating "Today" pill, shown only when today is off screen and scrolling has stopped.
   const isScrollIdle = useScrollIdle()
-  const shortcut = pickCalendarShortcut({ visibleRange, today: now })
-
   const hasSemesterJumps = Boolean(onSelectSemester && (previousSemester || nextSemester))
+  const selectedSemesterEntry = semesters.find(semester => semester.id === selectedSemester) ?? null
   const semesterRange = useMemo(
-    () => semesterDateRange(semesters.find(semester => semester.id === selectedSemester), semesterCourses),
-    [semesters, selectedSemester, semesterCourses]
+    () => semesterDateRange(selectedSemesterEntry, semesterCourses),
+    [selectedSemesterEntry, semesterCourses]
   )
+  // The pill offers "Today", or the selected semester when the visible weeks are outside it (e.g. after pressing
+  // Today with only Spring 2027 planned in December).
+  const shortcut = pickCalendarShortcut({
+    visibleRange,
+    today: now,
+    selected: onSelectSemester && selectedSemesterEntry ? { semester: selectedSemesterEntry, range: semesterRange } : null,
+  })
 
   // Where the grid should scroll to. On first load the grid already starts at today, so only jump
   // when the selected semester is entirely in the future or past (e.g. Spring 2027 while it's November).
@@ -99,21 +108,30 @@ export default function Calendar({
   // selecting it first and jumping. The semester is selected on arrival (or on the way, by the usual
   // scroll-based switch) without a second jump. Cleared after a while if the glide was interrupted.
   const [glideTarget, setGlideTarget] = useState(null) // { semesterId, date }
-  const glideTimerRef = useRef(null)
-  useEffect(() => () => clearTimeout(glideTimerRef.current), [])
+  useEffect(() => {
+    if (!glideTarget) return undefined
+    const timer = setTimeout(() => setGlideTarget(null), GLIDE_TIMEOUT_MS)
+    return () => clearTimeout(timer)
+  }, [glideTarget])
+  // Only sets state, so it can also run while rendering (see returnToSemesterRequest below).
   const glideToSemester = (semesterId) => {
     const semester = semesters.find(entry => entry.id === semesterId)
     if (!semester) return
     const own = courses.filter(course => course.semester === semesterId)
     const target = getSemesterJumpTarget(own, now, semesterDateRange(semester, own))
     setGlideTarget({ semesterId, date: target.date })
-    clearTimeout(glideTimerRef.current)
-    glideTimerRef.current = setTimeout(() => setGlideTarget(null), GLIDE_TIMEOUT_MS)
     requestJump(target.date, true)
   }
 
   const requestJump = (date, smooth) => {
     setJumpRequest(previous => ({ id: (previous?.id ?? 0) + 1, date, smooth }))
+  }
+
+  // The page asked to go back to the selected semester (picked again from the semester menu): glide there.
+  const [seenReturnRequest, setSeenReturnRequest] = useState(returnToSemesterRequest)
+  if (returnToSemesterRequest !== seenReturnRequest) {
+    setSeenReturnRequest(returnToSemesterRequest)
+    glideToSemester(selectedSemester)
   }
 
   // Switching semesters: go to today if it falls inside the semester, otherwise to its first class.
@@ -282,7 +300,7 @@ export default function Calendar({
         showFullDay={showFullDay}
       />
       {shortcut && isScrollIdle && (
-        <CalendarShortcut shortcut={shortcut} onToday={() => requestJump(now, true)} />
+        <CalendarShortcut shortcut={shortcut} onToday={() => requestJump(now, true)} onSemester={glideToSemester} />
       )}
     </section>
   )
