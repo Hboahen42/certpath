@@ -77,6 +77,11 @@ Next actions:
 
 ## Backlog
 
+- [ ] Next version (user decision, 2026-12-05): in-app feedback form. Plan: "Send feedback" in the avatar menu and a
+  Settings card; Bug / Idea / Something's confusing / Other + message + optional contact checkbox; page, screen size,
+  theme attached; `feedback` table students can insert into but never read (RLS + pgTAP), ~5 per hour; read in the
+  Supabase dashboard, optional webhook to email/Discord later. Then 👍 / 👎 on certification cards. See SPEC.md
+  "Next version". Priority: next version.
 - [ ] Future setting (user request, 2026-11-12): "Show full day" toggle in Settings -> passes `showFullDay` to `CalendarGrid` (midnight–midnight grid; the first scroll position also keeps the current time visible). Store the preference per student (localStorage first; a profile/settings row once Supabase Auth exists). Note: on the default grid, classes starting before 6 AM or ending after 11 PM are clipped. Priority: Low. Related: Settings page (ProfileMenu "Settings" item, PRP Task 6.5).
 - [ ] Follow-up: mobile Agenda/"Today" list view; seasonal greetings (finals, registration).
 - [ ] Deployment (Phase 5): production environment configuration, deploy frontend and backend, verify.
@@ -361,6 +366,20 @@ five steps, one at a time:
 
 ## Discovered During Work
 
+- [x] GitHub link in Settings > About (2026-12-05, user request): "Open source" note (MIT; bug reports, pull requests,
+  forks welcome) with "View CertPath on GitHub" opening the repo in a new tab (AC-12.13). Cloud migrations checked
+  with `supabase migration list --linked`: all 12 already applied, no db push needed.
+- [x] Password rules and show-password button (2026-12-05, user request). New passwords (sign-up, reset, Settings) need
+  8+ characters with an uppercase letter, a lowercase letter, a number and a symbol, using Supabase's own character
+  groups (A-Z, a-z, 0-9, `PASSWORD_SYMBOLS`); the error names what is missing (AC-1.7). Sign-in doesn't check
+  the rules, so older passwords still work. Shared `PASSWORD_RULE_HINT` under every new-password box. Eye button
+  (`components/ui/PasswordRevealButton.jsx` + `hooks/usePasswordReveal.js`) appears once something is typed, in
+  Settings and in TextRow/FlowField (sign-in, sign-up, reset); emptying the box hides it again (AC-1.8).
+  `supabase/config.toml`: `password_requirements = "lower_upper_letters_digits_symbols"`. Checked against the local
+  stack: app and Supabase agree on 39 passwords (every symbol, €, accents); test accounts deleted afterwards.
+  Jest 524 passed, lint 0, build ok; browser check of Settings at 1280 and 390 wide.
+- [ ] Open: set Password requirements to "Lowercase, uppercase letters, digits and symbols" on the Supabase Cloud
+  project (Authentication -> Providers -> Email); config.toml only covers the local stack.
 - [x] Dependabot alerts (2026-12-05, user request): 11 open, all dev-only (ESLint/Jest); `npm audit --omit=dev` = 0.
   `npm audit fix` (no --force) in frontend: cross-spawn 7.0.6 -> 7.1.2, eslint 10.14 -> 10.16 (lockfile only),
   closing the critical/high cross-spawn alerts (#9, #11, #12). Added `.github/dependabot.yml` (npm frontend, scraper,

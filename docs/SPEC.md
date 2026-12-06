@@ -32,6 +32,11 @@ catalog, CertPath paying for AI use (each student brings their own key), company
 certification advice, a native mobile app, notifications, account export, and deployment to a public server (the demo runs on
 localhost against Supabase Cloud).
 
+## Next version (ideas, not planned yet)
+- **In-app feedback**: a "Send feedback" sheet (Bug / Idea / Something's confusing / Other, a message, optional
+  "you can email me") saved to a `feedback` table that students can add to but not read (RLS, pgTAP-tested), with
+  the page, screen size and theme attached. Later: a 👍 / 👎 on each certification card to rate recommendations
+
 ## Business rules
 - A semester is a season (Spring, Summer, Fall) plus a year, named "{Season} {year}". One per term per student.
 - Course codes are 2 letters + 3 digits, stored in upper case. The same code can't be added twice to one semester, in any letter case; it can in another semester.

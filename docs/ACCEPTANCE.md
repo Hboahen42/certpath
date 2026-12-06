@@ -36,8 +36,8 @@ Run: `cd frontend && npm test` · `cd backend && .venv/Scripts/python.exe -m pyt
 
 **AC-1.5 New passwords and names follow the length rules**
 - Given I am creating an account
-- When the password is 8 characters, only spaces, or over 72 bytes, or the first name is 41 characters
-- Then 8 characters is accepted; spaces-only, the 72+ byte password and the 41-character name are rejected
+- When the password is 8 characters (`Abc123!?`), 7 characters, only spaces, or over 72 bytes, or the first name is 41 characters
+- Then 8 characters is accepted; 7 characters, spaces-only, the 72+ byte password and the 41-character name are rejected
 - Test: `features/auth/auth.test.js`
 
 **AC-1.6 An old onboarding draft is dropped**
@@ -45,6 +45,18 @@ Run: `cd frontend && npm test` · `cd backend && .venv/Scripts/python.exe -m pyt
 - When the app reads the draft
 - Then it is ignored (as are unknown fields and non-text values)
 - Test: `features/onboarding/onboardingDraft.test.js`
+
+**AC-1.7 A new password needs uppercase and lowercase letters, a number and a symbol**
+- Given I am choosing a password (sign-up, reset or Settings)
+- When it is `Password1`, `password1!`, `PASSWORD1!`, `Password!` or `Pa55word!`
+- Then I see "Add a symbol (like ! or #).", "Add an uppercase letter.", "Add a lowercase letter." and "Add a number." for the first four, and `Pa55word!` is accepted. Only Supabase's own character groups count (A–Z, a–z, 0–9 and `!@#$%^&*()_+-=[]{};'\:"|<>?,./`~`), so the app and the server (`password_requirements = "lower_upper_letters_digits_symbols"`) always agree. Signing in never checks these rules, so older passwords still work
+- Test: `features/auth/auth.test.js`
+
+**AC-1.8 An eye button shows the password once I start typing**
+- Given a password box is empty
+- When I type into it
+- Then an eye button appears; pressing it shows the password and pressing again hides it. Emptying the box removes the button and the next password starts hidden
+- Tests: `components/auth/SignInPage.test.jsx`, `components/settings/SettingsSections.test.jsx`
 
 ---
 
@@ -554,8 +566,8 @@ Run: `cd frontend && npm test` · `cd backend && .venv/Scripts/python.exe -m pyt
 
 **AC-12.2 I can change my password after it's checked**
 - Given I sign in with email and password
-- When I enter "short", then two passwords that differ, then a valid matching pair
-- Then I see "Use at least 8 characters.", then "Passwords don't match.", and finally "Password updated." with the fields cleared
+- When I enter "short", then "longenough", then two passwords that differ, then a valid matching pair
+- Then I see "Use at least 8 characters.", then "Add an uppercase letter, a number and a symbol (like ! or #).", then "Passwords don't match.", and finally "Password updated." with the fields cleared
 - Test: `components/settings/SettingsSections.test.jsx`
 
 **AC-12.3 Only email accounts can change a password here**
@@ -617,6 +629,12 @@ Run: `cd frontend && npm test` · `cd backend && .venv/Scripts/python.exe -m pyt
 - When I scroll the cards so the Calendar card reaches the top (or to the very bottom)
 - Then "Calendar" is bold in the section list (at the bottom: "Delete account", unless I just picked another section)
 - Test: `features/settings/settings.test.js`
+
+**AC-12.13 About links to the open-source repository**
+- Given I open Settings > About CertPath
+- When I look for a way to contribute
+- Then "View CertPath on GitHub" links to https://github.com/Hboahen42/certpath, opens in a new tab (with `noopener noreferrer`) and says so to screen readers, next to a note inviting bug reports, pull requests and forks (MIT license)
+- Test: `components/settings/SettingsPage.test.jsx`
 
 ---
 
