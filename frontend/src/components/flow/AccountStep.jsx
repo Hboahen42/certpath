@@ -156,7 +156,7 @@ export default function AccountStep({ form, progress, onBack, returnTo, titleRef
           inputMode="email"
           autoCapitalize="none"
           spellCheck={false}
-          placeholder="you@school.edu"
+          placeholder="example@email.com"
           disabled={isBusy}
         />
         <FlowField
