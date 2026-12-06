@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| Status | Planned, not started. Nothing is deployed yet; the demo runs on localhost against Supabase Cloud |
+| Status | In progress (2026-12-05). Frontend live at https://certpath-xi.vercel.app; backend on Render. The unticked boxes below are what's left |
 | Owners | Humphrey Boahen, Nazha Hossain |
 | Written | 2026-12-05 |
 | Scope change | `docs/SPEC.md` lists "deployment to a public server" under **Won't**. Move it to Should (or note it as post-course work) before starting |
@@ -47,9 +47,9 @@ and lock move to shared storage (Postgres or Redis).
 
 ## 2. Prerequisites
 
-- [ ] Accounts: Vercel and Render, both signed in with GitHub and given access to `Hboahen42/certpath`
-- [ ] All Supabase migrations pushed to the cloud project (`npx supabase migration list` shows no pending ones)
-- [ ] CI is green on `main` (README badge)
+- [x] Accounts: Vercel and Render, both signed in with GitHub and given access to `Hboahen42/certpath`
+- [x] All Supabase migrations pushed to the cloud project (`npx supabase migration list` shows no pending ones)
+- [x] CI is green on `main` (README badge)
 - [ ] The **current** `CERTPATH_KEY_ENCRYPTION_KEYS` value from the backend `.env` that talks to Supabase Cloud is
       at hand. A new key makes every saved student AI key unreadable
 - [ ] The Supabase Cloud publishable key and secret key (dashboard → Project Settings → API keys)
@@ -93,7 +93,7 @@ Environment variables (Render → Environment). **None of these go in the fronte
 | `SUPABASE_URL` | Supabase Cloud project URL | Yes |
 | `SUPABASE_PUBLISHABLE_KEY` | Supabase Cloud publishable key | Yes |
 | `CERTPATH_KEY_ENCRYPTION_KEYS` | The existing key (see Prerequisites) | Yes |
-| `ALLOWED_ORIGINS` | `https://<vercel-domain>` (set after Step 2; temporarily a placeholder) | Yes |
+| `ALLOWED_ORIGINS` | `https://certpath-xi.vercel.app` (the Vercel address from Step 2) | Yes |
 | `SUPABASE_SECRET_KEY` | Supabase Cloud secret key (`sb_secret_...`) | For delete account and shared research |
 | `ANTHROPIC_MODEL`, `OPENAI_MODEL`, `*_RESEARCH_MODEL` | Only to override the defaults | No |
 
@@ -125,14 +125,14 @@ are public by design: only publishable values here.
 
 ### Step 3: Connect the pieces
 
-- [ ] **Render:** set `ALLOWED_ORIGINS` to the exact production URL, e.g. `https://certpath.vercel.app` (scheme, no
+- [x] **Render:** set `ALLOWED_ORIGINS` to the exact production URL, `https://certpath-xi.vercel.app` (scheme, no
       trailing slash). Render restarts the service. A mismatch makes every backend call fail with a CORS error
-- [ ] **Supabase** (Authentication → URL Configuration):
-  - Site URL: `https://<vercel-domain>`
-  - Redirect URLs: add `https://<vercel-domain>/auth/callback` and `https://<vercel-domain>/update-password`
+- [x] **Supabase** (Authentication → URL Configuration):
+  - Site URL: `https://certpath-xi.vercel.app`
+  - Redirect URLs: add `https://certpath-xi.vercel.app/auth/callback` and `https://certpath-xi.vercel.app/update-password`
     (`frontend/src/services/authService.js` sends sign-up, magic-link, Google and password-reset links there).
     Keep the `localhost:5173` entries for local development
-- [ ] **Google Cloud console** (OAuth client): the authorized redirect URI stays Supabase's callback. Add the Vercel
+- [x] **Google Cloud console** (OAuth client): the authorized redirect URI stays Supabase's callback. Add the Vercel
       domain to authorized JavaScript origins only if Google asks for it
 - [ ] **Supabase email templates:** confirm they use `{{ .RedirectTo }}` / Site URL, so links point at Vercel and not
       localhost
@@ -141,9 +141,9 @@ are public by design: only publishable values here.
 
 Use a throwaway account. Tick every line before calling the deployment done:
 
-- [ ] Open the Vercel URL; refresh on `/settings` (no 404)
-- [ ] Sign up with email; the confirmation link opens `/auth/callback` on Vercel and finishes onboarding
-- [ ] Sign in with Google
+- [x] Open the Vercel URL; refresh on `/settings` (no 404)
+- [x] Sign up with email; the confirmation link opens `/auth/callback` on Vercel and finishes onboarding
+- [x] Sign in with Google
 - [ ] Forgot password: the email link opens `/update-password` and the new password works
 - [ ] Add a semester, search the SEMO catalog, add a section, add a class by hand, remove a class
 - [ ] Save an AI key in Settings → AI assistant (backend reachable, no CORS error in the browser console)
