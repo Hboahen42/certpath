@@ -50,6 +50,16 @@ describe('Settings page', () => {
     expect(screen.getByText(/doesn't enroll you/)).toBeInTheDocument()
   })
 
+  it('AC-12.13 About links to the open-source repository in a new tab', () => {
+    renderAt('/settings')
+    const link = screen.getByRole('link', { name: /View CertPath on GitHub/ })
+    expect(link).toHaveAttribute('href', 'https://github.com/Hboahen42/certpath')
+    expect(link).toHaveAttribute('target', '_blank')
+    expect(link).toHaveAttribute('rel', 'noopener noreferrer')
+    expect(link).toHaveAccessibleName('View CertPath on GitHub (opens in a new tab)')
+    expect(screen.getByText(/fork it to build your own version/)).toBeInTheDocument()
+  })
+
   it('AC-12.10 a link from Certifications lands on the AI assistant section with a way back', async () => {
     const user = renderAt({ pathname: '/settings', hash: '#ai', state: { from: '/certifications' } })
     expect(screen.getByRole('heading', { name: 'AI assistant' })).toHaveFocus()

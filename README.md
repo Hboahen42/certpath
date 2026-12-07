@@ -317,6 +317,10 @@ The badge at the top shows the latest result on `main`. Four jobs run in paralle
 No secrets are needed: unit tests mock Supabase and the AI providers, and the database job uses the local stack's
 standard demo keys, never Supabase Cloud. Click the badge to see each run's logs.
 
+Dependabot (`.github/dependabot.yml`) checks the frontend, scraper, root and backend dependencies and the CI actions
+every week (actions monthly) and opens pull requests: minor and patch updates grouped per folder, major versions on
+their own. Security fixes arrive as soon as an advisory is published. CI tests every one of these pull requests.
+
 ## Project workflow
 
 This repo uses the Context Engineering PRP workflow (`/generate-prp`, `/execute-prp`); project rules

@@ -5,7 +5,7 @@ import FlowScreen from './FlowScreen'
 import FlowField from './FlowField'
 import FormAlert from '../auth/FormAlert'
 import ProviderButtons from '../auth/ProviderButtons'
-import { MIN_PASSWORD_LENGTH, firstErrorField, normalizeEmail, validateAccount } from '../../features/auth/authForms'
+import { PASSWORD_RULE_HINT, firstErrorField, normalizeEmail, validateAccount } from '../../features/auth/authForms'
 import { mapAuthError } from '../../features/auth/authErrors'
 import { saveReturnTo } from '../../features/auth/returnTo'
 import { getBrowserStorage } from '../../features/greeting/greetingSession'
@@ -156,7 +156,7 @@ export default function AccountStep({ form, progress, onBack, returnTo, titleRef
           inputMode="email"
           autoCapitalize="none"
           spellCheck={false}
-          placeholder="you@school.edu"
+          placeholder="example@email.com"
           disabled={isBusy}
         />
         <FlowField
@@ -166,7 +166,7 @@ export default function AccountStep({ form, progress, onBack, returnTo, titleRef
           value={fields.password}
           onChange={value => setField('password', value)}
           error={errors.password}
-          hint={`At least ${MIN_PASSWORD_LENGTH} characters.`}
+          hint={PASSWORD_RULE_HINT}
           autoComplete="new-password"
           placeholder="Create a password"
           disabled={isBusy}

@@ -5,7 +5,7 @@ import FlowScreen from '../components/flow/FlowScreen'
 import FlowField from '../components/flow/FlowField'
 import FormAlert from '../components/auth/FormAlert'
 import { LoadingScreen } from '../components/ui/StatusScreen'
-import { MIN_PASSWORD_LENGTH, firstErrorField, validateNewPassword } from '../features/auth/authForms'
+import { PASSWORD_RULE_HINT, firstErrorField, validateNewPassword } from '../features/auth/authForms'
 import { mapAuthError } from '../features/auth/authErrors'
 import { useAuth } from '../hooks/useAuth'
 import { updatePassword } from '../services/authService'
@@ -104,7 +104,7 @@ export default function UpdatePasswordPage() {
           value={form.password}
           onChange={value => setField('password', value)}
           error={errors.password}
-          hint={`At least ${MIN_PASSWORD_LENGTH} characters.`}
+          hint={PASSWORD_RULE_HINT}
           autoComplete="new-password"
           disabled={isSubmitting}
         />

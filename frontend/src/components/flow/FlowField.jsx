@@ -1,8 +1,8 @@
-import { useState } from 'react'
-import { Eye, EyeOff } from 'lucide-react'
+import PasswordRevealButton from '../ui/PasswordRevealButton'
+import { usePasswordReveal } from '../../hooks/usePasswordReveal'
 
 /**
- * Large labelled text field (56px) for the flow screens. type="password" adds a show/hide button.
+ * Large labelled text field (56px) for the flow screens. type="password" adds a show/hide button once something is typed.
  *   error  Message shown under the field (and wired to aria-describedby / aria-invalid).
  *   hint   Helper text shown when there's no error.
  *   trailing  Optional element under the field on the right (e.g. "Forgot password?").
@@ -10,8 +10,8 @@ import { Eye, EyeOff } from 'lucide-react'
 export default function FlowField({
   id, label, value, onChange, type = 'text', error, hint, trailing = null, inputRef, ...inputProps
 }) {
-  const [isRevealed, setIsRevealed] = useState(false)
   const isPassword = type === 'password'
+  const { hasValue, isRevealed, toggle } = usePasswordReveal(value)
   const describedBy = error ? `${id}-error` : hint ? `${id}-hint` : undefined
 
   return (
@@ -35,17 +35,8 @@ export default function FlowField({
           className="h-full min-w-0 flex-1 bg-transparent pr-2 text-[1.0625rem] text-ink outline-none placeholder:text-ink-faint"
           {...inputProps}
         />
-        {isPassword && (
-          <button
-            type="button"
-            onClick={() => setIsRevealed(revealed => !revealed)}
-            aria-label="Show password"
-            aria-pressed={isRevealed}
-            aria-controls={id}
-            className="pressable flex h-10 w-10 shrink-0 items-center justify-center rounded-full text-ink-muted hover:bg-fill hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent"
-          >
-            {isRevealed ? <EyeOff size={19} aria-hidden="true" /> : <Eye size={19} aria-hidden="true" />}
-          </button>
+        {isPassword && hasValue && (
+          <PasswordRevealButton isRevealed={isRevealed} onToggle={toggle} controls={id} size={19} className="h-10 w-10" />
         )}
       </div>
       {(error || hint || trailing) && (

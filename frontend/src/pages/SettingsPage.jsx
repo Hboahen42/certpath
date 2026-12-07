@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { Link, useLocation, useNavigate } from 'react-router-dom'
-import { ArrowLeft, Bot, CalendarDays, Info, Palette, Settings, Trash2, UserCircle, UserCog } from 'lucide-react'
+import { ArrowLeft, Bot, CalendarDays, ExternalLink, GitFork, Info, Palette, Settings, Trash2, UserCircle, UserCog } from 'lucide-react'
 import SettingsSection from '../components/settings/SettingsSection'
 import ProfileSettings from '../components/settings/ProfileSettings'
 import AccountSettings from '../components/settings/AccountSettings'
@@ -8,6 +8,9 @@ import AiSettings from '../components/settings/AiSettings'
 import { AppearanceSettings, CalendarSettings } from '../components/settings/PreferenceSettings'
 import DeleteAccount from '../components/settings/DeleteAccount'
 import { pickActiveSection } from '../features/settings/sectionSpy'
+
+// The public repository: anyone can report issues, contribute or fork it (MIT license).
+const REPOSITORY_URL = 'https://github.com/Hboahen42/certpath'
 
 const SECTIONS = [
   { id: 'profile', label: 'Profile' },
@@ -164,6 +167,26 @@ export default function SettingsPage() {
                     <li>AI suggestions are a starting point, not academic advice. Check with the certification provider and your advisor.</li>
                   </ul>
                   <p className="text-footnote text-ink-muted">Built by Humphrey Boahen and Nazha Hossain for CS445 Software Engineering.</p>
+                  <div className="mt-4 rounded-row border border-line bg-fill/40 p-4">
+                    <p className="flex items-center gap-2 font-semibold text-ink">
+                      <GitFork size={16} aria-hidden="true" className="text-accent" />
+                      Open source
+                    </p>
+                    <p className="mt-1 text-footnote text-ink-muted">
+                      CertPath&apos;s code is on GitHub under the MIT license. Report a bug, suggest an improvement, send a
+                      pull request, or fork it to build your own version.
+                    </p>
+                    <a
+                      href={REPOSITORY_URL}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="mt-3 inline-flex items-center gap-1.5 rounded-row text-footnote font-semibold text-accent underline-offset-2 hover:underline"
+                    >
+                      View CertPath on GitHub
+                      <ExternalLink size={14} aria-hidden="true" />
+                      <span className="sr-only">(opens in a new tab)</span>
+                    </a>
+                  </div>
                 </div>
               </SettingsSection>
               <SettingsSection id="delete" title="Delete account" icon={Trash2} tone="danger">

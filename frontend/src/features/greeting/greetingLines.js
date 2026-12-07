@@ -80,7 +80,7 @@ export const POOL_LINES = [
   { id: 'pool-snack', greeting: 'Hey {name}, grab a snack', greetingAnon: 'Grab a snack', subtitle: 'This is the fun kind of planning. Promise.' },
   { id: 'pool-vibes', greeting: 'Good vibes only, {name}', greetingAnon: 'Good vibes only', subtitle: 'And zero overlapping classes.' },
   { id: 'pool-boss', greeting: 'Boss move, {name}', greetingAnon: 'Boss move', subtitle: 'Planning ahead is basically a superpower.' },
-  { id: 'pool-hq', greeting: 'Welcome to HQ, {name}', greetingAnon: 'Welcome to HQ', subtitle: 'Mission: graduate. Status: in progress.' },
+  { id: 'pool-hq', greeting: 'Welcome, Agent {name}', greetingAnon: 'Welcome to HQ', subtitle: 'Mission: graduate. Status: in progress.' },
   { id: 'pool-ontrack', greeting: 'On track, {name}', greetingAnon: 'On track', subtitle: 'Little plans, big diploma.' },
   { id: 'pool-scholar', greeting: 'Hey there, {name}', greetingAnon: 'Hey there, scholar', subtitle: "Let's make this semester a good one." },
   { id: 'pool-again', greeting: "Oh, it's you again, {name}", greetingAnon: "Oh, it's you again", subtitle: 'The best kind of regular.' },

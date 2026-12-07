@@ -3,7 +3,10 @@ import { GENERIC_ERROR, NETWORK_ERROR, mapAuthError, mapCallbackError } from '..
 import { parseEnabledProviders } from '../../../src/features/auth/authProviders'
 import { RETURN_TO_KEY, consumeReturnTo, sanitizeReturnTo, saveReturnTo } from '../../../src/features/auth/returnTo'
 import {
+  PASSWORD_RULE_HINT,
+  PASSWORD_SYMBOLS,
   firstErrorField,
+  missingPasswordKinds,
   normalizeEmail,
   validateEmailOnly,
   validateNewPassword,
@@ -105,7 +108,7 @@ describe('returnTo', () => {
 
 describe('auth form validation', () => {
   it('accepts a valid sign-up', () => {
-    expect(validateSignUp({ firstName: ' Ada ', email: 'Ada@Example.edu ', password: 'correct horse' })).toEqual({})
+    expect(validateSignUp({ firstName: ' Ada ', email: 'Ada@Example.edu ', password: 'Correct horse 9!' })).toEqual({})
     expect(normalizeEmail('  Ada@Example.EDU ')).toBe('ada@example.edu')
   })
 
@@ -121,10 +124,32 @@ describe('auth form validation', () => {
   })
 
   it('AC-1.5 edge cases: 8 characters is enough, spaces-only and >72-byte passwords are not, 41-character names are too long', () => {
-    expect(validateSignUp({ firstName: 'A', email: 'a@b.co', password: '12345678' })).toEqual({})
+    expect(validateSignUp({ firstName: 'A', email: 'a@b.co', password: 'Abc123!?' })).toEqual({})
+    expect(validateSignUp({ firstName: 'A', email: 'a@b.co', password: 'Ab12!?x' }).password).toBe('Use at least 8 characters.')
     expect(validateSignUp({ firstName: 'A', email: 'a@b.co', password: '         ' }).password).toMatch(/only spaces/)
-    expect(validateSignUp({ firstName: 'A', email: 'a@b.co', password: 'é'.repeat(37) }).password).toMatch(/too long/)
-    expect(validateSignUp({ firstName: 'A'.repeat(41), email: 'a@b.co', password: '12345678' }).firstName).toMatch(/under 41/)
+    expect(validateSignUp({ firstName: 'A', email: 'a@b.co', password: `${'é'.repeat(36)}1!` }).password).toMatch(/too long/)
+    expect(validateSignUp({ firstName: 'A'.repeat(41), email: 'a@b.co', password: 'Abc123!?' }).firstName).toMatch(/under 41/)
+  })
+
+  it('AC-1.7 a new password needs uppercase and lowercase letters, a number and a symbol, and says which are missing', () => {
+    const passwordError = password => validateNewPassword({ password, confirmPassword: password }).password
+    expect(passwordError('Password1')).toBe('Add a symbol (like ! or #).')
+    expect(passwordError('password1!')).toBe('Add an uppercase letter.')
+    expect(passwordError('PASSWORD1!')).toBe('Add a lowercase letter.')
+    expect(passwordError('Password!')).toBe('Add a number.')
+    expect(passwordError('longenough')).toBe('Add an uppercase letter, a number and a symbol (like ! or #).')
+    expect(passwordError('12345678')).toBe('Add an uppercase letter, a lowercase letter and a symbol (like ! or #).')
+    expect(passwordError('Pa55word!')).toBeUndefined()
+  })
+
+  it('AC-1.7 edge cases: only the symbols and letters Supabase counts, and spaces are not symbols', () => {
+    expect(missingPasswordKinds('Straße12!')).toEqual([])
+    expect(missingPasswordKinds('Pass word 12')).toEqual(['a symbol (like ! or #)'])
+    expect(missingPasswordKinds('Passwort12€')).toEqual(['a symbol (like ! or #)']) // € isn't in Supabase's list
+    expect(missingPasswordKinds('ÉÈÀéèà12!')).toEqual(['an uppercase letter', 'a lowercase letter']) // accents don't count
+    for (const symbol of PASSWORD_SYMBOLS) expect(missingPasswordKinds(`Abc1${symbol}`)).toEqual([])
+    expect(missingPasswordKinds(undefined)).toHaveLength(4)
+    expect(PASSWORD_RULE_HINT).toBe('At least 8 characters, with uppercase and lowercase letters, a number and a symbol (like ! or #).')
   })
 
   it('sign-in only needs a valid email and any password', () => {
@@ -133,8 +158,8 @@ describe('auth form validation', () => {
   })
 
   it('new password must match its confirmation', () => {
-    expect(validateNewPassword({ password: 'longenough', confirmPassword: 'longenough' })).toEqual({})
-    expect(validateNewPassword({ password: 'longenough', confirmPassword: 'different1' })).toEqual({ confirmPassword: "Passwords don't match." })
+    expect(validateNewPassword({ password: 'Longenough1!', confirmPassword: 'Longenough1!' })).toEqual({})
+    expect(validateNewPassword({ password: 'Longenough1!', confirmPassword: 'Different1!' })).toEqual({ confirmPassword: "Passwords don't match." })
     // Only report the mismatch once the password itself is valid.
     expect(validateNewPassword({ password: 'short', confirmPassword: '' })).toEqual({ password: 'Use at least 8 characters.' })
     expect(validateEmailOnly({ email: 'not-an-email' })).toEqual({ email: 'Enter a valid email address.' })

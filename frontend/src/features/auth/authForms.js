@@ -19,12 +19,38 @@ function emailError(email) {
   return null
 }
 
+/** Shown under every new-password field, so the hint and the rule below always agree. */
+export const PASSWORD_RULE_HINT =
+  `At least ${MIN_PASSWORD_LENGTH} characters, with uppercase and lowercase letters, a number and a symbol (like ! or #).`
+
+// The same character groups Supabase Auth checks for password_requirements = "lower_upper_letters_digits_symbols"
+// (supabase/config.toml), so the app never accepts a password the server then rejects as weak. Letters with accents
+// and symbols outside this list (é, €) are allowed in a password but don't count toward a group.
+export const PASSWORD_SYMBOLS = '!@#$%^&*()_+-=[]{};\'\\:"|<>?,./`~'
+const PASSWORD_KINDS = [
+  { label: 'an uppercase letter', test: value => /[A-Z]/.test(value) },
+  { label: 'a lowercase letter', test: value => /[a-z]/.test(value) },
+  { label: 'a number', test: value => /[0-9]/.test(value) },
+  { label: 'a symbol (like ! or #)', test: value => [...value].some(char => PASSWORD_SYMBOLS.includes(char)) },
+]
+
+/** Which kinds of character a new password still needs, in the order of PASSWORD_KINDS (empty = all there). */
+export function missingPasswordKinds(password) {
+  const value = typeof password === 'string' ? password : ''
+  return PASSWORD_KINDS.filter(kind => !kind.test(value)).map(kind => kind.label)
+}
+
+const joinKinds = kinds => (kinds.length < 2 ? kinds.join('') : `${kinds.slice(0, -1).join(', ')} and ${kinds.at(-1)}`)
+
+// New passwords only (sign-up, reset, change). Sign-in never checks these rules, so older passwords still work.
 function newPasswordError(password) {
   const value = typeof password === 'string' ? password : ''
   if (!value) return 'Choose a password.'
+  if (!value.trim()) return "A password can't be only spaces."
   if (value.length < MIN_PASSWORD_LENGTH) return `Use at least ${MIN_PASSWORD_LENGTH} characters.`
   if (new TextEncoder().encode(value).length > MAX_PASSWORD_BYTES) return 'That password is too long.'
-  if (!value.trim()) return "A password can't be only spaces."
+  const missing = missingPasswordKinds(value)
+  if (missing.length > 0) return `Add ${joinKinds(missing)}.`
   return null
 }
 
