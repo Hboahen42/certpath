@@ -11,7 +11,7 @@ Run: `cd frontend && npm test` · `cd backend && .venv/Scripts/python.exe -m pyt
 ## F1 Sign in and onboarding
 
 **AC-1.1 Signing in with the right email and password opens the Schedule page**
-- Given an account `student@semo.edu` exists
+- Given an account `student@email.com` exists
 - When I sign in with its email and password
 - Then the Schedule page opens
 - Test: `components/auth/SignInPage.test.jsx`
