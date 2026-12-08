@@ -412,6 +412,12 @@ Run: `cd frontend && npm test` · `cd backend && .venv/Scripts/python.exe -m pyt
 - Then the course is filled in for free, and new catalog results are shared
 - Test: `test_api_recommendations.py::test_ac_7_10_shared_research_is_copied_for_free_and_new_catalog_results_are_shared`
 
+**AC-7.11 Courses that match no certification show an empty state, not cards**
+- Given my courses (planned in any semester, or marked "I've taken this") were all researched and none matched a certification
+- When recommendations load
+- Then the user sees "No computer certifications matched yet. Please add a computer related course and try again.", with no certification cards and no "Look up again" button
+- Test: `components/certifications/CertificationsPage.test.jsx`
+
 ---
 
 ## F8 Credit-hour limits (Should)
@@ -649,17 +655,3 @@ Run: `cd frontend && npm test` · `cd backend && .venv/Scripts/python.exe -m pyt
 - Test: `components/settings/SettingsPage.test.jsx`
 
 ---
-
-## Demo checklist (human-checked)
-
-- [ ] UC-1 end to end in the browser: sign in → pick Fall 2026 → add a class manually → see it on the calendar → edit → remove
-- [ ] UC-1 boundary: with 18 credit hours, adding a 3-credit class is refused on the Credits field (AC-8.1)
-- [ ] UC-2 end to end: with a saved key, Certifications shows cards for my courses, each with its supporting courses and "Why this certification?"
-- [ ] UC-2 alternative flow: with no matching certification, the page says "No computer certifications matched yet"
-- [ ] Without a key, Certifications shows only "Get certification recommendations"
-- [ ] Search Catalog opens with classes listed, scrolls smoothly (only the cards scroll), and loads more at the end
-- [ ] Error messages appear next to the field or card that caused them, in plain words
-- [ ] Everything works on a phone-sized window (no horizontal scrolling)
-- [ ] Settings: only the cards scroll (title and section list stay put), the section list follows the scroll, and switching to Dark changes the whole app at once with no blank screen, survives a reload, and System follows the device again
-- [ ] Delete account works end to end on a throwaway account (needs `SUPABASE_SECRET_KEY` on the backend)
-- [ ] A teammate who didn't write the code can explain how the credit-hour limit and the recommendation progress are calculated

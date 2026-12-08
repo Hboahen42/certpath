@@ -191,8 +191,7 @@ export default function CertificationsPage() {
                 <SearchX className="mx-auto mb-3 text-ink-faint" size={28} strokeWidth={1.8} aria-hidden="true" />
                 <h2 className="text-headline text-ink">No computer certifications matched yet</h2>
                 <p className="mx-auto mt-1 max-w-sm text-footnote text-ink-muted">
-                  None of your courses lined up with a computing certification. Add more classes, or mark courses
-                  you&apos;ve already taken.
+                  Please add a computer related course and try again.
                 </p>
               </section>
             )}
